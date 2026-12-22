@@ -906,6 +906,7 @@
     const grid = document.getElementById('programmes-grid');
     if (!grid) return;
     const list = PROGRAMMES_DATA.filter(p => state.progFilter === 'All' || p.pillar === state.progFilter);
+    renderProgrammesTable(list);
     if (!list.length) {
       grid.innerHTML = `<div class="empty-state"><p style="margin:0;">No health programmes match this pillar.</p></div>`;
       return;
@@ -933,6 +934,72 @@
         </article>
       `;
     }).join('');
+  }
+
+  function renderProgrammesTable(list) {
+    const tbody = document.getElementById('programmes-table-body');
+    const lbl = document.getElementById('matrix-count-label');
+    if (lbl) {
+      const filterText = state.progFilter === 'All' ? 'All pillars' : state.progFilter;
+      lbl.textContent = `Showing ${list.length} of ${PROGRAMMES_DATA.length} programmes (${filterText}) · Click any name for full brief.`;
+    }
+    if (!tbody) return;
+    if (!list.length) {
+      tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--ink-muted);padding:1.5rem;">No programmes match this filter.</td></tr>`;
+      return;
+    }
+    tbody.innerHTML = list.map(p => {
+      const obj = (p.objectives && p.objectives[0]) || p.summary;
+      const strat = (p.strategies && p.strategies[0]) || '';
+      const latest = (p.recentUpdates && p.recentUpdates[0]) || null;
+      return `
+        <tr>
+          <td class="prog-table__name">
+            <button type="button" data-open-prog="${esc(p.id)}">${esc(p.acronym)}</button>
+            <span class="prog-table__sub">${esc(p.name)}</span>
+          </td>
+          <td class="prog-table__mono">${esc(p.launched)}</td>
+          <td><strong>${esc(p.target)}</strong><br><span style="color:var(--ink-secondary);">${esc(obj)}</span></td>
+          <td style="color:var(--ink-secondary);">${esc(strat)}</td>
+          <td>${latest ? `<span class="prog-table__mono" style="color:var(--accent-teal-ink);font-weight:600;">${esc(latest.date)}</span><br>${esc(latest.text)}` : esc(p.keyStat)}</td>
+          <td class="prog-table__mono">${esc(p.helpline)}</td>
+        </tr>
+      `;
+    }).join('');
+  }
+
+  function exportProgrammesCsv() {
+    const list = PROGRAMMES_DATA.filter(p => state.progFilter === 'All' || p.pillar === state.progFilter);
+    const csvCell = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const headers = ['Acronym', 'Name', 'Pillar', 'Launched', 'Target', 'Primary Objective', 'Core Strategy', 'Latest Update Date', 'Latest Update', 'Key Stat', 'Portal / Helpline', 'Source URL'];
+    const rows = list.map(p => {
+      const latest = (p.recentUpdates && p.recentUpdates[0]) || {};
+      return [
+        p.acronym,
+        p.name,
+        p.pillar,
+        p.launched,
+        p.target,
+        (p.objectives && p.objectives[0]) || p.summary,
+        (p.strategies && p.strategies[0]) || '',
+        latest.date || '',
+        latest.text || '',
+        p.keyStat,
+        p.helpline,
+        p.sourceUrl
+      ].map(csvCell).join(',');
+    });
+    const csv = [headers.map(csvCell).join(','), ...rows].join('\n');
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `commmed-pulse-programmes-${state.progFilter.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.csv`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast(`Exported ${list.length} programmes to CSV`);
   }
 
   function openProgrammeReader(id, activeTab = 'all') {
@@ -1241,6 +1308,20 @@
     });
 
     document.getElementById('btn-print-sheet').addEventListener('click', () => window.print());
+    const printTableBtn = document.getElementById('btn-print-prog-table');
+    if (printTableBtn) {
+      printTableBtn.addEventListener('click', () => {
+        document.body.classList.add('printing-table');
+        const cleanup = () => document.body.classList.remove('printing-table');
+        window.addEventListener('afterprint', cleanup, { once: true });
+        window.print();
+        setTimeout(cleanup, 1200);
+      });
+    }
+    const exportCsvBtn = document.getElementById('btn-export-prog-csv');
+    if (exportCsvBtn) {
+      exportCsvBtn.addEventListener('click', exportProgrammesCsv);
+    }
     document.getElementById('btn-saved-print').addEventListener('click', () => {
       closeAllOverlays();
       setTimeout(() => window.print(), 200);

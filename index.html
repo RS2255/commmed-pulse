@@ -168,7 +168,7 @@
           <div>
             <span class="section-header__kicker">MoHFW · NHM · 2025–2026 Status</span>
             <h2 class="section-header__title">National Health Programmes of India</h2>
-            <p class="section-header__desc">Structured briefs focused on <strong>objectives</strong>, <strong>strategies</strong>, and <strong>recent 2025–2026 updates</strong> across fifteen flagship programmes—with verified figures, portals, helplines, and exam notes.</p>
+            <p class="section-header__desc">Structured briefs focused on <strong>objectives</strong>, <strong>strategies</strong>, and <strong>recent 2024–2026 updates</strong> across eighteen flagship programmes—with verified figures, portals, helplines, and a printable comparison table.</p>
           </div>
         </div>
 
@@ -178,6 +178,43 @@
 
         <div class="programmes-grid" id="programmes-grid">
           <!-- Populated by app.js -->
+        </div>
+
+        <!-- Printable Comparison Matrix -->
+        <div class="matrix-shell" id="programmes-matrix-shell">
+          <div class="matrix-head">
+            <div>
+              <h3 class="matrix-head__title">National Programmes Comparison Table</h3>
+              <p class="matrix-head__sub" id="matrix-count-label">Showing 18 programmes · Synchronized with the pillar filter above.</p>
+            </div>
+            <div class="matrix-actions">
+              <button type="button" class="btn btn--sm" id="btn-export-prog-csv">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Export CSV
+              </button>
+              <button type="button" class="btn btn--sm btn--primary" id="btn-print-prog-table">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Print Table
+              </button>
+            </div>
+          </div>
+          <div class="matrix-scroll">
+            <table class="prog-table" id="programmes-table">
+              <thead>
+                <tr>
+                  <th>Programme</th>
+                  <th>Launch / Phase</th>
+                  <th>Target &amp; Primary Objective</th>
+                  <th>Core Strategy</th>
+                  <th>Latest Update (2024–26)</th>
+                  <th>Portal / Helpline</th>
+                </tr>
+              </thead>
+              <tbody id="programmes-table-body">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>

@@ -2638,6 +2638,198 @@
       "sourceAgency": "NCDC · MoHFW · PIB",
       "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2026709",
       "citation": "MoHFW / PIB. National Programme on Climate Change and Human Health (NPCCHH) & Heatwave Preparedness Reviews (2024–2026)."
+    },
+    {
+      "id": "prog-nphce",
+      "acronym": "NPHCE",
+      "name": "National Programme for Health Care of the Elderly",
+      "pillar": "NCDs & Mental Health",
+      "tone": "ochre",
+      "launched": "2010–11 (NHM + Tertiary)",
+      "target": "Active & Healthy Ageing (60+ yrs)",
+      "keyStat": "9.7% 60+ pop · 23.46L Vay Vandana admissions",
+      "helpline": "14567 (Elderline) · eSanjeevani",
+      "summary": "Dedicated continuum of promotional, preventive, curative, and rehabilitative geriatric care for adults aged 60+ years—spanning community/home-based care, district geriatric units, and Regional Geriatric Centres.",
+      "objectives": [
+        "Provide accessible, affordable, dedicated, and comprehensive long-term health services for adults aged 60+ years.",
+        "Promote active and healthy ageing while protecting homebound seniors through community- and home-based care.",
+        "Build geriatric healthcare workforce capacity, dementia-care competence, and caregiver support systems."
+      ],
+      "strategies": [
+        "Primary-care & home-based geriatric clinics at Sub-Centres/AAMs, PHCs, and CHCs backed by eSanjeevani teleconsultation.",
+        "Dedicated geriatric OPDs and inpatient wards at District Hospitals linked to Regional Geriatric Centres (RGCs) in tertiary hospitals.",
+        "Convergence with Ayushman Vay Vandana (universal ₹5L/yr cover for 70+ seniors) and AVYAY caregiver training.",
+        "Standardized workforce training including NIPHTR's 414-hour Home Health Aid course and NIMHANS dementia-care modules."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Dec 2026",
+          "text": "PIB Global Care Economy review highlighted NPHCE home-based care, NIMHANS dementia training & NIPHTR 414-hr caregiver course."
+        },
+        {
+          "date": "Oct 2026",
+          "text": "Ayushman Vay Vandana (70+ universal) recorded 23.46 lakh authorised hospital admissions worth ₹5,668.80 crore."
+        },
+        {
+          "date": "May 2026",
+          "text": "SRS 2024 confirmed India's 60+ population share reached 9.7%, reinforcing geriatric primary-care expansion."
+        }
+      ],
+      "components": [
+        "Target group: All citizens aged 60+ years (universal Vay Vandana cover from age 70+).",
+        "Bi-annual domiciliary visits and weekly geriatric clinics at PHCs/CHCs.",
+        "Convergence with Maintenance & Welfare of Parents and Senior Citizens Act, 2007 and IGNOAPS."
+      ],
+      "metrics": [
+        {
+          "label": "India 60+ population (SRS 2024)",
+          "value": "9.7%"
+        },
+        {
+          "label": "Vay Vandana admissions (Oct 2026)",
+          "value": "23.46 Lakh"
+        },
+        {
+          "label": "Vay Vandana value (Oct 2026)",
+          "value": "₹5,668.80 Cr"
+        },
+        {
+          "label": "NIPHTR caregiver course",
+          "value": "414 hours"
+        }
+      ],
+      "examNote": "Classic demography + programme link: SRS 2024 ageing share is 9.7% (TFR 1.9). Distinguish NPHCE (60+ clinical/rehab continuum) from Ayushman Vay Vandana (70+ financial cover).",
+      "sourceAgency": "MoHFW · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348968&reg=3&lang=1",
+      "citation": "PIB / MoHFW (13 Dec 2026). Global Care Economy: NPHCE & Ayushman Vay Vandana. Release ID: 2348968."
+    },
+    {
+      "id": "prog-nvhcp",
+      "acronym": "NVHCP",
+      "name": "National Viral Hepatitis Control Programme",
+      "pillar": "Communicable",
+      "tone": "teal",
+      "launched": "28 Jul 2018 (World Hep Day)",
+      "target": "Eliminate Hep C · Curb Hep B (2030)",
+      "keyStat": "Covers A–E · Free HBV/HCV Rx · NVHCP-MIS",
+      "helpline": "1800-11-6666 · nvhcp.mohfw.gov.in",
+      "summary": "Comprehensive preventive, promotive, diagnostic, and curative programme addressing Hepatitis A, B, C, D, and E—offering free HBV/HCV diagnostics and drugs with paperless NVHCP-MIS reporting.",
+      "objectives": [
+        "Combat viral hepatitis and achieve country-wide elimination of Hepatitis C and steep reductions in Hepatitis B morbidity/mortality by 2030.",
+        "Ensure universal free access to diagnostics, antiviral therapy (DAAs for HCV, antivirals for eligible HBV), and safe injection/blood practices.",
+        "Detect and contain acute outbreak-prone Hepatitis A and E clusters promptly through surveillance convergence."
+      ],
+      "strategies": [
+        "Prevention: Hepatitis B vaccine under UIP (birth dose within 24 hrs + 6, 10, 14 weeks) plus HRG and healthcare-worker vaccination.",
+        "Cross-programme integration: NACP (screening high-risk groups), NTEP (sharing molecular testing machines), and Blood Transfusion Services (donor linkage).",
+        "Monitoring of acute, waterborne Hepatitis A & E outbreaks through the Integrated Disease Surveillance Programme (IDSP).",
+        "Paperless patient management, drug tracking, and monitoring through the dedicated NVHCP-MIS digital portal."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Jul 2026",
+          "text": "World Hepatitis Day backgrounder (PIB PRID 2289761) reiterated free HBV/HCV drugs & diagnostics and paperless NVHCP-MIS tracking."
+        },
+        {
+          "date": "May 2026",
+          "text": "NFHS-6 confirmed Hepatitis-B birth-dose coverage rose from 67.4% (NFHS-5) to 77.6% (NFHS-6)."
+        },
+        {
+          "date": "2025–26",
+          "text": "Continued push for antenatal HBsAg screening and triple elimination of vertical transmission (HIV, syphilis, Hep B) with NACP."
+        }
+      ],
+      "components": [
+        "Covers all five hepatotropic viruses: A, B, C, D, and E.",
+        "Free direct-acting antivirals (DAAs) for chronic Hepatitis C and eligible chronic Hepatitis B therapy.",
+        "Shared toll-free Ni-kshay Sampark TB & Hepatitis helpline: 1800-11-6666."
+      ],
+      "metrics": [
+        {
+          "label": "Viruses covered",
+          "value": "Hepatitis A, B, C, D, E"
+        },
+        {
+          "label": "Hep-B birth dose (NFHS-6 vs 5)",
+          "value": "77.6% (vs 67.4%)"
+        },
+        {
+          "label": "Digital portal",
+          "value": "NVHCP-MIS (paperless)"
+        },
+        {
+          "label": "Helpline (TB & Hepatitis)",
+          "value": "1800-11-6666"
+        }
+      ],
+      "examNote": "Exam favourite: differentiate UIP Hepatitis-B schedule (birth dose ≤24h + 6, 10, 14 wks), IDSP tracking of Hep A/E outbreaks, and NTEP machine sharing for HCV/HBV RNA testing.",
+      "sourceAgency": "MoHFW · NVHCP · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289761&reg=48&lang=1",
+      "citation": "PIB / MoHFW (27 Jul 2026). India's Fight to Combat Hepatitis: NVHCP. Release ID: 2289761."
+    },
+    {
+      "id": "prog-niddcp",
+      "acronym": "NIDDCP",
+      "name": "National Iodine Deficiency Disorders Control Programme",
+      "pillar": "RMNCAH+N & Nutrition",
+      "tone": "sage",
+      "launched": "1962 (NGCP) · Renamed 1992",
+      "target": "IDD <5% · 100% Iodized Salt",
+      "keyStat": "≥15 ppm household · 65L MT/yr · 35 State Labs",
+      "helpline": "FSSAI Reg. 2.3.12 · NCDC Ref Lab",
+      "summary": "Flagship micronutrient fortification programme preventing goitre, cretinism, stillbirths, and preventable intellectual disability by enforcing universal salt iodization and lab-backed monitoring.",
+      "objectives": [
+        "Reduce prevalence of Iodine Deficiency Disorders (IDD) below 5% nationwide across all States/UTs.",
+        "Achieve 100% household-level consumption of adequately iodized salt (minimum 15 ppm iodine).",
+        "Monitor iodine nutrition continuously through district resurveys every 5 years and urinary iodine excretion testing."
+      ],
+      "strategies": [
+        "Legal mandate: FSSAI Regulation 2.3.12 (2011) bans sale of non-iodized common salt for direct human consumption.",
+        "District-level baseline surveys and 5-yearly impact resurveys assessing Total Goitre Rate (TGR) and salt iodine levels.",
+        "Quality assurance via National Reference Laboratory (NCDC Delhi), 4 regional labs (NIN Hyderabad, AIIH&PH Kolkata, AIIMS, NCDC), and 35 State IDD Monitoring Labs.",
+        "Health education on iodine's role in fetal/infant neurodevelopment (observed on World Iodine Deficiency Day, 21 Oct)."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Aug 2026",
+          "text": "National endocrinology reviews affirmed major TGR declines while highlighting antenatal thyroid awareness alongside iodization."
+        },
+        {
+          "date": "Oct 2024",
+          "text": "World Iodine Deficiency Day review reported 65 lakh MT annual iodized salt production and 35 State/UT IDD Control Cells & labs."
+        },
+        {
+          "date": "Ongoing",
+          "text": "Continued quality monitoring at retail/household level (≥15 ppm) and urinary iodine excretion surveillance."
+        }
+      ],
+      "components": [
+        "Standard iodization levels: ≥30 ppm at production level, ≥15 ppm at consumer/household level.",
+        "35 States/UTs have established both IDD Control Cells and State IDD Monitoring Laboratories.",
+        "World Iodine Deficiency Day observed annually on 21 October."
+      ],
+      "metrics": [
+        {
+          "label": "Target IDD prevalence",
+          "value": "<5% nationwide"
+        },
+        {
+          "label": "Household iodine standard",
+          "value": "≥15 ppm"
+        },
+        {
+          "label": "Annual iodized salt output",
+          "value": "65 Lakh MT"
+        },
+        {
+          "label": "State IDD Cells / Labs",
+          "value": "35 States/UTs"
+        }
+      ],
+      "examNote": "Classic PSM question: NGCP launched 1962 → renamed NIDDCP 1992; iodine requirement ≥15 ppm at household (≥30 ppm at production); urinary iodine excretion <100 mcg/L indicates deficiency; TGR goal <5%.",
+      "sourceAgency": "MoHFW · NCDC · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153355&ModuleId=3",
+      "citation": "PIB / MoHFW (20 Oct 2024). World Iodine Deficiency Day: NIDDCP Overview. Note ID: 153355."
     }
   ]
 }
