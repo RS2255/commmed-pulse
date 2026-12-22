@@ -2130,6 +2130,140 @@ button {
 }
 
 /* ==========================================================================
+   High-Impact PubMed Journal Digest
+   ========================================================================== */
+.journals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.journal-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.15rem 1.25rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-sm);
+  transition: transform var(--t-med) var(--ease-out), box-shadow var(--t-med) var(--ease-out), border-color var(--t-fast);
+}
+
+.journal-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+  border-color: hsl(36, 16%, 76%);
+}
+
+[data-theme="dark"] .journal-card:hover {
+  border-color: hsl(208, 16%, 34%);
+}
+
+.journal-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.journal-badge {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.14rem 0.55rem;
+  border-radius: var(--radius-xs);
+  background: var(--accent-teal-soft);
+  color: var(--accent-teal-ink);
+}
+
+.journal-badge--nejm {
+  background: var(--accent-terra-soft);
+  color: var(--accent-terra);
+}
+
+.journal-badge--lancet {
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+}
+
+.journal-badge--jama,
+.journal-badge--natmed {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.journal-card__meta {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+}
+
+.journal-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 600;
+  line-height: 1.24;
+  letter-spacing: -0.014em;
+  margin: 0;
+}
+
+.journal-card__title button {
+  text-align: left;
+  padding: 0;
+  font: inherit;
+  color: var(--ink-primary);
+}
+
+.journal-card__title button:hover {
+  color: var(--accent-teal-ink);
+}
+
+.journal-finding {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-teal-ink);
+  background: var(--bg-page);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-xs);
+  padding: 0.4rem 0.6rem;
+}
+
+.journal-card__summary {
+  font-size: 0.87rem;
+  line-height: 1.54;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.journal-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--rule-hairline);
+  flex-wrap: wrap;
+}
+
+.journal-card__links {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+@media (max-width: 900px) {
+  .journals-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1024px) {

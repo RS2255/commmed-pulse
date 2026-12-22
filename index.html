@@ -74,6 +74,7 @@
       <div class="nav-links" id="nav-links">
         <a href="#briefing" class="nav-link is-active">Lead Briefing</a>
         <a href="#outbreaks" class="nav-link">Outbreak Watch</a>
+        <a href="#journals" class="nav-link">Journal Digest</a>
         <a href="#updates" class="nav-link">Updates Feed</a>
         <a href="#indicators" class="nav-link">Key Indicators</a>
         <a href="#timeline" class="nav-link">Timeline</a>
@@ -138,8 +139,29 @@
       </div>
     </section>
 
-    <!-- Section 3: Filterable Updates Feed -->
-    <section id="updates" class="section">
+    <!-- Section 3: High-Impact PubMed Journal Digest -->
+    <section id="journals" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-header__kicker">Peer-Reviewed Literature · PubMed Indexed</span>
+            <h2 class="section-header__title">High-Impact Journal Digest</h2>
+            <p class="section-header__desc">Verified public health trials, guidelines, and burden-of-disease reviews from <em>NEJM</em>, <em>The Lancet</em>, <em>JAMA</em>, <em>Nature Medicine</em>, <em>BMJ Global Health</em>, and <em>BMC Public Health</em>—every entry linked to its exact PMID and DOI.</p>
+          </div>
+        </div>
+
+        <div class="filter-pills" id="journal-pills" role="group" aria-label="Filter by journal" style="margin-bottom:1.35rem;">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="journals-grid" id="journals-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Filterable Updates Feed -->
+    <section id="updates" class="section section--surface">
       <div class="container">
         <div class="section-header">
           <div>

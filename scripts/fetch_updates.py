@@ -167,6 +167,65 @@ def fetch_pib_health(limit: int = 8) -> list[dict]:
     return items
 
 
+def fetch_pubmed_high_impact(limit: int = 8) -> list[dict]:
+    query = (
+        '("Lancet"[Journal] OR "Lancet Public Health"[Journal] OR "Lancet Glob Health"[Journal] '
+        'OR "Lancet Infect Dis"[Journal] OR "Lancet Reg Health Southeast Asia"[Journal] '
+        'OR "N Engl J Med"[Journal] OR "BMJ"[Journal] OR "BMJ Glob Health"[Journal] '
+        'OR "BMC Public Health"[Journal] OR "BMC Med"[Journal] OR "JAMA"[Journal] '
+        'OR "Nat Med"[Journal] OR "Bull World Health Organ"[Journal]) '
+        'AND ("public health"[Title/Abstract] OR "vaccination"[Title/Abstract] '
+        'OR "tuberculosis"[Title/Abstract] OR "outbreak"[Title/Abstract] '
+        'OR "mortality"[Title/Abstract] OR "India"[Title/Abstract] OR "global burden"[Title/Abstract])'
+    )
+    esearch = (
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
+        f"?db=pubmed&sort=pub+date&retmax={limit}&retmode=json"
+        f"&term={urllib.parse.quote(query)}"
+    )
+    ids = json.loads(fetch_bytes(esearch).decode("utf-8")).get("esearchresult", {}).get("idlist", [])
+    if not ids:
+        return []
+    efetch = (
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+        f"?db=pubmed&retmode=xml&id={','.join(ids)}"
+    )
+    root = ET.fromstring(fetch_bytes(efetch))
+    items = []
+    for art in root.findall(".//PubmedArticle"):
+        pmid = art.findtext("./MedlineCitation/PMID") or ""
+        journal = clean_text(
+            art.findtext("./MedlineCitation/Article/Journal/ISOAbbreviation")
+            or art.findtext("./MedlineCitation/Article/Journal/Title")
+        )
+        title_el = art.find("./MedlineCitation/Article/ArticleTitle")
+        title = clean_text("".join(title_el.itertext())).rstrip(".") if title_el is not None else ""
+        if not pmid or not title:
+            continue
+        doi = ""
+        aid_list = art.find("./PubmedData/ArticleIdList")
+        if aid_list is not None:
+            for aid in aid_list.findall("ArticleId"):
+                if aid.attrib.get("IdType") == "doi":
+                    doi = aid.text or ""
+        pub_year = art.findtext("./MedlineCitation/Article/Journal/JournalIssue/PubDate/Year") or ""
+        pub_month = art.findtext("./MedlineCitation/Article/Journal/JournalIssue/PubDate/Month") or ""
+        items.append({
+            "id": f"draft-hi-{pmid}",
+            "sourceAgency": f"PubMed · {journal}" if journal else "PubMed",
+            "scope": "Global",
+            "category": "Journal Digest",
+            "date": dt.date.today().isoformat(),
+            "publishedLabel": f"{pub_month} {pub_year}".strip(),
+            "doi": doi,
+            "title": title,
+            "summary": f"High-impact journal article ({journal}, {pub_month} {pub_year}). Review full abstract before adding to journals[] in data/updates.json.",
+            "sourceUrl": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+            "status": "draft",
+        })
+    return items
+
+
 def load_json(path: Path, default):
     if not path.exists():
         return default
@@ -178,24 +237,36 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="Print findings without writing files")
     args = parser.parse_args()
 
-    live = load_json(UPDATES_PATH, {"updates": []})
+    live = load_json(UPDATES_PATH, {"updates": [], "journals": []})
     drafts_payload = load_json(DRAFTS_PATH, {"lastChecked": None, "drafts": []})
 
-    seen_urls = {
-        u.get("sourceUrl", "").rstrip("/")
-        for u in live.get("updates", [])
-        if u.get("sourceUrl")
-    } | {
-        d.get("sourceUrl", "").rstrip("/")
-        for d in drafts_payload.get("drafts", [])
-        if d.get("sourceUrl")
-    }
-    seen_ids = {u.get("id") for u in live.get("updates", [])} | {
-        d.get("id") for d in drafts_payload.get("drafts", [])
-    }
+    seen_urls = (
+        {
+            u.get("sourceUrl", "").rstrip("/")
+            for u in live.get("updates", [])
+            if u.get("sourceUrl")
+        }
+        | {
+            j.get("pubmedUrl", "").rstrip("/")
+            for j in live.get("journals", [])
+            if j.get("pubmedUrl")
+        }
+        | {
+            d.get("sourceUrl", "").rstrip("/")
+            for d in drafts_payload.get("drafts", [])
+            if d.get("sourceUrl")
+        }
+    )
+    seen_ids = (
+        {u.get("id") for u in live.get("updates", [])}
+        | {j.get("id") for j in live.get("journals", [])}
+        | {f"draft-hi-{j.get('pmid')}" for j in live.get("journals", []) if j.get("pmid")}
+        | {d.get("id") for d in drafts_payload.get("drafts", [])}
+    )
 
     fetchers = [
         ("WHO Disease Outbreak News", fetch_who_don),
+        ("PubMed High-Impact Journals (Lancet, NEJM, BMJ, BMC, JAMA, Nat Med)", fetch_pubmed_high_impact),
         ("PubMed (India Community Medicine)", fetch_pubmed_india),
         ("PIB Health Releases RSS", fetch_pib_health),
     ]

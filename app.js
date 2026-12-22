@@ -24,6 +24,7 @@
   // Hydrated from data/updates.json
   let UPDATES_DATA = [];
   let OUTBREAKS_DATA = [];
+  let JOURNALS_DATA = [];
   let CHART_DATASETS = {};
   let TIMELINE_DATA = [];
   let QUIZ_DATA = [];
@@ -34,6 +35,7 @@
   const state = {
     scope: 'All',
     obFilter: 'All',
+    journalFilter: 'All',
     category: 'All',
     sort: 'newest',
     query: '',
@@ -780,6 +782,113 @@
     }
   }
 
+  function renderJournalPills() {
+    const el = document.getElementById('journal-pills');
+    if (!el) return;
+    const names = ['All', ...Array.from(new Set(JOURNALS_DATA.map(j => j.journal)))];
+    el.innerHTML = names.map(name => `
+      <button type="button" class="pill-btn ${state.journalFilter === name ? 'is-active' : ''}" data-journal-filter="${esc(name)}">
+        ${esc(name)}${name === 'All' ? ` (${JOURNALS_DATA.length})` : ''}
+      </button>
+    `).join('');
+  }
+
+  function renderJournals() {
+    const grid = document.getElementById('journals-grid');
+    if (!grid) return;
+    const list = JOURNALS_DATA.filter(j => state.journalFilter === 'All' || j.journal === state.journalFilter);
+    if (!list.length) {
+      grid.innerHTML = `<div class="empty-state"><p style="margin:0;">No journal articles match this filter.</p></div>`;
+      return;
+    }
+    grid.innerHTML = list.map(j => {
+      const pUrl = safeUrl(j.pubmedUrl);
+      const dUrl = safeUrl(j.doiUrl);
+      return `
+        <article class="journal-card">
+          <div class="journal-card__top">
+            <span class="journal-badge journal-badge--${esc(j.tier || 'default')}">${esc(j.journal)}</span>
+            <span class="journal-card__meta">${esc(j.studyType)} · ${esc(j.dateLabel)}</span>
+          </div>
+          <h3 class="journal-card__title">
+            <button type="button" data-open-journal="${esc(j.id)}">${esc(j.title)}</button>
+          </h3>
+          <div class="journal-finding">${esc(j.keyFinding)}</div>
+          <p class="journal-card__summary">${esc(j.summary)}</p>
+          <div class="journal-card__foot">
+            <button type="button" class="btn btn--sm btn--primary" data-open-journal="${esc(j.id)}">Read Summary</button>
+            <div class="journal-card__links">
+              ${pUrl ? `<a href="${esc(pUrl)}" target="_blank" rel="noopener noreferrer">PMID ${esc(j.pmid)} ↗</a>` : ''}
+              ${dUrl ? `<span style="color:var(--ink-muted);">·</span><a href="${esc(dUrl)}" target="_blank" rel="noopener noreferrer">DOI ↗</a>` : ''}
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  function openJournalReader(id) {
+    const j = JOURNALS_DATA.find(x => x.id === id);
+    if (!j) return;
+    closeAllOverlays();
+    state.activeReaderId = null;
+    document.getElementById('reader-meta').textContent = `Journal Digest · ${j.journal}`;
+    const bmBtn = document.getElementById('reader-bookmark-btn');
+    if (bmBtn) bmBtn.style.display = 'none';
+
+    const pUrl = safeUrl(j.pubmedUrl);
+    const dUrl = safeUrl(j.doiUrl);
+    const content = document.getElementById('reader-content');
+    content.innerHTML = `
+      <span class="journal-badge journal-badge--${esc(j.tier || 'default')}">${esc(j.journalFull || j.journal)}</span>
+      <h2 class="reader-title" id="reader-title-heading">${esc(j.title)}</h2>
+      <div class="reader-byline">
+        <span>${esc(j.dateLabel)}</span>
+        <span>${esc(j.studyType)}</span>
+        <span>PMID: ${esc(j.pmid)}</span>
+      </div>
+      <div class="reader-box" style="margin-top:0;">
+        <h4>Headline Finding</h4>
+        <p style="margin:0;font-family:var(--font-mono);font-size:0.86rem;color:var(--accent-teal-ink);font-weight:600;">${esc(j.keyFinding)}</p>
+      </div>
+      <div class="reader-prose">
+        <p>${esc(j.summary)}</p>
+        <p>${esc(j.details)}</p>
+      </div>
+      <div class="exam-box">
+        <strong>Community Medicine &amp; Policy Relevance</strong>
+        ${esc(j.relevance)}
+      </div>
+      <div class="citation-box">
+        <span style="font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink-muted);">Vancouver Citation (PubMed Verified)</span>
+        <div class="citation-box__text">${esc(j.citation)}</div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn--sm" id="btn-copy-citation">Copy Citation</button>
+          ${pUrl ? `<a href="${esc(pUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Open PubMed ↗</a>` : ''}
+          ${dUrl ? `<a href="${esc(dUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn--sm">Open DOI ↗</a>` : ''}
+        </div>
+      </div>
+    `;
+
+    content.scrollTop = 0;
+    document.getElementById('backdrop').classList.add('is-open');
+    const drawer = document.getElementById('reader-drawer');
+    drawer.classList.add('is-open');
+    drawer.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    const copyBtn = document.getElementById('btn-copy-citation');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(j.citation).then(() => showToast('Citation copied to clipboard'));
+        } else {
+          showToast('Copy unavailable in this browser');
+        }
+      });
+    }
+  }
+
   function openReader(id) {
     const item = getAllUpdates().find(u => u.id === id);
     if (!item) return;
@@ -1070,8 +1179,20 @@
       });
     });
 
-    // Delegated clicks for opening reader, outbreak brief, toggling save, deleting local note
+    // Delegated clicks for opening reader, outbreak brief, journal summary, toggling save, deleting local note
     document.addEventListener('click', e => {
+      const jfBtn = e.target.closest('[data-journal-filter]');
+      if (jfBtn) {
+        state.journalFilter = jfBtn.dataset.journalFilter;
+        renderJournalPills();
+        renderJournals();
+        return;
+      }
+      const ojBtn = e.target.closest('[data-open-journal]');
+      if (ojBtn) {
+        openJournalReader(ojBtn.dataset.openJournal);
+        return;
+      }
       const obBtn = e.target.closest('[data-open-outbreak]');
       if (obBtn) {
         openOutbreakReader(obBtn.dataset.openOutbreak);
@@ -1129,6 +1250,7 @@
       META_DATA = payload.meta || {};
       UPDATES_DATA = Array.isArray(payload.updates) ? payload.updates : [];
       OUTBREAKS_DATA = Array.isArray(payload.outbreaks) ? payload.outbreaks : [];
+      JOURNALS_DATA = Array.isArray(payload.journals) ? payload.journals : [];
       CHART_DATASETS = payload.charts || {};
       TIMELINE_DATA = Array.isArray(payload.timeline) ? payload.timeline : [];
       QUIZ_DATA = Array.isArray(payload.quiz) ? payload.quiz : [];
@@ -1153,6 +1275,8 @@
     applyMeta();
     renderLead();
     renderOutbreaks();
+    renderJournalPills();
+    renderJournals();
     renderCategoryPills();
     renderFeed();
     renderChart(state.chartKey);
