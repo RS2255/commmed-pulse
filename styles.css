@@ -2264,6 +2264,145 @@ button {
 }
 
 /* ==========================================================================
+   National Health Programmes of India
+   ========================================================================== */
+.programmes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.prog-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.1rem 1.15rem;
+  background: var(--bg-page);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-sm);
+  transition: transform var(--t-med) var(--ease-out), box-shadow var(--t-med) var(--ease-out), border-color var(--t-fast);
+}
+
+.prog-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+  border-color: hsl(36, 16%, 76%);
+}
+
+[data-theme="dark"] .prog-card:hover {
+  border-color: hsl(208, 16%, 34%);
+}
+
+.prog-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.prog-acronym {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.18rem 0.48rem;
+  border-radius: var(--radius-xs);
+  background: var(--accent-teal-soft);
+  color: var(--accent-teal-ink);
+}
+
+.prog-acronym--terra {
+  background: var(--accent-terra-soft);
+  color: var(--accent-terra);
+}
+
+.prog-acronym--ochre {
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+}
+
+.prog-acronym--sage {
+  background: var(--accent-sage-soft);
+  color: var(--accent-sage);
+}
+
+.prog-launched {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+.prog-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.24;
+  letter-spacing: -0.012em;
+  margin: 0;
+}
+
+.prog-card__title button {
+  text-align: left;
+  padding: 0;
+  font: inherit;
+  color: var(--ink-primary);
+}
+
+.prog-card__title button:hover {
+  color: var(--accent-teal-ink);
+}
+
+.prog-card__target {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  margin: -0.15rem 0 0;
+}
+
+.prog-card__summary {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.prog-card__stat {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: var(--accent-teal-ink);
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-xs);
+  padding: 0.36rem 0.55rem;
+  margin-top: auto;
+}
+
+.prog-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--rule-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 1024px) {
+  .programmes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .programmes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1024px) {

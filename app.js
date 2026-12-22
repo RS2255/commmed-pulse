@@ -25,6 +25,7 @@
   let UPDATES_DATA = [];
   let OUTBREAKS_DATA = [];
   let JOURNALS_DATA = [];
+  let PROGRAMMES_DATA = [];
   let CHART_DATASETS = {};
   let TIMELINE_DATA = [];
   let QUIZ_DATA = [];
@@ -36,6 +37,7 @@
     scope: 'All',
     obFilter: 'All',
     journalFilter: 'All',
+    progFilter: 'All',
     category: 'All',
     sort: 'newest',
     query: '',
@@ -889,6 +891,121 @@
     }
   }
 
+  function renderProgrammePills() {
+    const el = document.getElementById('programme-pills');
+    if (!el) return;
+    const pillars = ['All', ...Array.from(new Set(PROGRAMMES_DATA.map(p => p.pillar)))];
+    el.innerHTML = pillars.map(name => `
+      <button type="button" class="pill-btn ${state.progFilter === name ? 'is-active' : ''}" data-prog-filter="${esc(name)}">
+        ${esc(name)}${name === 'All' ? ` (${PROGRAMMES_DATA.length})` : ''}
+      </button>
+    `).join('');
+  }
+
+  function renderProgrammes() {
+    const grid = document.getElementById('programmes-grid');
+    if (!grid) return;
+    const list = PROGRAMMES_DATA.filter(p => state.progFilter === 'All' || p.pillar === state.progFilter);
+    if (!list.length) {
+      grid.innerHTML = `<div class="empty-state"><p style="margin:0;">No health programmes match this pillar.</p></div>`;
+      return;
+    }
+    grid.innerHTML = list.map(p => {
+      const toneCls = p.tone === 'terra' ? 'prog-acronym--terra' : p.tone === 'ochre' ? 'prog-acronym--ochre' : p.tone === 'sage' ? 'prog-acronym--sage' : '';
+      return `
+        <article class="prog-card">
+          <div class="prog-card__top">
+            <span class="prog-acronym ${toneCls}">${esc(p.acronym)}</span>
+            <span class="prog-launched">${esc(p.launched)}</span>
+          </div>
+          <h3 class="prog-card__title">
+            <button type="button" data-open-prog="${esc(p.id)}">${esc(p.name)}</button>
+          </h3>
+          <p class="prog-card__target">Target: ${esc(p.target)}</p>
+          <p class="prog-card__summary">${esc(p.summary)}</p>
+          <div class="prog-card__stat">${esc(p.keyStat)}</div>
+          <div class="prog-card__foot">
+            <span title="Portal or Helpline">${esc(p.helpline)}</span>
+            <button type="button" class="btn btn--sm btn--primary" data-open-prog="${esc(p.id)}">Details</button>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  function openProgrammeReader(id) {
+    const p = PROGRAMMES_DATA.find(x => x.id === id);
+    if (!p) return;
+    closeAllOverlays();
+    state.activeReaderId = null;
+    document.getElementById('reader-meta').textContent = `Health Programme · ${p.acronym}`;
+    const bmBtn = document.getElementById('reader-bookmark-btn');
+    if (bmBtn) bmBtn.style.display = 'none';
+
+    const url = safeUrl(p.sourceUrl);
+    const toneCls = p.tone === 'terra' ? 'prog-acronym--terra' : p.tone === 'ochre' ? 'prog-acronym--ochre' : p.tone === 'sage' ? 'prog-acronym--sage' : '';
+    const content = document.getElementById('reader-content');
+    content.innerHTML = `
+      <span class="prog-acronym ${toneCls}">${esc(p.acronym)} · ${esc(p.pillar)}</span>
+      <h2 class="reader-title" id="reader-title-heading">${esc(p.name)}</h2>
+      <div class="reader-byline">
+        <span>${esc(p.launched)}</span>
+        <span>Target: ${esc(p.target)}</span>
+        <span>${esc(p.helpline)}</span>
+      </div>
+      <div class="reader-prose">
+        <p>${esc(p.summary)}</p>
+      </div>
+      ${p.components && p.components.length ? `
+        <div class="reader-box">
+          <h4>Core Components &amp; 2025–2026 Updates</h4>
+          <ul>${p.components.map(c => `<li>${esc(c)}</li>`).join('')}</ul>
+        </div>
+      ` : ''}
+      ${p.metrics && p.metrics.length ? `
+        <div class="reader-box">
+          <h4>Verified Latest Figures</h4>
+          <table class="reader-table">
+            <thead><tr><th>Indicator</th><th>Value</th></tr></thead>
+            <tbody>${p.metrics.map(m => `<tr><td>${esc(m.label)}</td><td>${esc(m.value)}</td></tr>`).join('')}</tbody>
+          </table>
+        </div>
+      ` : ''}
+      ${p.examNote ? `
+        <div class="exam-box">
+          <strong>High-Yield Exam &amp; Viva Note</strong>
+          ${esc(p.examNote)}
+        </div>
+      ` : ''}
+      <div class="citation-box">
+        <span style="font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink-muted);">Primary Source</span>
+        <div class="citation-box__text">${esc(p.citation)}</div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn--sm" id="btn-copy-citation">Copy Citation</button>
+          ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Open Official Source ↗</a>` : ''}
+        </div>
+      </div>
+    `;
+
+    content.scrollTop = 0;
+    document.getElementById('backdrop').classList.add('is-open');
+    const drawer = document.getElementById('reader-drawer');
+    drawer.classList.add('is-open');
+    drawer.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    const copyBtn = document.getElementById('btn-copy-citation');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(p.citation).then(() => showToast('Citation copied to clipboard'));
+        } else {
+          showToast('Copy unavailable in this browser');
+        }
+      });
+    }
+  }
+
   function openReader(id) {
     const item = getAllUpdates().find(u => u.id === id);
     if (!item) return;
@@ -1179,8 +1296,20 @@
       });
     });
 
-    // Delegated clicks for opening reader, outbreak brief, journal summary, toggling save, deleting local note
+    // Delegated clicks for opening reader, outbreak brief, journal summary, programme brief, toggling save, deleting local note
     document.addEventListener('click', e => {
+      const pfBtn = e.target.closest('[data-prog-filter]');
+      if (pfBtn) {
+        state.progFilter = pfBtn.dataset.progFilter;
+        renderProgrammePills();
+        renderProgrammes();
+        return;
+      }
+      const opBtn = e.target.closest('[data-open-prog]');
+      if (opBtn) {
+        openProgrammeReader(opBtn.dataset.openProg);
+        return;
+      }
       const jfBtn = e.target.closest('[data-journal-filter]');
       if (jfBtn) {
         state.journalFilter = jfBtn.dataset.journalFilter;
@@ -1251,6 +1380,7 @@
       UPDATES_DATA = Array.isArray(payload.updates) ? payload.updates : [];
       OUTBREAKS_DATA = Array.isArray(payload.outbreaks) ? payload.outbreaks : [];
       JOURNALS_DATA = Array.isArray(payload.journals) ? payload.journals : [];
+      PROGRAMMES_DATA = Array.isArray(payload.programmes) ? payload.programmes : [];
       CHART_DATASETS = payload.charts || {};
       TIMELINE_DATA = Array.isArray(payload.timeline) ? payload.timeline : [];
       QUIZ_DATA = Array.isArray(payload.quiz) ? payload.quiz : [];
@@ -1277,6 +1407,8 @@
     renderOutbreaks();
     renderJournalPills();
     renderJournals();
+    renderProgrammePills();
+    renderProgrammes();
     renderCategoryPills();
     renderFeed();
     renderChart(state.chartKey);
