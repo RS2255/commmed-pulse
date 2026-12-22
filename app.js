@@ -23,6 +23,7 @@
 
   // Hydrated from data/updates.json
   let UPDATES_DATA = [];
+  let OUTBREAKS_DATA = [];
   let CHART_DATASETS = {};
   let TIMELINE_DATA = [];
   let QUIZ_DATA = [];
@@ -32,6 +33,7 @@
   // Application state
   const state = {
     scope: 'All',
+    obFilter: 'All',
     category: 'All',
     sort: 'newest',
     query: '',
@@ -638,10 +640,152 @@
     if (svg) svg.setAttribute('fill', saved ? 'currentColor' : 'none');
   }
 
+  function renderOutbreaks() {
+    const sumEl = document.getElementById('outbreak-summary');
+    const gridEl = document.getElementById('outbreaks-grid');
+    if (!gridEl) return;
+
+    const list = OUTBREAKS_DATA.filter(ob => state.obFilter === 'All' || ob.scope === state.obFilter);
+    const indiaCount = OUTBREAKS_DATA.filter(ob => ob.scope === 'India').length;
+    if (sumEl) {
+      sumEl.innerHTML = `
+        <span><strong>${list.length}</strong> ${state.obFilter === 'All' ? 'active WHO DON bulletins' : state.obFilter + ' outbreak alert(s)'} · <strong>${indiaCount}</strong> India focus (Telangana NiV) · Verified through 20 Dec 2026</span>
+        <span class="outbreak-legend" aria-label="WHO risk level legend">
+          <span class="outbreak-legend__item"><i class="risk-dot risk-dot--high"></i>Very High</span>
+          <span class="outbreak-legend__item"><i class="risk-dot risk-dot--moderate"></i>Moderate / Elevated</span>
+          <span class="outbreak-legend__item"><i class="risk-dot risk-dot--low"></i>Low Global</span>
+        </span>
+      `;
+    }
+
+    if (!list.length) {
+      gridEl.innerHTML = `<div class="empty-state"><p style="margin:0;">No outbreak bulletins match this filter.</p></div>`;
+      return;
+    }
+
+    gridEl.innerHTML = list.map(ob => {
+      const riskCls = ob.riskLevel === 'high' ? 'risk-badge--high' : ob.riskLevel === 'moderate' ? 'risk-badge--moderate' : 'risk-badge--low';
+      const cardCls = ob.scope === 'India' ? 'outbreak-card outbreak-card--india' : 'outbreak-card';
+      const url = safeUrl(ob.sourceUrl);
+      return `
+        <article class="${cardCls}">
+          <div class="outbreak-card__top">
+            <span class="risk-badge ${riskCls}">${esc(ob.riskLabel)}</span>
+            <span class="outbreak-card__don">${esc(ob.donId)} · ${esc(ob.dateLabel)}</span>
+          </div>
+          <h3 class="outbreak-card__title">
+            <button type="button" data-open-outbreak="${esc(ob.id)}">${esc(ob.title)}</button>
+          </h3>
+          <p class="outbreak-card__sub">${esc(ob.region)} · ${esc(ob.pathogen)}</p>
+          <div class="outbreak-metrics" aria-label="Outbreak metrics">
+            <div>
+              <div class="outbreak-metric__val">${esc(ob.cases)}</div>
+              <div class="outbreak-metric__lbl">Confirmed</div>
+            </div>
+            <div>
+              <div class="outbreak-metric__val">${esc(ob.deaths)}</div>
+              <div class="outbreak-metric__lbl">Deaths</div>
+            </div>
+            <div>
+              <div class="outbreak-metric__val">${esc(ob.cfr)}</div>
+              <div class="outbreak-metric__lbl">CFR / Status</div>
+            </div>
+          </div>
+          <p class="outbreak-card__desc">${esc(ob.summary)}</p>
+          <div class="outbreak-card__exposure"><strong>Exposure:</strong>${esc(ob.exposure)}</div>
+          <div class="outbreak-card__foot">
+            <button type="button" class="btn btn--sm btn--primary" data-open-outbreak="${esc(ob.id)}">View Situation Brief</button>
+            ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">WHO Bulletin ↗</a>` : ''}
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  function openOutbreakReader(id) {
+    const ob = OUTBREAKS_DATA.find(x => x.id === id);
+    if (!ob) return;
+    closeAllOverlays();
+    state.activeReaderId = null;
+    document.getElementById('reader-meta').textContent = `Outbreak Watch · ${ob.donId}`;
+    const bmBtn = document.getElementById('reader-bookmark-btn');
+    if (bmBtn) bmBtn.style.display = 'none';
+
+    const riskCls = ob.riskLevel === 'high' ? 'terra' : ob.riskLevel === 'moderate' ? 'ochre' : 'teal';
+    const url = safeUrl(ob.sourceUrl);
+    const content = document.getElementById('reader-content');
+    content.innerHTML = `
+      <span class="${kickerClass(riskCls)}">${esc(ob.riskLabel)} · ${esc(ob.scope)}</span>
+      <h2 class="reader-title" id="reader-title-heading">${esc(ob.title)}</h2>
+      <div class="reader-byline">
+        <span>${esc(ob.dateLabel)}</span>
+        <span>${esc(ob.region)}</span>
+        <span>${esc(ob.pathogen)}</span>
+      </div>
+      <div class="reader-box" style="margin-top:0;">
+        <h4>Situation Metrics (${esc(ob.donId)})</h4>
+        <table class="reader-table">
+          <thead><tr><th>Indicator</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Confirmed cases</td><td>${esc(ob.cases)}</td></tr>
+            <tr><td>Deaths</td><td>${esc(ob.deaths)}</td></tr>
+            <tr><td>Case fatality / status</td><td>${esc(ob.cfr)}</td></tr>
+            <tr><td>WHO risk level</td><td>${esc(ob.riskLabel)}</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="reader-prose">
+        <p>${esc(ob.summary)}</p>
+        <p><strong>Exposure &amp; Transmission:</strong> ${esc(ob.exposure)}</p>
+        <p><strong>Context &amp; History:</strong> ${esc(ob.history)}</p>
+      </div>
+      ${ob.response && ob.response.length ? `
+        <div class="reader-box">
+          <h4>Public Health Response</h4>
+          <ul>${ob.response.map(r => `<li>${esc(r)}</li>`).join('')}</ul>
+        </div>
+      ` : ''}
+      ${ob.examNote ? `
+        <div class="exam-box">
+          <strong>Epidemiology &amp; Exam Note</strong>
+          ${esc(ob.examNote)}
+        </div>
+      ` : ''}
+      <div class="citation-box">
+        <span style="font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink-muted);">Primary Citation</span>
+        <div class="citation-box__text">${esc(ob.citation)}</div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn--sm" id="btn-copy-citation">Copy Citation</button>
+          ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Open WHO DON ↗</a>` : ''}
+        </div>
+      </div>
+    `;
+
+    content.scrollTop = 0;
+    document.getElementById('backdrop').classList.add('is-open');
+    const drawer = document.getElementById('reader-drawer');
+    drawer.classList.add('is-open');
+    drawer.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    const copyBtn = document.getElementById('btn-copy-citation');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(ob.citation).then(() => showToast('Citation copied to clipboard'));
+        } else {
+          showToast('Copy unavailable in this browser');
+        }
+      });
+    }
+  }
+
   function openReader(id) {
     const item = getAllUpdates().find(u => u.id === id);
     if (!item) return;
     closeAllOverlays();
+    const bmBtn = document.getElementById('reader-bookmark-btn');
+    if (bmBtn) bmBtn.style.display = '';
     state.activeReaderId = id;
     document.getElementById('reader-meta').textContent = `${item.scope} · ${item.category}`;
     syncReaderBookmarkBtn(id);
@@ -908,6 +1052,15 @@
       });
     });
 
+    // Outbreak scope filters
+    document.querySelectorAll('[data-ob-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.obFilter = btn.dataset.obFilter;
+        document.querySelectorAll('[data-ob-filter]').forEach(b => b.classList.toggle('is-active', b === btn));
+        renderOutbreaks();
+      });
+    });
+
     // Timeline filters
     document.querySelectorAll('[data-tl-filter]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -917,8 +1070,13 @@
       });
     });
 
-    // Delegated clicks for opening reader, toggling save, deleting local note
+    // Delegated clicks for opening reader, outbreak brief, toggling save, deleting local note
     document.addEventListener('click', e => {
+      const obBtn = e.target.closest('[data-open-outbreak]');
+      if (obBtn) {
+        openOutbreakReader(obBtn.dataset.openOutbreak);
+        return;
+      }
       const openBtn = e.target.closest('[data-open-id]');
       if (openBtn) {
         openReader(openBtn.dataset.openId);
@@ -970,6 +1128,7 @@
       const payload = await res.json();
       META_DATA = payload.meta || {};
       UPDATES_DATA = Array.isArray(payload.updates) ? payload.updates : [];
+      OUTBREAKS_DATA = Array.isArray(payload.outbreaks) ? payload.outbreaks : [];
       CHART_DATASETS = payload.charts || {};
       TIMELINE_DATA = Array.isArray(payload.timeline) ? payload.timeline : [];
       QUIZ_DATA = Array.isArray(payload.quiz) ? payload.quiz : [];
@@ -988,8 +1147,12 @@
       return;
     }
 
+    const qStat = document.getElementById('stat-total-quiz');
+    if (qStat) qStat.textContent = `${QUIZ_DATA.length} MCQs`;
+
     applyMeta();
     renderLead();
+    renderOutbreaks();
     renderCategoryPills();
     renderFeed();
     renderChart(state.chartKey);

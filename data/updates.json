@@ -71,6 +71,119 @@
       "examNote": "High-yield for NEET-PG / INI-CET / UPSC-CMS: Memorize launch date (28 Feb 2026, Ajmer), target age (14 years), single-dose schedule, Gardasil-4 serotypes (6, 11, 16, 18), and the 4 DCGI-licensed HPV vaccines in India (Cervarix, Gardasil-4, Gardasil-9, Cervavac)."
     },
     {
+      "id": "nipah-telangana-dec-2026",
+      "category": "Communicable Diseases",
+      "kickerTone": "terra",
+      "scope": "India",
+      "date": "2026-12-19",
+      "dateLabel": "19 Dec 2026",
+      "readTime": "4 min read",
+      "highYield": true,
+      "image": null,
+      "title": "First-Ever Nipah Virus Outbreak in Telangana: 7 Confirmed Cases & 5 Deaths",
+      "summary": "WHO Disease Outbreak News (DON634) reports India's first documented Nipah virus cluster in Telangana (Jagtial & Karimnagar districts), with preliminary epidemiological links to locally produced palm wine.",
+      "keyMetric": "7 confirmed · 5 deaths (CFR 71.4%)",
+      "sourceAgency": "WHO DON · MoHFW",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+      "citation": "WHO Disease Outbreak News (19 Dec 2026). Nipah virus infection — India. 2026-DON634.",
+      "tags": [
+        "Nipah",
+        "Telangana",
+        "Outbreak",
+        "IDSP",
+        "Zoonoses",
+        "BSL-3"
+      ],
+      "body": [
+        "Between 7 and 17 December 2026, India's National IHR Focal Point notified WHO of seven RT-PCR confirmed cases of Nipah virus (NiV) infection, including five deaths (CFR 71.4%), in Jagtial and Karimnagar districts of Telangana State. All seven cases were adults aged 25–52 years presenting predominantly with neurological symptoms.",
+        "Preliminary epidemiological investigations suggest a potential common exposure through consumption of locally produced palm wine derived from date palm sap sourced from Jagtial district; source confirmation remains ongoing. This marks Telangana's first documented NiV outbreak—following earlier 2026 events in West Bengal (2 cases, Jan 2026, DON593) and Kozhikode, Kerala (1 case, Jun 2026, DON609).",
+        "Central and State Rapid Response Teams, enhanced surveillance, hospital IPC, community risk communication, and mobile BSL-3 diagnostic support were rapidly mobilized. WHO assesses the national, regional, and global public health risk as Low given the localized cluster and India's established outbreak-control capacity."
+      ],
+      "takeaways": [
+        "First reported Nipah virus outbreak in Telangana State (Jagtial & Karimnagar districts).",
+        "2026 India NiV timeline: West Bengal (Jan, 2 cases) → Kerala (Jun, 1 case) → Telangana (Dec, 7 cases / 5 deaths).",
+        "Reservoir: Pteropus fruit bats; avoid raw/contaminated date palm sap and unwashed fallen fruits.",
+        "No licensed vaccine or specific antiviral; priority pathogen under WHO R&D Blueprint."
+      ],
+      "statsTable": [
+        {
+          "label": "Confirmed cases (RT-PCR)",
+          "value": "7"
+        },
+        {
+          "label": "Deaths",
+          "value": "5"
+        },
+        {
+          "label": "Case Fatality Ratio",
+          "value": "71.4%"
+        },
+        {
+          "label": "Age range",
+          "value": "25–52 yrs"
+        },
+        {
+          "label": "WHO Global / National Risk",
+          "value": "Low"
+        }
+      ],
+      "examNote": "Classic outbreak investigation & zoonoses question: know Pteropus bat reservoir, palm sap vehicle, incubation period, BSL-3/4 biosafety containment, and that Nipah has caused outbreaks across West Bengal, Kerala, and now Telangana (Dec 2026)."
+    },
+    {
+      "id": "ebola-bvd-drc-dec-2026",
+      "category": "Global Health",
+      "kickerTone": "terra",
+      "scope": "Global",
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "readTime": "4 min read",
+      "highYield": true,
+      "image": null,
+      "title": "WHO Outbreak Alert: 13,392 Bundibugyo Ebola Cases in DR Congo (50.1% CFR)",
+      "summary": "Transmission of Ebola disease caused by Bundibugyo virus remains sustained across 8 DRC provinces (6,710 deaths as of 15 Dec 2026), while Nigeria declared the end of its imported outbreak on 7 Dec.",
+      "keyMetric": "13,392 cases · 6,710 deaths",
+      "sourceAgency": "WHO DON",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "citation": "WHO Disease Outbreak News (18 Dec 2026). Ebola disease caused by Bundibugyo virus — Democratic Republic of the Congo. 2026-DON636.",
+      "tags": [
+        "Ebola",
+        "Bundibugyo",
+        "DRC",
+        "IHR",
+        "Outbreak"
+      ],
+      "body": [
+        "As of 15 December 2026, WHO reported 13,392 confirmed cases of Ebola disease caused by Bundibugyo virus (BVD), including 6,710 deaths (crude CFR 50.1%) and 3,782 recoveries across 69 health zones and 249 health areas in eight provinces of the Democratic Republic of the Congo.",
+        "Ituri province accounts for approximately 64.5% of cumulative confirmed cases nationally, while Nord-Kivu reports a higher CFR of 57.1%. Persistent insecurity continues to hamper safe access for response teams. Separately, Nigeria declared the end of its imported BVD outbreak on 7 December 2026.",
+        "WHO's risk assessment rates risk as Very High inside DRC, High in countries with high mobility and limited capacity, and Low globally. Updated Temporary Recommendations (25 Nov 2026) cover IPC, safe corridors, border health, and clinical trial readiness."
+      ],
+      "takeaways": [
+        "Species: Bundibugyo virus (BVD) — distinct from Zaire (EBOV) and Sudan (SUDV) viruses.",
+        "Crude CFR stands at 50.1% nationally (57.1% in Nord-Kivu).",
+        "Nigeria ended its imported BVD outbreak on 7 December 2026.",
+        "WHO risk: Very High (DRC), Low (distant well-prepared countries)."
+      ],
+      "statsTable": [
+        {
+          "label": "Confirmed cases (15 Dec 2026)",
+          "value": "13,392"
+        },
+        {
+          "label": "Confirmed deaths",
+          "value": "6,710"
+        },
+        {
+          "label": "Crude CFR",
+          "value": "50.1%"
+        },
+        {
+          "label": "Affected health zones",
+          "value": "69 (8 provinces)"
+        }
+      ],
+      "examNote": "Remember IHR (2005) Emergency Committee Temporary Recommendations, filovirus species differences, and barrier nursing / safe & dignified burial IPC principles."
+    },
+    {
       "id": "nfhs-6-release-2026",
       "category": "Demography & Surveys",
       "kickerTone": "sage",
@@ -968,6 +1081,20 @@
       "desc": "India hits ~87% HPV cohort coverage in 9 months; 21 countries join global obesity prevention call."
     },
     {
+      "date": "Jan & Jun 2026",
+      "type": "india",
+      "badge": "Outbreak",
+      "title": "Nipah virus cases reported in West Bengal & Kerala",
+      "desc": "Two nurse cases in North 24 Parganas, WB (Jan, DON593) and one case in Kozhikode, Kerala (Jun, DON609); both contained."
+    },
+    {
+      "date": "Dec 2026",
+      "type": "india",
+      "badge": "Outbreak Alert",
+      "title": "First Nipah virus outbreak in Telangana & WHO DON bulletins",
+      "desc": "7 confirmed NiV cases / 5 deaths in Telangana (DON634); WHO also updated DRC Bundibugyo Ebola (13,392 cases), China MERS-CoV (3 cases), and Germany mpox clade Ia (5 cases)."
+    },
+    {
       "date": "2027 (Upcoming)",
       "type": "upcoming",
       "badge": "Upcoming",
@@ -1079,6 +1206,32 @@
       "answer": 1,
       "explanation": "India’s MMR moved marginally from 88 (SRS 2021–23) to 87 (SRS 2022–24) per 100,000 live births—requiring accelerated gains in high-burden states to achieve the SDG 3.1 target of <70 by 2030.",
       "source": "RGI — SRS MMR Bulletin 2022–24"
+    },
+    {
+      "tag": "Outbreak Watch · India Dec 2026",
+      "question": "Which Indian state reported its first-ever documented Nipah virus disease outbreak in December 2026 (WHO 2026-DON634), and what was the preliminary suspected common-source exposure?",
+      "options": [
+        "Karnataka; contaminated well water",
+        "Telangana (Jagtial & Karimnagar); locally produced palm wine from date palm sap",
+        "Odisha; undercooked poultry",
+        "Assam; mosquito-borne arboviral bite"
+      ],
+      "answer": 1,
+      "explanation": "Between 7 and 17 December 2026, India notified WHO of 7 RT-PCR confirmed cases and 5 deaths (CFR 71.4%) in Jagtial and Karimnagar districts—Telangana's first reported NiV outbreak—with preliminary links to locally produced palm wine derived from date palm sap.",
+      "source": "WHO Disease Outbreak News (2026-DON634, 19 Dec 2026)"
+    },
+    {
+      "tag": "Outbreak Watch · Global Dec 2026",
+      "question": "Which filovirus species is driving the sustained 2026 Ebola disease outbreak in the Democratic Republic of the Congo (13,392 confirmed cases, 6,710 deaths as of 15 Dec 2026)?",
+      "options": [
+        "Zaire ebolavirus (EBOV)",
+        "Marburg virus (MARV)",
+        "Bundibugyo virus (BVD)",
+        "Reston virus (RESTV)"
+      ],
+      "answer": 2,
+      "explanation": "WHO 2026-DON636 confirms the ongoing 2026 DRC outbreak is caused by Bundibugyo virus (BVD), with a crude CFR of 50.1% across 69 health zones in eight provinces (Ituri accounts for ~64.5% of cases).",
+      "source": "WHO Disease Outbreak News (2026-DON636, 18 Dec 2026)"
     }
   ],
   "portals": [
@@ -1111,6 +1264,224 @@
       "name": "WHO Disease Outbreak News",
       "url": "https://www.who.int/emergencies/disease-outbreak-news",
       "desc": "Verified global outbreak alerts & DONs"
+    }
+  ],
+  "outbreaks": [
+    {
+      "id": "outbreak-nipah-india-2026",
+      "donId": "2026-DON634",
+      "date": "2026-12-19",
+      "dateLabel": "19 Dec 2026",
+      "scope": "India",
+      "region": "Telangana, India",
+      "pathogen": "Nipah virus (Henipavirus)",
+      "title": "Nipah Virus Infection — First Outbreak in Telangana State",
+      "cases": "7",
+      "deaths": "5",
+      "cfr": "71.4%",
+      "riskLevel": "low",
+      "riskLabel": "Low Global / Natl",
+      "summary": "Between 7 and 17 December 2026, India notified WHO of seven RT-PCR confirmed adult cases (25–52 yrs) and five deaths in Jagtial and Karimnagar districts presenting predominantly with neurological symptoms.",
+      "exposure": "Preliminary link: locally produced palm wine (date palm sap); source investigation ongoing.",
+      "history": "First documented NiV outbreak in Telangana. Earlier in 2026, India also reported 2 nurse cases in West Bengal (Jan 2026, DON593) and 1 case in Kozhikode, Kerala (Jun 2026, DON609).",
+      "response": [
+        "Central and State multidisciplinary Rapid Response Teams (RRTs) deployed.",
+        "Mobile BSL-3 laboratory strengthening RT-PCR diagnostics alongside NIV Pune.",
+        "Extensive contact tracing (hundreds tested negative), active surveillance, hospital IPC, and community risk communication."
+      ],
+      "examNote": "WHO R&D Blueprint priority pathogen; typical outbreak CFR 40–75%; no licensed vaccine or specific antiviral. India's 2026 NiV locations: West Bengal (Jan), Kerala (Jun), Telangana (Dec).",
+      "sourceAgency": "WHO DON · MoHFW",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+      "citation": "WHO Disease Outbreak News (19 Dec 2026). Nipah virus infection — India. 2026-DON634."
+    },
+    {
+      "id": "outbreak-ebola-bvd-drc-2026",
+      "donId": "2026-DON636",
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "scope": "Global",
+      "region": "DR Congo (8 Provinces)",
+      "pathogen": "Bundibugyo virus (BVD)",
+      "title": "Ebola Disease (Bundibugyo Virus) — Sustained Transmission in DRC",
+      "cases": "13,392",
+      "deaths": "6,710",
+      "cfr": "50.1%",
+      "riskLevel": "high",
+      "riskLabel": "Very High (DRC)",
+      "summary": "As of 15 December 2026, 13,392 confirmed cases, 6,710 deaths, and 3,782 recoveries were reported across 69 health zones and 249 health areas in eight provinces of the Democratic Republic of the Congo.",
+      "exposure": "Human-to-human transmission via direct contact with blood/body fluids; insecurity hampers response corridors.",
+      "history": "Ituri accounts for ~64.5% of cumulative confirmed cases; Nord-Kivu reports a 57.1% CFR. Nigeria declared the end of its imported BVD outbreak on 7 December 2026.",
+      "response": [
+        "WHO updated Temporary Recommendations (25 Nov 2026) covering safe corridors, IPC, border health, and surveillance.",
+        "Five-tier mobility-based risk assessment across States Parties; active clinical trials underway.",
+        "Intensified cross-border screening and laboratory confirmation across neighbouring states."
+      ],
+      "examNote": "Distinguish Bundibugyo virus (BVD) from Zaire (EBOV) and Sudan (SUDV) orthoebolaviruses. WHO risk: Very High in DRC, Low for well-prepared distant countries.",
+      "sourceAgency": "WHO DON",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "citation": "WHO Disease Outbreak News (18 Dec 2026). Ebola disease caused by Bundibugyo virus — Democratic Republic of the Congo. 2026-DON636."
+    },
+    {
+      "id": "outbreak-mers-china-2026",
+      "donId": "2026-DON638",
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "scope": "Global",
+      "region": "Urumqi, Xinjiang, China",
+      "pathogen": "MERS-CoV",
+      "title": "Middle East Respiratory Syndrome (MERS-CoV) Cluster",
+      "cases": "3",
+      "deaths": "1",
+      "cfr": "33.3%",
+      "riskLevel": "moderate",
+      "riskLabel": "Moderate Global",
+      "summary": "On 18 December 2026, China notified WHO of three laboratory-confirmed MERS-CoV cases including one death. All three were over 50 years of age with underlying conditions; none were healthcare workers.",
+      "exposure": "No recent travel outside Urumqi, camel exposure, or epidemiological link among cases identified yet.",
+      "history": "No secondary cases detected among 367 traced contacts so far. WHO is updating its risk assessment as source investigations continue.",
+      "response": [
+        "367 contacts identified and placed under active follow-up with zero secondary cases reported to date.",
+        "Enhanced respiratory surveillance and laboratory investigation into potential undetected exposure sources.",
+        "WHO maintains global MERS-CoV risk at Moderate (prior Jan 2026 assessment) pending full findings."
+      ],
+      "examNote": "MERS-CoV is a high-consequence beta-coronavirus linked primarily to dromedary camels, with nosocomial amplification risk in healthcare settings.",
+      "sourceAgency": "WHO DON",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+      "citation": "WHO Disease Outbreak News (20 Dec 2026). Middle East respiratory syndrome (MERS) — China. 2026-DON638."
+    },
+    {
+      "id": "outbreak-yellow-fever-africa-2026",
+      "donId": "2026-DON637",
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "scope": "Global",
+      "region": "10 Countries, Africa",
+      "pathogen": "Yellow fever virus",
+      "title": "Yellow Fever Outbreaks — WHO African Region",
+      "cases": "164",
+      "deaths": "43+",
+      "cfr": "≥26.2%",
+      "riskLevel": "moderate",
+      "riskLabel": "Moderate Regional",
+      "summary": "Since 1 January 2026, 164 confirmed cases and at least 43 deaths have been reported across 10 African nations, with recent/ongoing activity in Burkina Faso, Côte d'Ivoire, Ghana, and South Sudan.",
+      "exposure": "Infected mosquito bites (Aedes/Haemagogus sylvatic & urban cycles) amid immunity gaps near borders.",
+      "history": "Affected countries: Burkina Faso, Cameroon, CAR, Côte d'Ivoire, Ghana, Guinea, Liberia, Nigeria, South Sudan, and Togo.",
+      "response": [
+        "WHO recommends yellow fever vaccination as the principal preventive measure in high-risk zones.",
+        "Preventive and outbreak-response vaccination campaigns guided by epidemiological risk assessments.",
+        "Enhanced cross-border surveillance, lab confirmation, and community risk communication."
+      ],
+      "examNote": "Relevant to IHR (2005) vaccination certificate rules in India: single-dose 17D yellow fever vaccine provides lifelong validity (effective 10 days post-vaccination); unvaccinated arrivals from endemic nations undergo 6-day quarantine.",
+      "sourceAgency": "WHO DON",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+      "citation": "WHO Disease Outbreak News (18 Dec 2026). Yellow fever — WHO African Region. 2026-DON637."
+    },
+    {
+      "id": "outbreak-mpox-germany-2026",
+      "donId": "2026-DON633",
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "scope": "Global",
+      "region": "Hamburg & Schleswig-Holstein",
+      "pathogen": "Mpox virus (Clade Ia)",
+      "title": "First Mpox Clade Ia Cluster Detected in Germany",
+      "cases": "5",
+      "deaths": "0",
+      "cfr": "0%",
+      "riskLevel": "low",
+      "riskLabel": "Low Global",
+      "summary": "On 11 November 2026, Germany notified WHO of five mpox clade Ia cases (symptom onset 18–27 Oct 2026)—the country's first clade Ia detections and the largest clade Ia cluster outside Africa.",
+      "exposure": "Closely related genomes with markers consistent with prior human-to-human transmission (likely sexual contact).",
+      "history": "Marks evolving clade Ia epidemiology beyond traditional zoonotic spillover in Central Africa. India separately reported ~74 confirmed mpox cases by October 2026 (ICMR Compendium).",
+      "response": [
+        "Genomic sequencing confirmed tightly linked clade Ia MPXV cluster suggesting a common exposure context.",
+        "Case isolation, targeted contact tracing, and risk communication for key populations.",
+        "Reinforces sustained global genomic surveillance across both clades I and II."
+      ],
+      "examNote": "Compare MPXV clades: Clade I (historically higher severity, subdivided into Ia and Ib) vs Clade II (IIb drove the 2022–23 global outbreak).",
+      "sourceAgency": "WHO DON",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "citation": "WHO Disease Outbreak News (18 Dec 2026). Mpox clade Ia — Germany. 2026-DON633."
+    },
+    {
+      "id": "outbreak-arboviral-global-2026",
+      "donId": "2026-DON631",
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "scope": "Global",
+      "region": "Multi-Region (incl. India)",
+      "pathogen": "Dengue, Chikungunya & Zika",
+      "title": "Global Arboviral Surge & El Niño Vector Expansion",
+      "cases": "3M+ dengue",
+      "deaths": "2,000+",
+      "cfr": "Multi-region",
+      "riskLevel": "moderate",
+      "riskLabel": "Elevated (El Niño)",
+      "summary": "WHO's 19 November 2026 rapid risk assessment highlights expanding Aedes aegypti and Aedes albopictus range, unplanned urbanization, and El Niño rainfall shifts driving transmission in new areas.",
+      "exposure": "Day-biting Aedes mosquitoes breeding in domestic/peridomestic water containers.",
+      "history": "Over 3 million dengue cases and 2,000+ deaths reported globally in 2026 (ESCMID Epi Alert, Dec 2026), with India monitoring outbreaks through NCVBDC & IDSP.",
+      "response": [
+        "Integrated vector management: source reduction, larviciding, and targeted adulticiding.",
+        "Early clinical triage and fluid management protocols to minimize severe dengue fatality.",
+        "Strengthened multiplex laboratory diagnostics distinguishing dengue, chikungunya, and Zika."
+      ],
+      "examNote": "Key NCVBDC & epidemiology topic: House Index, Container Index, Breteau Index, and climate-sensitive vector-borne disease surveillance.",
+      "sourceAgency": "WHO DON · ESCMID",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+      "citation": "WHO Disease Outbreak News (3 Dec 2026). Arboviral diseases (chikungunya, dengue, Zika) — Global. 2026-DON631."
+    },
+    {
+      "id": "outbreak-h5n1-usa-2026",
+      "donId": "2026-DON629",
+      "date": "2026-11-24",
+      "dateLabel": "24 Nov 2026",
+      "scope": "Global",
+      "region": "Washington State, USA",
+      "pathogen": "Influenza A(H5N1)",
+      "title": "Human Avian Influenza A(H5N1) — Dairy Farm Workers",
+      "cases": "3",
+      "deaths": "1",
+      "cfr": "33.3%",
+      "riskLevel": "low",
+      "riskLabel": "Low General Public",
+      "summary": "Between 16 October and 4 November 2026, three adult dairy farm workers in Yakima County, Washington State tested positive for influenza A(H5)—including the first fatal case linked to infected dairy cattle.",
+      "exposure": "Occupational exposure to HPAI A(H5N1)-infected dairy cattle or contaminated farm environments.",
+      "history": "No evidence of sustained human-to-human transmission; genetic sequencing matched circulating dairy herd clades.",
+      "response": [
+        "Active monitoring of exposed farm workers and close contacts.",
+        "One Health coordination across agricultural, veterinary, and human health agencies.",
+        "PPE compliance and avoidance of unprotected contact with sick/dead animals or raw dairy."
+      ],
+      "examNote": "One Health surveillance exemplar: sporadic zoonotic spillover vs pandemic potential depends on genetic reassortment and human-to-human transmissibility.",
+      "sourceAgency": "WHO DON",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
+      "citation": "WHO Disease Outbreak News (24 Nov 2026). Influenza A(H5N1) — United States of America. 2026-DON629."
+    },
+    {
+      "id": "outbreak-cvdpv1-syria-2026",
+      "donId": "2026-DON628",
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026",
+      "scope": "Global",
+      "region": "Deir Ez Zor, Syria",
+      "pathogen": "cVDPV1 Poliovirus",
+      "title": "New Circulating Vaccine-Derived Poliovirus Type 1 Cluster",
+      "cases": "3 AFP",
+      "deaths": "0",
+      "cfr": "3 contacts+",
+      "riskLevel": "moderate",
+      "riskLabel": "Outbreak Alert",
+      "summary": "Three confirmed cVDPV1 cases were detected among AFP investigations in Al-Mayadin District as of 13 November 2026, plus VDPV1 in three asymptomatic contacts and 12 additional AFP cases under testing.",
+      "exposure": "Person-to-person faecal-oral transmission in areas with low routine immunization coverage.",
+      "history": "Genetically linked isolates confirm a new cVDPV1 emergence.",
+      "response": [
+        "Accelerated AFP surveillance and laboratory testing of pending cases.",
+        "Outbreak-response polio vaccination planning to close immunity gaps.",
+        "WHO reiterates maintaining high district-level routine polio immunization coverage."
+      ],
+      "examNote": "Distinguish wild poliovirus (WPV) vs vaccine-derived poliovirus (cVDPV). Under GPEI, WPV2 & WPV3 are eradicated globally; India remains polio-free since 2014.",
+      "sourceAgency": "WHO DON",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
+      "citation": "WHO Disease Outbreak News (23 Nov 2026). Circulating vaccine-derived poliovirus type 1 — Syrian Arab Republic. 2026-DON628."
     }
   ]
 }

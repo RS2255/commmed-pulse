@@ -1909,6 +1909,227 @@ button {
 }
 
 /* ==========================================================================
+   Active Outbreak Watch Section
+   ========================================================================== */
+.outbreak-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  flex-wrap: wrap;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.35rem;
+  background: var(--bg-page);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-xs);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ink-secondary);
+}
+
+.outbreak-summary strong {
+  color: var(--ink-primary);
+}
+
+.outbreak-legend {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.outbreak-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+}
+
+.risk-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.risk-dot--high { background: var(--accent-terra); }
+.risk-dot--moderate { background: var(--accent-ochre); }
+.risk-dot--low { background: var(--accent-teal); }
+
+.outbreaks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.outbreak-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1.15rem 1.25rem;
+  background: var(--bg-page);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-sm);
+  transition: transform var(--t-med) var(--ease-out), box-shadow var(--t-med) var(--ease-out), border-color var(--t-fast);
+}
+
+.outbreak-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+  border-color: hsl(36, 16%, 76%);
+}
+
+[data-theme="dark"] .outbreak-card:hover {
+  border-color: hsl(208, 16%, 34%);
+}
+
+.outbreak-card--india {
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.outbreak-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.outbreak-card__don {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+}
+
+.risk-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.18rem 0.48rem;
+  border-radius: var(--radius-xs);
+}
+
+.risk-badge--high {
+  background: var(--accent-terra-soft);
+  color: var(--accent-terra);
+}
+
+.risk-badge--moderate {
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+}
+
+.risk-badge--low {
+  background: var(--accent-teal-soft);
+  color: var(--accent-teal-ink);
+}
+
+.outbreak-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.outbreak-card__title button {
+  text-align: left;
+  padding: 0;
+  font: inherit;
+  color: var(--ink-primary);
+}
+
+.outbreak-card__title button:hover {
+  color: var(--accent-teal-ink);
+}
+
+.outbreak-card__sub {
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  color: var(--ink-secondary);
+  margin: -0.3rem 0 0;
+}
+
+.outbreak-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  padding: 0.65rem 0.75rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-xs);
+}
+
+.outbreak-card--india .outbreak-metrics {
+  background: var(--bg-page);
+}
+
+.outbreak-metric__val {
+  font-family: var(--font-mono);
+  font-size: 1.02rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+
+.outbreak-metric__lbl {
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+  margin-top: 0.1rem;
+}
+
+.outbreak-card__desc {
+  font-size: 0.87rem;
+  line-height: 1.54;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.outbreak-card__exposure {
+  font-size: 0.8rem;
+  color: var(--ink-primary);
+  padding: 0.45rem 0.65rem;
+  background: var(--bg-subtle);
+  border-radius: var(--radius-xs);
+  margin-top: auto;
+}
+
+.outbreak-card__exposure strong {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+  margin-right: 0.35rem;
+}
+
+.outbreak-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--rule-hairline);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .outbreaks-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1024px) {

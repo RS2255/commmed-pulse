@@ -61,7 +61,7 @@
           <span class="mast-stat__lbl">Coverage</span>
         </div>
         <div class="mast-stat">
-          <span class="mast-stat__val">8 MCQs</span>
+          <span class="mast-stat__val" id="stat-total-quiz">10 MCQs</span>
           <span class="mast-stat__lbl">Revision Quiz</span>
         </div>
       </div>
@@ -73,6 +73,7 @@
     <div class="container nav-bar__inner">
       <div class="nav-links" id="nav-links">
         <a href="#briefing" class="nav-link is-active">Lead Briefing</a>
+        <a href="#outbreaks" class="nav-link">Outbreak Watch</a>
         <a href="#updates" class="nav-link">Updates Feed</a>
         <a href="#indicators" class="nav-link">Key Indicators</a>
         <a href="#timeline" class="nav-link">Timeline</a>
@@ -111,7 +112,33 @@
       </div>
     </section>
 
-    <!-- Section 2: Filterable Updates Feed -->
+    <!-- Section 2: Active Outbreak Watch (WHO DON & India) -->
+    <section id="outbreaks" class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-header__kicker">Epidemiological Surveillance · WHO DON &amp; IHR</span>
+            <h2 class="section-header__title">Active Outbreak Watch (Nov–Dec 2026)</h2>
+            <p class="section-header__desc">Verified case counts, deaths, case-fatality ratios, exposure links, and WHO risk assessments for recent outbreaks affecting India and global public health.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="Filter outbreaks by scope">
+            <button type="button" class="is-active" data-ob-filter="All">All</button>
+            <button type="button" data-ob-filter="India">India</button>
+            <button type="button" data-ob-filter="Global">Global</button>
+          </div>
+        </div>
+
+        <div class="outbreak-summary" id="outbreak-summary" aria-label="Outbreak surveillance summary">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="outbreaks-grid" id="outbreaks-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Filterable Updates Feed -->
     <section id="updates" class="section">
       <div class="container">
         <div class="section-header">
@@ -264,7 +291,7 @@
           <div>
             <span class="section-header__kicker">Self-Assessment · NEET-PG · INI-CET · UPSC-CMS</span>
             <h2 class="section-header__title">High-Yield Updates Quiz</h2>
-            <p class="section-header__desc">Test recall on eight verified 2025–2026 Community Medicine updates with instant explanations and source citations.</p>
+            <p class="section-header__desc">Test recall on ten verified 2025–2026 Community Medicine &amp; outbreak updates with instant explanations and source citations.</p>
           </div>
         </div>
 
