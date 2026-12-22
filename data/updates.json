@@ -1,0 +1,1116 @@
+{
+  "meta": {
+    "edition": "December 2026 Edition",
+    "lastVerified": "2026-12-22",
+    "scope": "India & Global Public Health",
+    "note": "All figures reviewed against issuing agencies before merge."
+  },
+  "updates": [
+    {
+      "id": "hpv-1-crore-2026",
+      "lead": true,
+      "category": "Immunization",
+      "kickerTone": "teal",
+      "scope": "India",
+      "date": "2026-11-21",
+      "dateLabel": "21 Nov 2026",
+      "readTime": "5 min read",
+      "highYield": true,
+      "image": "assets/hero_community_health.jpg",
+      "imageAlt": "A public health worker counselling a mother and adolescent daughter in the sunlit courtyard of an Indian primary health centre",
+      "title": "India Crosses 1 Crore HPV Vaccine Doses in Under Nine Months of National Launch",
+      "summary": "Launched on 28 February 2026 in Ajmer for 14-year-old girls, India’s free, voluntary single-dose Gardasil-4 campaign has achieved nearly 87% cumulative coverage with six states reaching 100% of identified targets.",
+      "keyMetric": "1 Cr+ doses · ~87% cohort coverage",
+      "sourceAgency": "MoHFW · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339423",
+      "citation": "Press Information Bureau, Ministry of Health & Family Welfare (21 Nov 2026). India Crosses Historic Milestone of 1 Crore HPV Vaccine Doses Administered in Less Than Nine Months. Release ID: 2339423.",
+      "tags": [
+        "HPV",
+        "Cervical Cancer",
+        "U-WIN",
+        "Gardasil-4",
+        "Adolescent Health"
+      ],
+      "body": [
+        "Following the nationwide launch of India’s HPV Vaccination Campaign by the Prime Minister on 28 February 2026 at Ajmer, Rajasthan, the programme crossed 1 crore administered doses in less than nine months—reaching nearly 87% of the identified annual cohort of approximately 1.2 crore 14-year-old girls (based on RGI 2021 estimates).",
+        "The programme provides a free, safe, and voluntary single dose of the quadrivalent Gardasil-4 vaccine (covering HPV types 6, 11, 16, and 18) with informed parental consent at designated Government health facilities. All sessions run under Medical Officer supervision with 30-minute post-vaccination observation and 24×7 AEFI linkage.",
+        "Six states—Gujarat, Uttar Pradesh, Andhra Pradesh, Mizoram, Madhya Pradesh, and Bihar—have achieved 100% coverage of their identified target populations. In absolute terms, Uttar Pradesh leads with over 29.33 lakh girls vaccinated, followed by Bihar (13.70+ lakh) and Gujarat (7.75+ lakh). Digital tracking, slot booking, and certificates are fully integrated into the U-WIN platform."
+      ],
+      "takeaways": [
+        "Target group: Girls aged 14 years (plus 90-day catch-up window for girls turning 15 after launch).",
+        "Regimen: Single dose of quadrivalent Gardasil-4 (HPV 6, 11, 16, 18) at government cold-chain points.",
+        "Observation & safety: Mandatory 30-minute wait post-vaccination; minor AEFIs are self-limiting.",
+        "Digital backbone: Real-time beneficiary tracking and digital certificates via U-WIN."
+      ],
+      "statsTable": [
+        {
+          "label": "Cumulative doses (by 21 Nov 2026)",
+          "value": "1 Crore+"
+        },
+        {
+          "label": "Target cohort coverage",
+          "value": "~87%"
+        },
+        {
+          "label": "States at 100% target coverage",
+          "value": "6 States"
+        },
+        {
+          "label": "Uttar Pradesh (highest volume)",
+          "value": "29.33 Lakh+"
+        },
+        {
+          "label": "Bihar",
+          "value": "13.70 Lakh+"
+        },
+        {
+          "label": "Gujarat",
+          "value": "7.75 Lakh+"
+        }
+      ],
+      "examNote": "High-yield for NEET-PG / INI-CET / UPSC-CMS: Memorize launch date (28 Feb 2026, Ajmer), target age (14 years), single-dose schedule, Gardasil-4 serotypes (6, 11, 16, 18), and the 4 DCGI-licensed HPV vaccines in India (Cervarix, Gardasil-4, Gardasil-9, Cervavac)."
+    },
+    {
+      "id": "nfhs-6-release-2026",
+      "category": "Demography & Surveys",
+      "kickerTone": "sage",
+      "scope": "India",
+      "date": "2026-08-21",
+      "dateLabel": "May–Aug 2026",
+      "readTime": "6 min read",
+      "highYield": true,
+      "image": null,
+      "title": "NFHS-6 (2023–24) Compendiums Released: Institutional Births Hit 90.6%, Stunting Falls to 29.3%",
+      "summary": "MoHFW and IIPS Mumbai released National, State/UT (29 May 2026) and District Fact Sheets for 715 districts (Aug 2026), showing strong maternal gains alongside persistent wasting and rising adult overweight.",
+      "keyMetric": "Stunting 29.3% · Insurance 60.2%",
+      "sourceAgency": "MoHFW · IIPS",
+      "sourceUrl": "https://www.nfhsiips.in/nfhsuser/release-details.php",
+      "citation": "International Institute for Population Sciences (IIPS) & MoHFW (May–Aug 2026). National Family Health Survey (NFHS-6), 2023–24: India, State/UT & District Fact Sheets.",
+      "tags": [
+        "NFHS-6",
+        "MCH",
+        "Nutrition",
+        "Stunting",
+        "TFR",
+        "Health Insurance"
+      ],
+      "body": [
+        "Conducted across 715 districts between May 2023 and December 2024 (covering 6.79 lakh households; excluding Manipur), NFHS-6 serves as the sixth benchmark survey for India’s population, health, and nutrition indicators. National and State/UT fact sheets were released on 29 May 2026, followed by District Fact Sheet compendiums on 20–21 August 2026.",
+        "Maternal and newborn care reached new highs: institutional births rose from 88.6% (NFHS-5) to 90.6%, skilled birth attendance climbed to 91.3%, and first-trimester ANC registration increased from 70.0% to 76.2%. Households with at least one member covered by health insurance jumped from 41% to 60.2%.",
+        "Child nutrition presents a nuanced double burden: under-five stunting fell notably from 35.5% to 29.3% and severe wasting declined from 7.7% to 5.2%, yet overall wasting barely budged (19.3% to 19.0%). Meanwhile, 30.7% of women aged 15–49 are overweight or obese alongside 19.7% who are underweight."
+      ],
+      "takeaways": [
+        "Total Fertility Rate (TFR) stabilised at 2.0 (below 2.1 replacement); CPR rose from 66.7% to 69.1%.",
+        "Full immunization (12–23 months, card-based) reached 87.1% (up from 83.8%); Rotavirus surged to 85.4%.",
+        "Women’s digital access doubled: internet use jumped from 33.3% (NFHS-5) to 64.3% (NFHS-6).",
+        "New NFHS-6 domains added: DBT, self-help groups (SHGs), digital literacy, and digital financial transactions."
+      ],
+      "statsTable": [
+        {
+          "label": "Institutional births",
+          "value": "90.6% (vs 88.6%)"
+        },
+        {
+          "label": "Skilled birth attendance",
+          "value": "91.3% (vs 89.4%)"
+        },
+        {
+          "label": "Under-5 stunting",
+          "value": "29.3% (vs 35.5%)"
+        },
+        {
+          "label": "Under-5 severe wasting",
+          "value": "5.2% (vs 7.7%)"
+        },
+        {
+          "label": "Under-5 wasting (overall)",
+          "value": "19.0% (vs 19.3%)"
+        },
+        {
+          "label": "Households with health insurance",
+          "value": "60.2% (vs 41%)"
+        }
+      ],
+      "examNote": "Always cite the exact survey round when answering exam questions: NFHS-6 (2023–24, released May 2026) vs SRS Statistical Report 2024 (which reports TFR 1.9 and IMR 24). Stunting fell sharply; wasting remains a key policy concern."
+    },
+    {
+      "id": "tb-mukt-bharat-oct-2026",
+      "category": "Communicable Diseases",
+      "kickerTone": "teal",
+      "scope": "India",
+      "date": "2026-10-13",
+      "dateLabel": "13 Oct 2026",
+      "readTime": "5 min read",
+      "highYield": true,
+      "image": "assets/feature_diagnostics.jpg",
+      "imageAlt": "A sunlit modern primary health centre room with a portable digital chest X-ray display on a tablet stand",
+      "title": "TB Mukt Bharat Abhiyaan: 21% Incidence Drop, BPaLM Rollout & Youth-Led JOSH Campaign",
+      "summary": "India’s TB treatment coverage reached 92% with 28.1 crore screenings, 15,000+ patients initiated on the 6-month BPaLM regimen, AI triage tools, and the pilot JOSH campaign across 55 districts.",
+      "keyMetric": "21% incidence drop · 92% coverage",
+      "sourceAgency": "MoHFW · PIB · WHO",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2322820&reg=48&lang=1",
+      "citation": "Press Information Bureau, MoHFW (13 Oct 2026). Towards a TB-Free India: Progress, Innovation and Community Participation. Release ID: 2322820.",
+      "tags": [
+        "NTEP",
+        "TB",
+        "BPaLM",
+        "AI Diagnostics",
+        "JOSH Campaign",
+        "Ni-kshay"
+      ],
+      "body": [
+        "Citing WHO’s Global Tuberculosis Report 2025, MoHFW confirmed that India’s annual TB incidence fell by 21% between 2015 and 2024 (from 237 to 187 per lakh population), outpacing the global decline of 12%. TB-related mortality fell 28% over the same period, while treatment coverage reached 92% (versus 78% globally) and treatment success hit 90%.",
+        "Under the expanded TB Mukt Bharat Abhiyaan, cumulative screenings crossed 28.1 crore, over 20 lakh individuals received TB Preventive Treatment (TPT), and 46,118 Gram Panchayats achieved TB-free certification. For drug-resistant TB, more than 15,000 MDR/RR-TB patients have been initiated on the shorter, safer 6-month BPaLM regimen (Bedaquiline, Pretomanid, Linezolid, Moxifloxacin).",
+        "Technology is accelerating outreach: over 500 AI-enabled handheld chest X-ray units (with 1,500 more being supplied) drove a 34-fold rise in X-ray screening. Deployed tools include Cough Against TB acoustic AI (1.62+ lakh screened), DeepCXR radiology AI (8 States/UTs), Adverse Outcome Prediction (27% fewer adverse outcomes), and the TB Mukt Bharat App with its AI chatbot “Khushi”."
+      ],
+      "takeaways": [
+        "JOSH (Joint Squad for Health) launched 13 Oct 2026 across 11 states & 55 pilot districts (MY Bharat + NCC + Class-I officer).",
+        "Nikshay Poshan Yojana provides ₹1,000/month DBT nutritional support (₹4,454.68 crore disbursed to 1.38 crore beneficiaries).",
+        "Ayushman Arogya Mandirs reached 1,87,250 centres nationwide as of 13 October 2026.",
+        "Diagnostic network: 9,800+ rapid molecular testing facilities and 107 culture/DST labs."
+      ],
+      "statsTable": [
+        {
+          "label": "India TB incidence (2024)",
+          "value": "187 / lakh (−21%)"
+        },
+        {
+          "label": "Treatment coverage vs global",
+          "value": "92% vs 78%"
+        },
+        {
+          "label": "Treatment success rate",
+          "value": "90% vs 88%"
+        },
+        {
+          "label": "MDR/RR-TB on BPaLM",
+          "value": "15,000+ patients"
+        },
+        {
+          "label": "TB-free certified Gram Panchayats",
+          "value": "46,118"
+        },
+        {
+          "label": "Nikshay Poshan Yojana DBT",
+          "value": "₹1,000 / month"
+        }
+      ],
+      "examNote": "Know BPaLM drugs (Bedaquiline, Pretomanid, Linezolid, Moxifloxacin — 6 months), Nikshay Poshan Yojana enhanced amount (₹1,000/month), toll-free helpline (1800-11-6666), and the 3 AI tools (Cough Against TB, DeepCXR, Khushi chatbot)."
+    },
+    {
+      "id": "srs-2024-mmr-2026",
+      "category": "Demography & Surveys",
+      "kickerTone": "sage",
+      "scope": "India",
+      "date": "2026-05-28",
+      "dateLabel": "May 2026",
+      "readTime": "4 min read",
+      "highYield": true,
+      "image": null,
+      "title": "SRS 2024 Statistical Report & MMR Bulletin: India’s TFR Dips to 1.9, MMR Edges to 87",
+      "summary": "India’s demographic transition accelerates as TFR falls below replacement to 1.9 and IMR drops to 24 per 1,000 live births, while Maternal Mortality Ratio declines marginally from 88 to 87.",
+      "keyMetric": "TFR 1.9 · IMR 24 · MMR 87",
+      "sourceAgency": "RGI · SRS",
+      "sourceUrl": "https://ghdx.healthdata.org/series/india-sample-registration-system-srs",
+      "citation": "Office of the Registrar General & Census Commissioner, India (May 2026). Sample Registration System (SRS) Statistical Report 2024 & Special Bulletin on Maternal Mortality 2022–24.",
+      "tags": [
+        "SRS 2024",
+        "TFR",
+        "IMR",
+        "MMR",
+        "U5MR",
+        "Demography"
+      ],
+      "body": [
+        "The Sample Registration System (SRS) Statistical Report 2024 marks a milestone in India’s demographic transition: the Total Fertility Rate (TFR) has fallen to 1.9—decisively below the replacement threshold of 2.1—while the Crude Birth Rate (CBR) stands at 18.3 per 1,000 population.",
+        "Child survival continues its decade-long improvement. Over 2014–2024, Infant Mortality Rate (IMR) declined from 39 to 24 per 1,000 live births, Neonatal Mortality Rate (NMR) fell from 26 to 18, and Under-5 Mortality Rate (U5MR) dropped from 45 to 28. UN-IGME 2025 (released March 2026) confirmed India’s 79% U5MR decline since 1990 outpaces the global 61%.",
+        "Conversely, the SRS 2022–24 Special Bulletin on Maternal Mortality shows progress nearing a plateau, moving only one point from 88 (2021–23) to 87 per 100,000 live births—highlighting the urgent push needed in EAG states to reach SDG 3.1 (<70 by 2030). NCDs accounted for 60% of all deaths in 2022–24."
+      ],
+      "takeaways": [
+        "Working-age population (15–59 yrs): 66.4%; ageing population (60+ yrs): 9.7% (signals need for geriatric care).",
+        "Mean age at marriage for females reached 23.1 years.",
+        "Interstate MMR divide persists: Southern states like Kerala & Andhra Pradesh achieved ≤30, well below the SDG 70 target.",
+        "Policy implications: Shifting priority from population control toward healthy ageing, neonatal care, and NCD prevention."
+      ],
+      "statsTable": [
+        {
+          "label": "Total Fertility Rate (TFR)",
+          "value": "1.9"
+        },
+        {
+          "label": "Crude Birth Rate (CBR)",
+          "value": "18.3 / 1,000"
+        },
+        {
+          "label": "Infant Mortality Rate (IMR)",
+          "value": "24 / 1,000 LB"
+        },
+        {
+          "label": "Neonatal Mortality Rate (NMR)",
+          "value": "18 / 1,000 LB"
+        },
+        {
+          "label": "Under-5 Mortality Rate (U5MR)",
+          "value": "28 / 1,000 LB"
+        },
+        {
+          "label": "Maternal Mortality Ratio (2022–24)",
+          "value": "87 / 100,000 LB"
+        }
+      ],
+      "examNote": "Distinguish SDG 3.1 target (MMR <70 per 100,000 LB by 2030) from SDG 3.2 (NMR ≤12, U5MR ≤25 per 1,000 LB by 2030). India’s NMR (18) now makes up three-quarters of all infant deaths."
+    },
+    {
+      "id": "uip-td-vaccine-2026",
+      "category": "Immunization",
+      "kickerTone": "teal",
+      "scope": "India",
+      "date": "2026-03-17",
+      "dateLabel": "17 Mar 2026",
+      "readTime": "4 min read",
+      "highYield": true,
+      "image": "assets/feature_immunization.jpg",
+      "imageAlt": "Glass vaccine vials resting beside a muted teal cold-chain medical carrier on warm stone surface",
+      "title": "National Vaccination Day 2026: Indigenous Td Vaccine & Zero-Dose Children Halved to 0.06%",
+      "summary": "MoHFW highlighted programme-level full immunization coverage reaching 98.4% in January 2026 alongside the launch of an indigenously manufactured tetanus-diphtheria (Td) vaccine.",
+      "keyMetric": "Zero-dose 0.06% · Indigenous Td",
+      "sourceAgency": "MoHFW · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241079&reg=1&lang=1",
+      "citation": "MoHFW Backgrounder (17 Mar 2026). Celebrating the Power of Vaccines: National Vaccination Day 2026. Press Information Bureau, New Delhi.",
+      "tags": [
+        "UIP",
+        "Td Vaccine",
+        "Zero-Dose",
+        "Measles-Rubella",
+        "Mission Indradhanush"
+      ],
+      "body": [
+        "Marking National Vaccination Day (16 March), MoHFW reported major milestones in India’s Universal Immunization Programme (UIP): administrative full immunization coverage reached 98.4% as of January 2026, compared with 62% in 2015. Simultaneously, the share of zero-dose children dropped nearly by half—from 0.11% in 2023 to 0.06% in 2024.",
+        "Alongside the national HPV launch, India introduced an indigenously manufactured tetanus-diphtheria (Td) vaccine in 2026, bolstering vaccine self-reliance and replacing standalone TT boosters in maternal and adolescent immunization.",
+        "These gains build on the National Zero Measles-Rubella Elimination Campaign 2025–26 (launched 24 April 2025), backed by HMIS 2024–25 coverage of 93.7% for MR-1 and 92.2% for MR-2."
+      ],
+      "takeaways": [
+        "Administrative UIP coverage (98.4%, Jan 2026) differs in methodology from survey-based NFHS-6 coverage (87.1% card-based).",
+        "Zero-dose children halved from 0.11% (2023) to 0.06% (2024).",
+        "Two headline 2026 additions: National HPV vaccination + indigenous Td vaccine.",
+        "Note: Six new UIP vaccines introduced nationwide since 2014 (before HPV)."
+      ],
+      "statsTable": [
+        {
+          "label": "Full immunisation (Jan 2026, admin)",
+          "value": "98.4%"
+        },
+        {
+          "label": "Zero-dose children (2024)",
+          "value": "0.06% (vs 0.11%)"
+        },
+        {
+          "label": "MR-1 coverage (HMIS 2024–25)",
+          "value": "93.7%"
+        },
+        {
+          "label": "MR-2 coverage (HMIS 2024–25)",
+          "value": "92.2%"
+        }
+      ],
+      "examNote": "Important methodological distinction: when asked \"Full immunization coverage\", check whether the stem cites NFHS-6 survey data (87.1%, card-based, 12–23 mo) or MoHFW National Vaccination Day administrative data (98.4%, Jan 2026)."
+    },
+    {
+      "id": "who-pandemic-hub-2026",
+      "category": "Global Health",
+      "kickerTone": "terra",
+      "scope": "Global",
+      "date": "2026-10-12",
+      "dateLabel": "12 Oct 2026",
+      "readTime": "4 min read",
+      "highYield": true,
+      "image": null,
+      "title": "WHO Pandemic Hub Strategy 2026–2030 Sets 24-Hour Global Outbreak Detection Target",
+      "summary": "Launched in Berlin, the five-year public health intelligence strategy aims for every country to detect and understand emerging health threats within 24 hours by 2030.",
+      "keyMetric": "24-hour detection goal by 2030",
+      "sourceAgency": "WHO",
+      "sourceUrl": "https://reliefweb.int/report/world/public-health-intelligence-safer-world-who-hub-pandemic-and-epidemic-intelligence-strategy-2026-2030",
+      "citation": "World Health Organization (12 Oct 2026). Public Health Intelligence for a Safer World: WHO Hub for Pandemic and Epidemic Intelligence Strategy 2026–2030. Berlin.",
+      "tags": [
+        "WHO",
+        "Epidemic Intelligence",
+        "IHR",
+        "Surveillance",
+        "Pandemic Preparedness"
+      ],
+      "body": [
+        "On 12 October 2026 in Berlin, the WHO launched a new five-year strategy (2026–2030) for its Hub for Pandemic and Epidemic Intelligence, establishing an ambitious global benchmark: enabling every country to detect and understand emerging public health threats within 24 hours of emergence by 2030.",
+        "The strategy emphasizes collaborative surveillance, real-time genomic and syndromic data integration, open-source epidemic intelligence analytics, and interoperability across national public health agencies so outbreaks can be contained before escalating into international emergencies.",
+        "Complementing this launch, WHO’s December 2026 review of 2025 global intelligence activities recorded 40 Disease Outbreak News (DON) reports and 27 dedicated emergency situation reports—led by global mpox (63%), cholera (25.9%), and the Sudan conflict humanitarian crisis (11.1%)."
+      ],
+      "takeaways": [
+        "2030 goal: Detect and characterize new outbreaks within 24 hours of appearance worldwide.",
+        "Core pillar: Collaborative surveillance combining One Health, lab/genomic, and event-based intelligence.",
+        "Top 2025 WHO sitrep hazards: Mpox (17/27), Cholera (7/27), Sudan conflict crisis (3/27).",
+        "Top 2025 DON hazards: Sudan virus disease (10%), measles (7.5%), MERS-CoV (7.5%)."
+      ],
+      "statsTable": [
+        {
+          "label": "Target detection window (2030)",
+          "value": "≤24 hours"
+        },
+        {
+          "label": "WHO DON reports published (2025)",
+          "value": "40 reports"
+        },
+        {
+          "label": "Emergency sitreps (2025)",
+          "value": "27 sitreps"
+        },
+        {
+          "label": "Share of sitreps on mpox",
+          "value": "63.0%"
+        }
+      ],
+      "examNote": "Links directly to International Health Regulations (IHR) surveillance core capacities and Integrated Disease Surveillance Programme (IDSP) / IHIP event-based reporting frameworks in India."
+    },
+    {
+      "id": "who-unicef-obesity-ncd-2026",
+      "category": "NCDs & Nutrition",
+      "kickerTone": "ochre",
+      "scope": "Global",
+      "date": "2026-11-18",
+      "dateLabel": "Nov 2026",
+      "readTime": "4 min read",
+      "highYield": false,
+      "image": null,
+      "title": "21 Countries Join WHO & UNICEF Global Call to Action on Obesity and Early NCD Prevention",
+      "summary": "As NCDs drive roughly three-quarters of global deaths and over a billion live with obesity, global and Indian policies pivot toward front-line prevention—including India’s 10% edible oil reduction drive.",
+      "keyMetric": "1B+ living with obesity · 10% oil cut",
+      "sourceAgency": "WHO · UNICEF · WEF",
+      "sourceUrl": "https://www.weforum.org/stories/health-and-healthcare-systems/global-health-stories-2026",
+      "citation": "World Economic Forum & WHO/UNICEF (Nov–Dec 2026). Global Call to Action on Obesity & 5 Global Health Stories That Defined 2026.",
+      "tags": [
+        "Obesity",
+        "NCDs",
+        "Nutrition",
+        "Healthy Ageing",
+        "Eat Right India"
+      ],
+      "body": [
+        "In November 2026, 21 countries joined WHO and UNICEF in launching a coordinated global call to action on obesity, shifting focus from costly late-stage disease management toward population-wide prevention, food-environment reform, and equitable access to care.",
+        "More than one billion people worldwide now live with obesity—a primary driver of type 2 diabetes, cardiovascular disease, and several cancers. The year also saw pharmacological milestones, including US approval of Eli Lilly’s oral GLP-1 therapy in April 2026, underscoring the policy debate over affordability in LMICs.",
+        "In India, where NCDs cause 60% of deaths (SRS 2022–24) and 30.7% of women aged 15–49 are overweight or obese (NFHS-6), national efforts pair the Prime Minister’s clarion call to cut daily edible oil intake by 10% with Eat Right India, Fit India, and population-based NCD screening at Ayushman Arogya Mandirs."
+      ],
+      "takeaways": [
+        "NCDs account for ~75% of global deaths and 60% of deaths in India (SRS 2022–24).",
+        "June 2026 \"Longevity Dividend\" report: physical activity, fall prevention & hearing aids could save >$5.8T by 2040.",
+        "India’s response integrates oil-intake reduction (−10%), Yoga/wellness sessions, and NP-NCD screening at AAMs.",
+        "Highlights the urgent need to tackle dual burden of undernutrition and overnutrition together."
+      ],
+      "statsTable": [
+        {
+          "label": "Global obesity burden",
+          "value": "1 Billion+ people"
+        },
+        {
+          "label": "Countries in Nov 2026 WHO/UNICEF call",
+          "value": "21 countries"
+        },
+        {
+          "label": "India NCD share of deaths (SRS)",
+          "value": "60%"
+        },
+        {
+          "label": "Women 15–49 overweight/obese (NFHS-6)",
+          "value": "30.7%"
+        }
+      ],
+      "examNote": "Useful for essay/viva questions on epidemiological transition, double burden of malnutrition, and primordial prevention strategies in National Programme for Prevention & Control of NCDs (NP-NCD)."
+    },
+    {
+      "id": "who-hiv-guidelines-2026",
+      "category": "Communicable Diseases",
+      "kickerTone": "terra",
+      "scope": "Global",
+      "date": "2026-06-24",
+      "dateLabel": "Jun–Jul 2026",
+      "readTime": "3 min read",
+      "highYield": false,
+      "image": null,
+      "title": "WHO Releases Consolidated HIV Service Delivery Guidelines Amid 18% Global Funding Drop",
+      "summary": "WHO updated service-delivery guidance in June 2026 to streamline differentiated HIV care just as UNAIDS warned of an 18% decline in international HIV funding.",
+      "keyMetric": "−18% int’l HIV funding (2025)",
+      "sourceAgency": "WHO · UNAIDS",
+      "sourceUrl": "https://www.who.int/publications/who-guidelines",
+      "citation": "World Health Organization (June 2026). Consolidated Guidelines on HIV: Service Delivery. HTH Department, Geneva.",
+      "tags": [
+        "HIV/AIDS",
+        "WHO Guidelines",
+        "Health Financing",
+        "UHC"
+      ],
+      "body": [
+        "WHO’s HIV, Tuberculosis, Hepatitis & STIs Department published its updated Consolidated Guidelines on HIV: Service Delivery in June 2026, emphasizing simplified, people-centred, differentiated service delivery and stronger primary-care integration.",
+        "The release arrived amid mounting fiscal strain: UNAIDS warned that international funding for the HIV response dropped 18% in 2025 to its lowest level in nearly two decades, while OECD projected further cuts to development assistance for health in 2026.",
+        "Global health leaders have signalled that closing the gap between biomedical innovation and sustainable domestic financing will take centre stage at the 2027 UN High-Level Meeting on Universal Health Coverage."
+      ],
+      "takeaways": [
+        "Consolidated guidelines reinforce differentiated service delivery (DSD) to maximize efficiency per dollar.",
+        "Development assistance for health fell to $50B in 2024 with further drops projected in 2025–2026.",
+        "Sets the policy agenda for the 2027 UN High-Level Meeting on Universal Health Coverage."
+      ],
+      "statsTable": [
+        {
+          "label": "Int’l HIV funding drop (2025)",
+          "value": "−18%"
+        },
+        {
+          "label": "Global health aid (2024)",
+          "value": "$50 Billion"
+        },
+        {
+          "label": "Guideline release",
+          "value": "June 2026"
+        }
+      ],
+      "examNote": "Important for Public Health Administration & International Health topics: understand how global health financing shifts threaten vertical programmes and accelerate the push toward domestic UHC integration."
+    },
+    {
+      "id": "icmr-mpox-compendium-2026",
+      "category": "Communicable Diseases",
+      "kickerTone": "terra",
+      "scope": "India",
+      "date": "2026-10-30",
+      "dateLabel": "Oct 2026",
+      "readTime": "3 min read",
+      "highYield": false,
+      "image": null,
+      "title": "ICMR 2026 Compendium Notes ~74 Confirmed Mpox Cases in India & Ongoing Biosafety Guidance",
+      "summary": "As WHO recorded mpox as its top emergency sitrep hazard (63%), ICMR’s 2026 compendium documented India’s surveillance posture, laboratory confirmation network, and capacity-building programmes.",
+      "keyMetric": "~74 confirmed cases in India",
+      "sourceAgency": "ICMR · WHO",
+      "sourceUrl": "https://www.icmr.gov.in/",
+      "citation": "Indian Council of Medical Research (2026). Research in Action & Impact in Practice: ICMR Compendium 2026. New Delhi.",
+      "tags": [
+        "Mpox",
+        "ICMR",
+        "Surveillance",
+        "Emerging Infections"
+      ],
+      "body": [
+        "According to the ICMR Compendium 2026, India had reported approximately 74 confirmed mpox cases by October 2026, managed through heightened point-of-entry screening, decentralized VRDL testing capacity, and clinical isolation protocols.",
+        "Globally, WHO’s December 2026 intelligence report noted that 17 of 27 emergency situation reports issued in 2025 focused on the ongoing mpox outbreak, underscoring sustained global transmission risk.",
+        "ICMR also strengthened national research capacity in late 2026—launching a three-day hands-on training programme on Systematic Review and Meta-analysis (2–4 December 2026, New Delhi) and new extramural public health research grants under ICMR-CHAMP."
+      ],
+      "takeaways": [
+        "India reported ~74 confirmed mpox cases by October 2026 (ICMR Compendium 2026).",
+        "Diagnostic preparedness anchored by ICMR-NIV Pune and network of Viral Research & Diagnostic Laboratories (VRDLs).",
+        "ICMR conducted hands-on Systematic Review & Meta-analysis training (Dec 2–4, 2026)."
+      ],
+      "statsTable": [
+        {
+          "label": "Confirmed mpox cases (India, Oct 2026)",
+          "value": "~74"
+        },
+        {
+          "label": "WHO 2025 mpox sitreps",
+          "value": "17 of 27 (63%)"
+        }
+      ],
+      "examNote": "Keep current on emerging/re-emerging zoonoses, case definition updates, and the role of ICMR’s VRDL network in rapid epidemic diagnostics."
+    },
+    {
+      "id": "nha-health-finance-2026",
+      "category": "Policy & Health Systems",
+      "kickerTone": "ochre",
+      "scope": "India",
+      "date": "2026-11-27",
+      "dateLabel": "Nov 2026",
+      "readTime": "3 min read",
+      "highYield": true,
+      "image": null,
+      "title": "National Health Accounts Update: Out-of-Pocket Spending Drops to 43.4%, Govt Share 1.48% GDP",
+      "summary": "Health financing indicators show steady reduction in catastrophic out-of-pocket burden from 64.2% (2013–14) to 43.4% (2022–23), though public spending still trails the NHP 2017 target of 2.5% of GDP.",
+      "keyMetric": "OOPE 43.4% · GHE 1.48% GDP",
+      "sourceAgency": "MoHFW · NHA",
+      "sourceUrl": "https://mohfw-dohfw.gov.in/static/uploads/2026/06/cb5989724e38171c770da36265e9161a.pdf",
+      "citation": "National Health Accounts Estimates for India (2022–23), cited in MoHFW Annual Report 2025–26 & Community Medicine briefings (Nov 2026).",
+      "tags": [
+        "Health Economics",
+        "OOPE",
+        "NHP 2017",
+        "UHC",
+        "Ayushman Bharat"
+      ],
+      "body": [
+        "Latest National Health Accounts (2022–23) benchmarks highlight structural progress in financial risk protection: India’s Out-of-Pocket Expenditure (OOPE) as a share of Total Health Expenditure (THE) fell sharply from 64.2% in 2013–14 to 43.4% in 2022–23.",
+        "Total Health Expenditure stood at 3.37% of GDP, with Government Health Expenditure (GHE) rising to 1.48% of GDP—substantial progress toward reducing household impoverishment, though still shy of the National Health Policy 2017 target of 2.5% of GDP.",
+        "Paired with NFHS-6 findings showing household health insurance coverage expanding from 41% to 60.2%, and 1,87,250 operational Ayushman Arogya Mandirs (Oct 2026), primary care and risk-pooling continue reshaping Indian health economics."
+      ],
+      "takeaways": [
+        "Out-of-Pocket Expenditure (OOPE): down 20.8 percentage points in under a decade (64.2% → 43.4%).",
+        "NHP 2017 target comparison: Current GHE 1.48% of GDP vs target 2.5% of GDP.",
+        "NFHS-6 complements financial data: 60.2% of households now have health insurance coverage."
+      ],
+      "statsTable": [
+        {
+          "label": "Total Health Expenditure (% GDP)",
+          "value": "3.37%"
+        },
+        {
+          "label": "Govt Health Expenditure (% GDP)",
+          "value": "1.48% (target 2.5%)"
+        },
+        {
+          "label": "Out-of-Pocket Expenditure (% THE)",
+          "value": "43.4% (vs 64.2%)"
+        },
+        {
+          "label": "Ayushman Arogya Mandirs (Oct 2026)",
+          "value": "1,87,250"
+        }
+      ],
+      "examNote": "Classic Community Medicine viva/MCQ comparison: Total Health Expenditure vs Government Health Expenditure vs OOPE (% THE), and the NHP 2017 target of 2.5% of GDP."
+    },
+    {
+      "id": "trachoma-elimination-ntd",
+      "category": "Communicable Diseases",
+      "kickerTone": "sage",
+      "scope": "India",
+      "date": "2026-09-15",
+      "dateLabel": "2024–2026",
+      "readTime": "3 min read",
+      "highYield": true,
+      "image": null,
+      "title": "Trachoma Elimination Milestone & World Malaria Day 2026 Global Progress",
+      "summary": "WHO validated India among 33 countries globally to have eliminated trachoma as a public health problem via the SAFE strategy, while 47 nations are now certified malaria-free.",
+      "keyMetric": "Trachoma-free · 47 malaria-free nations",
+      "sourceAgency": "WHO · NPCBVI",
+      "sourceUrl": "https://www.business-standard.com/india-news/india-reaffirms-global-health-commitment-at-78th-world-health-assembly-125052101021_1.html",
+      "citation": "WHO (8 Oct 2024) & WHA78 / World Malaria Day (25 Apr 2026). Disease Elimination Milestones in NTDs and Vector-Borne Diseases.",
+      "tags": [
+        "Trachoma",
+        "SAFE Strategy",
+        "Malaria",
+        "NTDs",
+        "Elimination"
+      ],
+      "body": [
+        "WHO officially validated India as having eliminated trachoma as a public health problem (8 October 2024), joining Nepal and Myanmar in the South-East Asia Region—and part of a global tally reaching 33 countries by September 2026. Beginning with the National Trachoma Control Program in 1963 and integrated into NPCBVI, India drove prevalence from 4% (2005) down to 0.008% using WHO’s SAFE strategy.",
+        "India reaffirmed at the 78th World Health Assembly its commitment to next-wave eliminations: TB, leprosy, lymphatic filariasis, measles-rubella, and kala-azar.",
+        "On World Malaria Day (25 April 2026 — theme: “Driven to End Malaria: Now We Can. Now We Must”), WHO reported that 2.3 billion cases and 14 million deaths have been averted since 2000, with 47 countries certified malaria-free and endemic countries dropping from 108 to 80."
+      ],
+      "takeaways": [
+        "SAFE strategy: Surgery, Antibiotics (azithromycin), Facial cleanliness, Environmental improvement (WASH).",
+        "Trachoma elimination achieved as a \"public health problem\" (distinct from interruption of transmission / eradication).",
+        "World Malaria Day 2026 theme: \"Driven to End Malaria: Now We Can. Now We Must\"."
+      ],
+      "statsTable": [
+        {
+          "label": "Countries eliminating trachoma (Sept 2026)",
+          "value": "33 countries"
+        },
+        {
+          "label": "Countries certified malaria-free (Apr 2026)",
+          "value": "47 countries"
+        },
+        {
+          "label": "Malaria-endemic nations (2000 → 2024)",
+          "value": "108 → 80"
+        }
+      ],
+      "examNote": "Always distinguish Control vs Elimination as a Public Health Problem vs Elimination of Transmission vs Eradication. Also memorize the 2026 World Malaria Day theme and SAFE acronym."
+    },
+    {
+      "id": "nmc-cbme-differentiated-tb",
+      "category": "Policy & Health Systems",
+      "kickerTone": "teal",
+      "scope": "India",
+      "date": "2026-07-01",
+      "dateLabel": "2025–2026",
+      "readTime": "3 min read",
+      "highYield": false,
+      "image": null,
+      "title": "NMC CBME 2024 Curriculum Hours & NTEP Differentiated TB Care Guidance",
+      "summary": "Updated Community Medicine teaching allocations embed the Family Adoption Programme across MBBS phases alongside MoHFW’s March 2025 National Guidance on Differentiated TB Care.",
+      "keyMetric": "249 core hrs + 60 FAP hrs",
+      "sourceAgency": "NMC · CTD",
+      "sourceUrl": "https://tbcindia.mohfw.gov.in/guidelines/",
+      "citation": "National Medical Commission (CBME Guidelines 2024) & Central TB Division, MoHFW (March 2025). National Guidance on Differentiated TB Care.",
+      "tags": [
+        "CBME",
+        "Family Adoption",
+        "Differentiated TB Care",
+        "Medical Education"
+      ],
+      "body": [
+        "Under NMC’s Competency-Based Medical Education (CBME) 2024 guidelines, Community Medicine spans every MBBS phase: 40 hours in Phase 1, 59 hours in Phase 2 (including Family Adoption Programme integration), and 150 hours in Phase 3 Part 1—plus dedicated Family Adoption Programme hours in Phase 1 (24 hrs) and Phase 3 Part 1 (36 hrs).",
+        "Programmatically, the Central TB Division’s National Guidance on Differentiated TB Care (March 2025) prioritizes risk stratification at diagnosis to rapidly identify severely ill patients (severe undernutrition, respiratory insufficiency, poor performance status) for timely inpatient stabilization and mortality reduction.",
+        "Together, these updates emphasize community-embedded training, early clinical triage, and real-world epidemiological reasoning over rote memorization."
+      ],
+      "takeaways": [
+        "NMC CBME 2024 Phase-wise hours: Phase 1 (40 + 24 FAP), Phase 2 (59), Phase 3 Pt 1 (150 + 36 FAP).",
+        "Differentiated TB Care (Mar 2025) targets early identification of high-risk TB patients to cut mortality.",
+        "Ten NMC subject goals anchor national exam syllabi (epidemiology, biostatistics, national programmes, nutrition, BCC)."
+      ],
+      "statsTable": [
+        {
+          "label": "Phase 1 (Core + FAP)",
+          "value": "40 + 24 hrs"
+        },
+        {
+          "label": "Phase 2",
+          "value": "59 hrs"
+        },
+        {
+          "label": "Phase 3 Part 1 (Core + FAP)",
+          "value": "150 + 36 hrs"
+        },
+        {
+          "label": "Differentiated TB Care guidance",
+          "value": "March 2025"
+        }
+      ],
+      "examNote": "Faculty & PG residents: align journal-club discussions and undergraduate postings with the 10 NMC CBME 2024 Community Medicine goals and March 2025 Differentiated TB Care triage checklist."
+    }
+  ],
+  "charts": {
+    "nfhs": {
+      "title": "NFHS-5 (2019–21) vs NFHS-6 (2023–24): Key Maternal & Child Indicators",
+      "subtitle": "National comparison (%) across core Community Medicine indicators released May 2026.",
+      "type": "grouped-bar",
+      "unit": "%",
+      "maxVal": 100,
+      "series": [
+        {
+          "name": "NFHS-5 (2019–21)",
+          "key": "prev",
+          "color": "var(--ink-muted)"
+        },
+        {
+          "name": "NFHS-6 (2023–24)",
+          "key": "curr",
+          "color": "var(--accent-teal)"
+        }
+      ],
+      "items": [
+        {
+          "label": "Institutional\nBirths",
+          "prev": 88.6,
+          "curr": 90.6,
+          "note": "+2.0 pp"
+        },
+        {
+          "label": "Skilled Birth\nAttendance",
+          "prev": 89.4,
+          "curr": 91.3,
+          "note": "+1.9 pp"
+        },
+        {
+          "label": "1st Trimester\nANC",
+          "prev": 70,
+          "curr": 76.2,
+          "note": "+6.2 pp"
+        },
+        {
+          "label": "IFA 100+\nDays",
+          "prev": 44.1,
+          "curr": 54.9,
+          "note": "+10.8 pp"
+        },
+        {
+          "label": "Full Immun.\n(card-based)",
+          "prev": 83.8,
+          "curr": 87.1,
+          "note": "+3.3 pp"
+        },
+        {
+          "label": "Health Ins.\n(households)",
+          "prev": 41,
+          "curr": 60.2,
+          "note": "+19.2 pp"
+        },
+        {
+          "label": "U5\nStunting",
+          "prev": 35.5,
+          "curr": 29.3,
+          "note": "−6.2 pp (better)"
+        },
+        {
+          "label": "U5 Severe\nWasting",
+          "prev": 7.7,
+          "curr": 5.2,
+          "note": "−2.5 pp (better)"
+        }
+      ],
+      "source": "Source: IIPS Mumbai & MoHFW, NFHS-6 (2023–24) India Fact Sheet (released 29 May 2026)."
+    },
+    "srs": {
+      "title": "India Vital Mortality Rates: 2014 vs 2024 vs SDG 2030 Target",
+      "subtitle": "Deaths per 1,000 live births (Sample Registration System, RGI).",
+      "type": "grouped-bar",
+      "unit": " / 1k LB",
+      "maxVal": 50,
+      "series": [
+        {
+          "name": "SRS 2014",
+          "key": "prev",
+          "color": "var(--ink-muted)"
+        },
+        {
+          "name": "SRS 2024",
+          "key": "curr",
+          "color": "var(--accent-teal)"
+        },
+        {
+          "name": "SDG 2030 Target",
+          "key": "target",
+          "color": "var(--accent-ochre)"
+        }
+      ],
+      "items": [
+        {
+          "label": "Infant Mortality\nRate (IMR)",
+          "prev": 39,
+          "curr": 24,
+          "target": null,
+          "note": "−38.5% in 10 yrs"
+        },
+        {
+          "label": "Neonatal Mortality\nRate (NMR)",
+          "prev": 26,
+          "curr": 18,
+          "target": 12,
+          "note": "SDG 3.2 target ≤12"
+        },
+        {
+          "label": "Under-5 Mortality\nRate (U5MR)",
+          "prev": 45,
+          "curr": 28,
+          "target": 25,
+          "note": "SDG 3.2 target ≤25"
+        }
+      ],
+      "source": "Source: Office of the Registrar General of India, SRS Statistical Report 2024 (May 2026). Note: MMR (per 100,000 LB) is 87 in SRS 2022–24 vs SDG target <70."
+    },
+    "hpv": {
+      "title": "National HPV Vaccination Coverage by Reported State/UT (Nov 2026)",
+      "subtitle": "Percentage of identified annual target cohort of 14-year-old girls (~87% nationally).",
+      "type": "horizontal-bar",
+      "unit": "%",
+      "maxVal": 100,
+      "items": [
+        {
+          "label": "Gujarat, UP, AP, Mizoram, MP & Bihar",
+          "value": 100,
+          "note": "Six states at 100% target"
+        },
+        {
+          "label": "Assam",
+          "value": 95.6,
+          "note": "95.63% coverage"
+        },
+        {
+          "label": "Telangana",
+          "value": 95.3,
+          "note": "95.28% coverage"
+        },
+        {
+          "label": "Karnataka",
+          "value": 93.2,
+          "note": "93.16% coverage"
+        },
+        {
+          "label": "Uttarakhand",
+          "value": 90.2,
+          "note": "90.17% coverage"
+        },
+        {
+          "label": "India National Average",
+          "value": 87,
+          "highlight": true,
+          "note": "1 Cr+ total doses"
+        },
+        {
+          "label": "Chhattisgarh",
+          "value": 86.2,
+          "note": "86.21% coverage"
+        },
+        {
+          "label": "Rajasthan",
+          "value": 85.2,
+          "note": "85.23% coverage"
+        },
+        {
+          "label": "Kerala",
+          "value": 77,
+          "note": "77.02% coverage"
+        },
+        {
+          "label": "Tamil Nadu",
+          "value": 76.1,
+          "note": "76.12% coverage"
+        },
+        {
+          "label": "Odisha",
+          "value": 74.9,
+          "note": "74.90% coverage"
+        }
+      ],
+      "source": "Source: PIB / MoHFW Release ID 2339423 (21 Nov 2026). Single-dose Gardasil-4 tracked on U-WIN."
+    },
+    "tb": {
+      "title": "TB Elimination Benchmarks: India vs Global Average (2025 WHO Report)",
+      "subtitle": "Comparison of incidence reduction (2015–2024), treatment coverage, and success rate (%).",
+      "type": "grouped-bar",
+      "unit": "%",
+      "maxVal": 100,
+      "series": [
+        {
+          "name": "Global Average",
+          "key": "prev",
+          "color": "var(--ink-muted)"
+        },
+        {
+          "name": "India (NTEP)",
+          "key": "curr",
+          "color": "var(--accent-teal)"
+        }
+      ],
+      "items": [
+        {
+          "label": "Incidence Decline\n(2015–2024)",
+          "prev": 12,
+          "curr": 21,
+          "note": "237 → 187 / lakh"
+        },
+        {
+          "label": "Treatment\nCoverage",
+          "prev": 78,
+          "curr": 92,
+          "note": "+14 pp vs global"
+        },
+        {
+          "label": "Treatment\nSuccess Rate",
+          "prev": 88,
+          "curr": 90,
+          "note": "+2 pp vs global"
+        }
+      ],
+      "source": "Source: WHO Global TB Report 2025 via PIB Release ID 2322820 (13 Oct 2026). TB mortality fell 28% (2015–2024)."
+    }
+  },
+  "timeline": [
+    {
+      "date": "8 Oct 2024",
+      "type": "india",
+      "badge": "WHO Validated",
+      "title": "India eliminates trachoma as a public health problem",
+      "desc": "Validated after sustained SAFE strategy implementation; prevalence fell from 4% (2005) to 0.008%."
+    },
+    {
+      "date": "7 Dec 2024",
+      "type": "india",
+      "badge": "NTEP",
+      "title": "100-Day TB Mukt Bharat Abhiyaan launched",
+      "desc": "Started in 347 high-priority districts across 33 States/UTs; later expanded nationwide."
+    },
+    {
+      "date": "Mar 2025",
+      "type": "india",
+      "badge": "Guideline",
+      "title": "National Guidance on Differentiated TB Care",
+      "desc": "Central TB Division protocol prioritizing risk stratification to cut early TB mortality."
+    },
+    {
+      "date": "24 Apr 2025",
+      "type": "india",
+      "badge": "UIP",
+      "title": "National Zero Measles-Rubella Elimination Campaign 2025–26",
+      "desc": "Targeted MR elimination by 2026, building on 93.7% MR-1 and 92.2% MR-2 HMIS coverage."
+    },
+    {
+      "date": "28 Feb 2026",
+      "type": "india",
+      "badge": "Launch",
+      "title": "National HPV Vaccination Programme launched at Ajmer",
+      "desc": "Free, voluntary single-dose Gardasil-4 for 14-year-old girls; tracked digitally via U-WIN."
+    },
+    {
+      "date": "17 Mar 2026",
+      "type": "india",
+      "badge": "UIP",
+      "title": "Indigenous Td vaccine & 0.06% zero-dose milestone reported",
+      "desc": "National Vaccination Day backgrounder highlights self-reliance and 98.4% admin coverage."
+    },
+    {
+      "date": "May 2026",
+      "type": "india",
+      "badge": "Data Release",
+      "title": "SRS Statistical Report 2024 & NFHS-6 National Fact Sheets",
+      "desc": "TFR 1.9 (SRS), MMR 87 (SRS 2022–24); NFHS-6 released 29 May 2026 (district sheets Aug 2026)."
+    },
+    {
+      "date": "Jun 2026",
+      "type": "global",
+      "badge": "WHO",
+      "title": "Consolidated Guidelines on HIV: Service Delivery",
+      "desc": "Updated WHO guidance promoting differentiated care amid global aid constraints."
+    },
+    {
+      "date": "12–13 Oct 2026",
+      "type": "global",
+      "badge": "Dual Milestone",
+      "title": "WHO Pandemic Hub 2026–2030 Strategy & India TB JOSH Campaign",
+      "desc": "WHO sets 24-hour outbreak detection target; India launches youth JOSH squads in 55 districts."
+    },
+    {
+      "date": "Nov 2026",
+      "type": "india",
+      "badge": "Milestone",
+      "title": "1 Crore+ HPV doses & WHO/UNICEF Obesity Call to Action",
+      "desc": "India hits ~87% HPV cohort coverage in 9 months; 21 countries join global obesity prevention call."
+    },
+    {
+      "date": "2027 (Upcoming)",
+      "type": "upcoming",
+      "badge": "Upcoming",
+      "title": "UN High-Level Meeting on Universal Health Coverage & WHO Guidelines",
+      "desc": "Key upcoming global UHC summit; WHO anticipates VHF testing & bacterial PEP guidelines in Q4 2027."
+    }
+  ],
+  "quiz": [
+    {
+      "tag": "Immunization · India 2026",
+      "question": "Which vaccine regimen and target group define India’s National HPV Vaccination Campaign launched on 28 February 2026?",
+      "options": [
+        "Two doses of Cervarix (bivalent) for girls aged 9–12 years",
+        "Single dose of Gardasil-4 (quadrivalent: HPV 6, 11, 16, 18) for girls aged 14 years",
+        "Three doses of Gardasil-9 for boys and girls aged 15 years",
+        "Two doses of Cervavac for women aged 18–25 years"
+      ],
+      "answer": 1,
+      "explanation": "Launched at Ajmer on 28 Feb 2026, the national campaign provides a free, voluntary single dose of quadrivalent Gardasil-4 (HPV types 6, 11, 16, 18) to 14-year-old girls (with a 90-day catch-up window for girls turning 15 after launch), digitally tracked via U-WIN.",
+      "source": "PIB / MoHFW (28 Feb & 21 Nov 2026)"
+    },
+    {
+      "tag": "Demography · SRS 2024",
+      "question": "According to the Sample Registration System (SRS) Statistical Report 2024 (released May 2026), what is India’s Total Fertility Rate (TFR) and Infant Mortality Rate (IMR)?",
+      "options": [
+        "TFR 2.1 and IMR 28 per 1,000 live births",
+        "TFR 2.0 and IMR 27 per 1,000 live births",
+        "TFR 1.9 and IMR 24 per 1,000 live births",
+        "TFR 1.8 and IMR 18 per 1,000 live births"
+      ],
+      "answer": 2,
+      "explanation": "SRS 2024 reported India’s TFR at 1.9 (below the 2.1 replacement level), CBR at 18.3, IMR at 24, NMR at 18, and U5MR at 28 per 1,000 live births.",
+      "source": "RGI — SRS Statistical Report 2024"
+    },
+    {
+      "tag": "Tuberculosis · NTEP 2026",
+      "question": "Which four drugs comprise the shorter 6-month BPaLM regimen scaled up under India’s NTEP for eligible MDR/RR-TB patients?",
+      "options": [
+        "Bedaquiline, Pyrazinamide, Linezolid, Moxifloxacin",
+        "Bedaquiline, Pretomanid, Linezolid, Moxifloxacin",
+        "Bedaquiline, Pretomanid, Levofloxacin, Meropenem",
+        "Bedaquiline, Prothionamide, Linezolid, Moxifloxacin"
+      ],
+      "answer": 1,
+      "explanation": "BPaLM stands for Bedaquiline, Pretomanid, Linezolid, and Moxifloxacin—a shorter, safer 6-month oral regimen for drug-resistant TB. More than 15,000 MDR/RR-TB patients have been initiated on BPaLM in India.",
+      "source": "PIB / MoHFW PRID 2322820 (13 Oct 2026)"
+    },
+    {
+      "tag": "Nutrition & MCH · NFHS-6",
+      "question": "Between NFHS-5 (2019–21) and NFHS-6 (2023–24), how did under-five stunting and overall wasting change in India?",
+      "options": [
+        "Both stunting and wasting fell by more than 10 percentage points",
+        "Stunting fell from 35.5% to 29.3%, while overall wasting barely changed (19.3% to 19.0%)",
+        "Stunting rose to 38.4%, while wasting dropped to 10.2%",
+        "Stunting stayed flat at 35.5%, while severe wasting rose to 9.1%"
+      ],
+      "answer": 1,
+      "explanation": "NFHS-6 shows strong improvement in chronic undernutrition (stunting down 6.2 pp: 35.5% → 29.3%) and severe wasting (7.7% → 5.2%), but overall wasting remains persistently high at 19.0% (vs 19.3% in NFHS-5).",
+      "source": "IIPS & MoHFW — NFHS-6 Fact Sheet (May 2026)"
+    },
+    {
+      "tag": "Disease Elimination · NTDs",
+      "question": "Which neglected tropical disease did WHO validate India as having eliminated as a public health problem in October 2024 using the SAFE strategy?",
+      "options": [
+        "Lymphatic filariasis",
+        "Visceral leishmaniasis (Kala-azar)",
+        "Trachoma",
+        "Leprosy"
+      ],
+      "answer": 2,
+      "explanation": "On 8 October 2024, WHO validated India as having eliminated trachoma as a public health problem through the SAFE strategy (Surgery, Antibiotics, Facial cleanliness, Environmental improvement).",
+      "source": "WHO (8 Oct 2024) & WHA78 (2025)"
+    },
+    {
+      "tag": "Global Health · WHO 2026",
+      "question": "What is the headline target of the WHO Hub for Pandemic and Epidemic Intelligence Strategy (2026–2030), launched in Berlin on 12 October 2026?",
+      "options": [
+        "Every country detects and understands emerging health threats within 24 hours by 2030",
+        "Zero measles cases in all WHO regions by 2028",
+        "Full replacement of PCR labs with rapid antigen tests by 2030",
+        "100% digital health insurance coverage globally by 2030"
+      ],
+      "answer": 0,
+      "explanation": "The WHO Pandemic Hub’s 2026–2030 strategy targets global collaborative surveillance capacity enabling every country to detect and understand emerging health threats within 24 hours by 2030.",
+      "source": "WHO Berlin Launch (12 Oct 2026)"
+    },
+    {
+      "tag": "Health Economics · India",
+      "question": "According to National Health Accounts (2022–23), India’s Out-of-Pocket Expenditure (OOPE) as a share of Total Health Expenditure and Government Health Expenditure as % of GDP are approximately:",
+      "options": [
+        "OOPE 64.2% · GHE 2.5% of GDP",
+        "OOPE 43.4% · GHE 1.48% of GDP",
+        "OOPE 28.0% · GHE 3.37% of GDP",
+        "OOPE 52.1% · GHE 0.95% of GDP"
+      ],
+      "answer": 1,
+      "explanation": "OOPE fell from 64.2% (2013–14) to 43.4% (2022–23). Total Health Expenditure was 3.37% of GDP, of which Government Health Expenditure was 1.48% of GDP (versus the NHP 2017 target of 2.5%).",
+      "source": "National Health Accounts 2022–23"
+    },
+    {
+      "tag": "Maternal Health · SRS",
+      "question": "What is India’s Maternal Mortality Ratio (MMR) per 100,000 live births in the SRS 2022–24 Special Bulletin compared with the SDG 3.1 target for 2030?",
+      "options": [
+        "MMR 97 vs SDG target <100",
+        "MMR 87 (down from 88 in 2021–23) vs SDG target <70",
+        "MMR 68 vs SDG target <50",
+        "MMR 113 vs SDG target <70"
+      ],
+      "answer": 1,
+      "explanation": "India’s MMR moved marginally from 88 (SRS 2021–23) to 87 (SRS 2022–24) per 100,000 live births—requiring accelerated gains in high-burden states to achieve the SDG 3.1 target of <70 by 2030.",
+      "source": "RGI — SRS MMR Bulletin 2022–24"
+    }
+  ],
+  "portals": [
+    {
+      "name": "MoHFW Press Releases (PIB)",
+      "url": "https://www.pib.gov.in/",
+      "desc": "Official Government of India health policy releases"
+    },
+    {
+      "name": "ICMR Guidelines & Reports",
+      "url": "https://www.icmr.gov.in/guidelines",
+      "desc": "National biomedical & public health guidelines"
+    },
+    {
+      "name": "IIPS — NFHS-6 Portal",
+      "url": "https://www.nfhsiips.in/",
+      "desc": "National, State & District health fact sheets"
+    },
+    {
+      "name": "Central TB Division (NTEP)",
+      "url": "https://tbcindia.mohfw.gov.in/guidelines/",
+      "desc": "TB treatment, BPaLM & differentiated care"
+    },
+    {
+      "name": "WHO Guidelines Library",
+      "url": "https://www.who.int/publications/who-guidelines",
+      "desc": "Global public health recommendations"
+    },
+    {
+      "name": "WHO Disease Outbreak News",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "desc": "Verified global outbreak alerts & DONs"
+    }
+  ]
+}

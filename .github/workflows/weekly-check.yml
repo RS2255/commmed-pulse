@@ -1,0 +1,36 @@
+name: Weekly Community Medicine Update Check
+
+on:
+  schedule:
+    # Every Monday at 03:00 UTC (08:30 AM IST)
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check WHO DON, PubMed & PIB health feeds
+        run: python3 scripts/fetch_updates.py
+
+      - name: Open review Pull Request if new drafts were found
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: updates/weekly-drafts
+          commit-message: "data: add weekly public health draft candidates for review"
+          title: "Weekly Community Medicine Draft Updates for Review"
+          body-path: scripts/last_run_report.md
+          labels: content-update
+          delete-branch: true

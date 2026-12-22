@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CommMed Pulse — Recent Updates in Community Medicine &amp; Public Health</title>
+  <meta name="description" content="Curated, source-cited updates in Community Medicine (PSM) and Public Health covering India (MoHFW, NFHS-6, SRS 2024, NTEP, HPV, UIP, ICMR) and Global (WHO, UNAIDS, UNICEF) guidelines for 2025–2026." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23185850'/%3E%3Cpath d='M16 7v18M7 16h18' stroke='%23f8f6f1' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Typography: Editorial Medical Serif + Clinical Sans + Tabular Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+
+  <!-- Top Utility Strip -->
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <div class="top-strip__edition">
+        <span id="edition-label">DECEMBER 2026 EDITION</span>
+        <span class="top-strip__edition-sep">·</span>
+        <span id="scope-label">INDIA &amp; GLOBAL PUBLIC HEALTH</span>
+        <span class="top-strip__edition-sep">·</span>
+        <span id="last-verified-label">VERIFIED PRIMARY SOURCES</span>
+      </div>
+      <div class="top-strip__actions">
+        <button id="btn-open-add-note" class="util-btn" type="button" title="Log a departmental or study update locally">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+          Add Update
+        </button>
+        <button id="btn-print-sheet" class="util-btn" type="button" title="Print one-page revision summary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print Sheet
+        </button>
+        <button id="btn-theme-toggle" class="util-btn" type="button" aria-label="Toggle dark reading mode">
+          <svg id="icon-theme" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span id="label-theme">Dark Mode</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Masthead -->
+  <header class="masthead">
+    <div class="container masthead__inner">
+      <div class="brand">
+        <h1 class="brand__title">CommMed <span>Pulse</span></h1>
+        <p class="brand__sub">Recent Updates in Community Medicine, Epidemiology &amp; Public Health Policy</p>
+      </div>
+      <div class="masthead__stats" aria-label="Edition snapshot">
+        <div class="mast-stat">
+          <span class="mast-stat__val" id="stat-total-updates">12</span>
+          <span class="mast-stat__lbl">Briefings</span>
+        </div>
+        <div class="mast-stat">
+          <span class="mast-stat__val">2024–26</span>
+          <span class="mast-stat__lbl">Coverage</span>
+        </div>
+        <div class="mast-stat">
+          <span class="mast-stat__val">8 MCQs</span>
+          <span class="mast-stat__lbl">Revision Quiz</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Single-Row Navigation -->
+  <nav class="nav-bar" aria-label="Primary navigation">
+    <div class="container nav-bar__inner">
+      <div class="nav-links" id="nav-links">
+        <a href="#briefing" class="nav-link is-active">Lead Briefing</a>
+        <a href="#updates" class="nav-link">Updates Feed</a>
+        <a href="#indicators" class="nav-link">Key Indicators</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#quiz" class="nav-link">Quick Quiz</a>
+      </div>
+      <div class="nav-right">
+        <button id="btn-open-saved" class="btn btn--sm" type="button" aria-label="Open saved reading list">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          Saved
+          <span class="badge-count" id="saved-count">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Section 1: Lead Editorial Briefing -->
+    <section id="briefing" class="section">
+      <div class="container front-grid">
+        <article id="lead-story-slot" class="lead-story" aria-label="Featured public health briefing">
+          <!-- Populated by app.js -->
+        </article>
+        <aside class="rail" aria-label="Latest dispatches at a glance">
+          <h2 class="rail__heading">
+            <span>At a Glance</span>
+            <span style="color:var(--ink-muted);font-weight:400;">High-Yield</span>
+          </h2>
+          <div id="rail-dispatches">
+            <!-- Populated by app.js -->
+          </div>
+          <div class="rail-note">
+            <strong>For PG Residents &amp; Exam Prep</strong>
+            Programmatic numbers distinguish survey data (NFHS-6, 2023–24) from civil/sample registration (SRS 2024) and administrative portals (U-WIN, HMIS). Click any dispatch for full citations and exam notes.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 2: Filterable Updates Feed -->
+    <section id="updates" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-header__kicker">Curated Archive · 2024–2026</span>
+            <h2 class="section-header__title">Recent Public Health Updates</h2>
+            <p class="section-header__desc">Search and filter guidelines, survey releases, immunization milestones, and outbreak alerts from MoHFW, ICMR, RGI, IIPS, and WHO.</p>
+          </div>
+        </div>
+
+        <div class="controls-panel" role="region" aria-label="Filter updates">
+          <div class="controls-top">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <label for="search-input" class="sr-only">Search updates</label>
+              <input id="search-input" type="search" placeholder="Search HPV, NFHS-6, BPaLM, MMR, mpox, WHO, financing..." autocomplete="off" />
+              <span class="search-kbd" aria-hidden="true">/</span>
+            </div>
+
+            <div class="segmented" role="group" aria-label="Scope filter">
+              <button type="button" class="is-active" data-scope="All">All</button>
+              <button type="button" data-scope="India">India</button>
+              <button type="button" data-scope="Global">Global</button>
+            </div>
+
+            <label for="sort-select" class="sr-only">Sort updates</label>
+            <select id="sort-select" class="select-input">
+              <option value="newest">Sort: Newest First</option>
+              <option value="high-yield">Sort: High-Yield First</option>
+              <option value="title">Sort: Alphabetical</option>
+            </select>
+          </div>
+
+          <div class="filter-pills" id="category-pills" role="group" aria-label="Topic categories">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="feed-summary">
+          <span id="feed-count">Showing 12 updates</span>
+          <button id="btn-reset-filters" type="button" class="util-btn" style="display:none;">Reset filters</button>
+        </div>
+
+        <div class="articles-grid" id="articles-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Key Indicators & Interactive Data Explorer -->
+    <section id="indicators" class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-header__kicker">Epidemiological Benchmarks</span>
+            <h2 class="section-header__title">Key Indicators &amp; Data Explorer</h2>
+            <p class="section-header__desc">Interactive comparisons of India’s latest national health survey, vital registration, immunization coverage, and TB elimination progress.</p>
+          </div>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-box">
+            <span class="kpi-box__label">Total Fertility Rate</span>
+            <span class="kpi-box__value">1.9</span>
+            <span class="kpi-box__delta">Below 2.1 replacement</span>
+            <span class="kpi-box__source">SRS Statistical Report 2024</span>
+          </div>
+          <div class="kpi-box">
+            <span class="kpi-box__label">Maternal Mortality Ratio</span>
+            <span class="kpi-box__value">87</span>
+            <span class="kpi-box__delta">Per 100k LB (SDG &lt;70)</span>
+            <span class="kpi-box__source">SRS MMR Bulletin 2022–24</span>
+          </div>
+          <div class="kpi-box">
+            <span class="kpi-box__label">HPV Doses Given</span>
+            <span class="kpi-box__value">1 Cr+</span>
+            <span class="kpi-box__delta">~87% cohort coverage</span>
+            <span class="kpi-box__source">MoHFW · U-WIN (Nov 2026)</span>
+          </div>
+          <div class="kpi-box">
+            <span class="kpi-box__label">TB Incidence Decline</span>
+            <span class="kpi-box__value">−21%</span>
+            <span class="kpi-box__delta">237 → 187 / lakh (2015–24)</span>
+            <span class="kpi-box__source">WHO Global TB Report 2025</span>
+          </div>
+        </div>
+
+        <div class="data-explorer" id="data-explorer-section">
+          <div class="tab-strip" role="tablist" aria-label="Indicator datasets">
+            <button type="button" role="tab" class="tab-btn is-active" aria-selected="true" data-chart="nfhs">NFHS-5 vs NFHS-6</button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-chart="srs">SRS Vital Rates (2014–24)</button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-chart="hpv">HPV State Coverage (2026)</button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-chart="tb">TB: India vs Global</button>
+          </div>
+          <div class="chart-panel">
+            <div class="chart-panel__head">
+              <div>
+                <h3 class="chart-panel__title" id="chart-title"></h3>
+                <p class="chart-panel__sub" id="chart-subtitle"></p>
+              </div>
+              <div class="chart-legend" id="chart-legend"></div>
+            </div>
+            <div class="chart-stage" id="chart-stage" role="img" aria-label="Interactive public health indicator chart"></div>
+            <div class="chart-foot">
+              <span id="chart-source"></span>
+              <span>Hover any bar for exact value &amp; change.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Policy & Guidelines Timeline -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-header__kicker">Chronology · Oct 2024 – 2027</span>
+            <h2 class="section-header__title">Guidelines &amp; Milestones Timeline</h2>
+            <p class="section-header__desc">A quick chronological reference of major national launches, data compendiums, WHO strategies, and upcoming 2027 milestones.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="Filter timeline">
+            <button type="button" class="is-active" data-tl-filter="all">All</button>
+            <button type="button" data-tl-filter="india">India</button>
+            <button type="button" data-tl-filter="global">Global</button>
+            <button type="button" data-tl-filter="upcoming">Upcoming</button>
+          </div>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="timeline" id="timeline-list">
+            <!-- Populated by app.js -->
+          </div>
+
+          <aside class="reference-box" aria-label="Official primary source portals">
+            <h3>Primary Source Portals</h3>
+            <p style="font-size:0.82rem;color:var(--ink-secondary);margin:0 0 0.85rem;">Always verify evolving programme figures directly against issuing agencies before examinations or policy briefs.</p>
+            <ul class="ref-list" id="portal-list">
+              <!-- Populated by app.js -->
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Interactive High-Yield Quiz -->
+    <section id="quiz" class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-header__kicker">Self-Assessment · NEET-PG · INI-CET · UPSC-CMS</span>
+            <h2 class="section-header__title">High-Yield Updates Quiz</h2>
+            <p class="section-header__desc">Test recall on eight verified 2025–2026 Community Medicine updates with instant explanations and source citations.</p>
+          </div>
+        </div>
+
+        <div class="quiz-shell" id="quiz-shell">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">CommMed <em style="color:var(--accent-teal);font-weight:500;">Pulse</em></p>
+          <p style="max-width:44ch;margin:0;line-height:1.6;">An open editorial digest compiling recent updates in Community Medicine and Public Health for medical students, postgraduate residents, faculty, and public health practitioners.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Sections</h3>
+          <ul class="footer-links">
+            <li><a href="#briefing">Lead Briefing</a></li>
+            <li><a href="#updates">Updates Feed</a></li>
+            <li><a href="#indicators">Key Indicators</a></li>
+            <li><a href="#timeline">Milestones Timeline</a></li>
+            <li><a href="#quiz">High-Yield Quiz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Data Governance</h3>
+          <ul class="footer-links">
+            <li>Edition reviewed: December 2026</li>
+            <li>Custom notes &amp; bookmarks stay in your browser (<code>localStorage</code>).</li>
+            <li>Every briefing links to its primary PIB, IIPS, ICMR, or WHO source.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Built for educational &amp; public health reference · Always cross-check current clinical circulars.</span>
+        <span>Press <code>/</code> to search · <code>Esc</code> to close panels</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <!-- Slide-Over Article Reader Drawer -->
+  <aside class="drawer" id="reader-drawer" role="dialog" aria-modal="true" aria-labelledby="reader-title-heading" aria-hidden="true">
+    <div class="drawer__head">
+      <span class="drawer__head-meta" id="reader-meta">Briefing</span>
+      <div class="drawer__head-actions">
+        <button id="reader-bookmark-btn" class="btn btn--sm" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>Save</span>
+        </button>
+        <button id="reader-close-btn" class="icon-btn" type="button" aria-label="Close briefing">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="drawer__content" id="reader-content"></div>
+  </aside>
+
+  <!-- Slide-Over Saved Reading List Drawer -->
+  <aside class="drawer drawer--narrow" id="saved-drawer" role="dialog" aria-modal="true" aria-labelledby="saved-heading" aria-hidden="true">
+    <div class="drawer__head">
+      <span class="drawer__head-meta" id="saved-heading">Saved Briefings</span>
+      <div class="drawer__head-actions">
+        <button id="btn-saved-print" class="btn btn--sm" type="button">Print</button>
+        <button id="saved-close-btn" class="icon-btn" type="button" aria-label="Close saved list">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="drawer__content" id="saved-content"></div>
+  </aside>
+
+  <!-- Add Local Update / Study Note Modal -->
+  <div class="modal" id="add-note-modal" role="dialog" aria-modal="true" aria-labelledby="add-note-title" aria-hidden="true">
+    <div class="drawer__head">
+      <span class="drawer__head-meta" id="add-note-title">Log Local Update or Circular</span>
+      <button id="add-note-close-btn" class="icon-btn" type="button" aria-label="Close form">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <form class="modal__form" id="add-note-form">
+      <p style="font-size:0.82rem;color:var(--ink-secondary);margin:0;">Add a journal-club finding, state circular, or lecture note to your personal feed. Saved locally in this browser only.</p>
+      <div class="form-field">
+        <label for="note-title">Headline *</label>
+        <input id="note-title" type="text" required placeholder="e.g., State Immunization Circular on Catch-up MR Drive" />
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="note-category">Category</label>
+          <select id="note-category">
+            <option>Immunization</option>
+            <option>Communicable Diseases</option>
+            <option>Demography &amp; Surveys</option>
+            <option>NCDs &amp; Nutrition</option>
+            <option>Global Health</option>
+            <option>Policy &amp; Health Systems</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="note-scope">Scope</label>
+          <select id="note-scope">
+            <option>India</option>
+            <option>Global</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="note-source">Source / Agency *</label>
+          <input id="note-source" type="text" required placeholder="e.g., Dept of Community Medicine / State DHS" />
+        </div>
+        <div class="form-field">
+          <label for="note-metric">Key Stat / Highlight</label>
+          <input id="note-metric" type="text" placeholder="e.g., Target 95% coverage" />
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="note-summary">Summary / Takeaway *</label>
+        <textarea id="note-summary" required placeholder="Concise summary and key epidemiological details..."></textarea>
+      </div>
+      <div class="form-field">
+        <label for="note-url">Source URL (optional)</label>
+        <input id="note-url" type="url" placeholder="https://..." />
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:0.6rem;padding-top:0.25rem;">
+        <button type="button" class="btn" id="add-note-cancel">Cancel</button>
+        <button type="submit" class="btn btn--primary">Save to Feed</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Tooltip & Toast -->
+  <div class="chart-tooltip" id="chart-tooltip" role="tooltip"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
