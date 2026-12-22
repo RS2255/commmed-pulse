@@ -1715,7 +1715,32 @@
       "examNote": "Know the 4 pillars of Ayushman Bharat: AAM (primary care), PM-JAY (secondary/tertiary), ABDM (digital health IDs), and PM-ABHIM (infrastructure).",
       "sourceAgency": "MoHFW · NHA · PIB",
       "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349453&reg=3&lang=1",
-      "citation": "PIB / MoHFW (14 Dec 2026). Initiatives & Achievements – 2026: AB PM-JAY. Release ID: 2349453."
+      "citation": "PIB / MoHFW (14 Dec 2026). Initiatives & Achievements – 2026: AB PM-JAY. Release ID: 2349453.",
+      "objectives": [
+        "Deliver Universal Health Coverage through comprehensive primary care (AAMs) and cashless secondary/tertiary hospital protection (PM-JAY).",
+        "Reduce catastrophic out-of-pocket expenditure (OOPE) and financial impoverishment among vulnerable households.",
+        "Ensure equitable, portable healthcare access for migrant workers and senior citizens aged 70+ years."
+      ],
+      "strategies": [
+        "Expanded 12-service primary-care package at Ayushman Arogya Mandirs with free drugs, diagnostics, yoga, and eSanjeevani teleconsultation.",
+        "Paperless, cashless ₹5 lakh/family/year inpatient cover across empanelled public and private hospitals with pan-India portability.",
+        "Universal horizontal expansion for all 70+ senior citizens via distinct Ayushman Vay Vandana cards.",
+        "IT-enabled beneficiary verification, fraud monitoring, and real-time claim adjudication under the National Health Authority (NHA)."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Dec 2026",
+          "text": "Crossed 50 crore Ayushman Cards nationwide; West Bengal onboarded in 2026 (now 12 Cr vulnerable families + 70+ universal)."
+        },
+        {
+          "date": "Dec 2026",
+          "text": "33.61 lakh cross-State portability treatments completed (~₹8,469 crore authorised)."
+        },
+        {
+          "date": "Oct 2026",
+          "text": "1,87,250 Ayushman Arogya Mandirs operational nationwide (up from 1,81,873 in Nov 2025)."
+        }
+      ]
     },
     {
       "id": "prog-ntep",
@@ -1755,7 +1780,32 @@
       "examNote": "Memorize BPaLM drugs, Nikshay Poshan ₹1,000/month, TB-free Panchayat criteria, and 4 NSP pillars (Detect–Treat–Prevent–Build).",
       "sourceAgency": "CTD · MoHFW · PIB",
       "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2322820&reg=48&lang=1",
-      "citation": "PIB / MoHFW (13 Oct 2026). Towards a TB-Free India. Release ID: 2322820."
+      "citation": "PIB / MoHFW (13 Oct 2026). Towards a TB-Free India. Release ID: 2322820.",
+      "objectives": [
+        "Achieve rapid, sustained decline in TB incidence (80%) and mortality (90%) versus 2015 baseline, ahead of SDG 2030 targets.",
+        "Ensure zero TB-affected households suffer catastrophic costs during diagnosis and treatment.",
+        "Find missing asymptomatic cases in vulnerable communities and expand TB Preventive Treatment (TPT)."
+      ],
+      "strategies": [
+        "Four NSP pillars: Detect – Treat – Prevent – Build, anchored on upfront NAAT (CBNAAT/Truenat) across 9,800+ molecular sites.",
+        "Shorter, safer 6-month oral BPaLM regimen for eligible MDR/RR-TB plus Risk-Stratified Differentiated TB Care.",
+        "Patient-centric nutritional & social protection via Nikshay Poshan Yojana DBT (₹1,000/month) and Ni-kshay Mitra Jan Andolan.",
+        "AI-assisted screening (handheld digital X-rays, DeepCXR, Cough Against TB acoustic AI) and Ni-kshay digital case tracking."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Oct 2026",
+          "text": "JOSH (Joint Squad for Health) youth campaign piloted across 11 states / 55 districts; 46,118 Gram Panchayats certified TB-free."
+        },
+        {
+          "date": "Jun 2026",
+          "text": "TB Mukt Bharat Abhiyaan crossed 28.1 Cr screenings, 20L+ on TPT, 15,000+ MDR/RR-TB patients on 6-month BPaLM."
+        },
+        {
+          "date": "Dec 2025",
+          "text": "WHO Global TB Report 2025 confirmed 21% incidence decline (237 → 187/lakh) & 28% mortality drop (2015–2024); 92% coverage."
+        }
+      ]
     },
     {
       "id": "prog-uip",
@@ -1795,7 +1845,32 @@
       "examNote": "Clearly distinguish NFHS-6 survey FIC (87.1%, card-based, 12–23 mo) from MoHFW administrative FIC (98.4%, Jan 2026). Know U-WIN & Open Vial Policy.",
       "sourceAgency": "MoHFW · PIB",
       "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339423",
-      "citation": "PIB / MoHFW (21 Nov 2026). National HPV Vaccination Campaign Crosses 1 Crore Doses. Release ID: 2339423."
+      "citation": "PIB / MoHFW (21 Nov 2026). National HPV Vaccination Campaign Crosses 1 Crore Doses. Release ID: 2339423.",
+      "objectives": [
+        "Achieve universal immunization coverage for all eligible infants, children, adolescents, and pregnant women against VPDs.",
+        "Eliminate measles-rubella, prevent cervical cancer via HPV protection, and drive zero-dose children toward zero.",
+        "Strengthen domestic vaccine self-reliance, cold-chain quality, and real-time digital tracking."
+      ],
+      "strategies": [
+        "Free delivery of routine vaccines (BCG, OPV, Hep-B, Penta, RVV, fIPV, PCV, MR, JE, DPT, Td, HPV) at government session sites.",
+        "Single-dose quadrivalent Gardasil-4 HPV rollout for 14-year-old girls under Medical Officer supervision with 30-min AEFI monitoring.",
+        "Catch-up intensification via Mission Indradhanush / Zero Measles-Rubella Elimination Campaign 2025–26.",
+        "End-to-end digitization through U-WIN (slot booking, beneficiary tracking, e-certificates) and eVIN cold-chain telemetry."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Nov 2026",
+          "text": "National HPV Campaign crossed 1 crore doses (~87% cohort coverage in <9 months); 6 states reached 100% of identified target."
+        },
+        {
+          "date": "Mar 2026",
+          "text": "Indigenous Td vaccine launched; admin FIC reached 98.4% (Jan 2026) and zero-dose children halved (0.11% → 0.06%)."
+        },
+        {
+          "date": "Feb 2026",
+          "text": "Nationwide free single-dose HPV vaccination launched at Ajmer, Rajasthan (28 Feb 2026) with U-WIN tracking."
+        }
+      ]
     },
     {
       "id": "prog-ncvbdc",
@@ -1835,7 +1910,32 @@
       "examNote": "Know the 3 elimination diseases (Malaria 2027/2030, Kala-azar <1/10k block, LF <1% mf rate by 2027) vs 3 control diseases (Dengue, Chikungunya, JE).",
       "sourceAgency": "NCVBDC · Lok Sabha Q304",
       "sourceUrl": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS304_4CVg56.pdf?source=lsapps",
-      "citation": "MoHFW, Lok Sabha Starred Question No. 304 (13 Mar 2026). NCVBDC Disease Elimination Progress."
+      "citation": "MoHFW, Lok Sabha Starred Question No. 304 (13 Mar 2026). NCVBDC Disease Elimination Progress.",
+      "objectives": [
+        "Eliminate Malaria (zero indigenous cases by 2027, elimination by 2030) and Lymphatic Filariasis (<1% mf rate by 2027).",
+        "Sustain Kala-azar elimination (<1 case/10,000 population at block level) across all 633 endemic blocks.",
+        "Prevent and control Dengue, Chikungunya, and Japanese Encephalitis outbreaks, reducing case fatality."
+      ],
+      "strategies": [
+        "Integrated Vector Management (IVM): LLINs, IRS, biological/environmental source reduction, and larviciding.",
+        "Case-based surveillance, rapid diagnostic tests (RDTs), ACT for malaria, and 869 Sentinel Surveillance Hospitals + 27 ARLs for dengue.",
+        "Annual Mass Drug Administration (MDA/IDA triple therapy) and Morbidity Management & Disability Prevention (MMDP) for LF.",
+        "Cross-border vigilance and seasonal pre-monsoon preparedness coordinated with IDSP/IHIP."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Aug 2026",
+          "text": "MoHFW review: malaria morbidity fell 80.16% & mortality 85.67% (2015–25 prov.); high-burden districts dropped 155 → 33."
+        },
+        {
+          "date": "Mar 2026",
+          "text": "Dengue cases decreased 48.19% in 2025 (provisional) vs 2024 (Lok Sabha Starred Q304)."
+        },
+        {
+          "date": "Feb 2026",
+          "text": "143 of 348 LF-endemic districts stopped MDA after clearing TAS-1; MDA coverage reached 85% (vs 75% in 2014)."
+        }
+      ]
     },
     {
       "id": "prog-nacp-v",
@@ -1875,7 +1975,32 @@
       "examNote": "95-95-95 status (2026 mid-term): 94.3% know status — 91.5% on ART — 96.4% virally suppressed. Helpline: 1097. World AIDS Day: 1 Dec.",
       "sourceAgency": "NACO · MoHFW · PIB",
       "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344250",
-      "citation": "PIB / MoHFW (1 Dec 2026). India Advances Towards UNAIDS 95-95-95 Targets. Release ID: 2344250."
+      "citation": "PIB / MoHFW (1 Dec 2026). India Advances Towards UNAIDS 95-95-95 Targets. Release ID: 2344250.",
+      "objectives": [
+        "Reduce new HIV infections and AIDS-related deaths by 80% from 2010 baseline toward SDG 3.3.",
+        "Attain UNAIDS 95-95-95 targets (testing, ART retention, viral suppression) and eliminate stigma/discrimination.",
+        "Advance dual/triple elimination of vertical transmission (HIV, syphilis, Hepatitis B)."
+      ],
+      "strategies": [
+        "1,617 Targeted Intervention (TI) projects, Link Worker Schemes, and opioid substitution therapy (OST) for key populations.",
+        "Test & Treat policy with universal viral load testing, Dolutegravir-based ART, and Mission Sampark tracking.",
+        "Rights-based enforcement of HIV/AIDS (Prevention & Control) Act, 2017 via State Ombudsmen & Complaints Officers.",
+        "Primary-care integration with NHM and convergence with Nasha Mukt Bharat Abhiyaan for PWID hotspots."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Dec 2026",
+          "text": "World AIDS Day 2026 mid-term estimates: 95-95-95 at 94.3–91.5–96.4; adult prevalence 0.18%; new infections −60.6%; deaths −89.1%."
+        },
+        {
+          "date": "Dec 2026",
+          "text": "10 States & 250 'Surakshit' districts achieved all three 95s; MTCT fell from 11.7% (2023) to 6.47%; roadmap toward NACP-VI initiated."
+        },
+        {
+          "date": "Sep 2026",
+          "text": "8th edition of Sankalak and India HIV Estimates released; annual HIV testing reached 6.39 Cr (2025–26)."
+        }
+      ]
     },
     {
       "id": "prog-nlep",
@@ -1915,7 +2040,32 @@
       "examNote": "Key update: Leprosy became a notifiable disease in May 2025. Know NSP 2023–27 targets and the equity focus on tribal/SC populations.",
       "sourceAgency": "CLD · MoHFW · Lok Sabha",
       "sourceUrl": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS304_4CVg56.pdf?source=lsapps",
-      "citation": "MoHFW, Lok Sabha Q304 (Mar 2026) & National Strategic Plan for Leprosy 2023–27."
+      "citation": "MoHFW, Lok Sabha Q304 (Mar 2026) & National Strategic Plan for Leprosy 2023–27.",
+      "objectives": [
+        "Interrupt transmission of Mycobacterium leprae and achieve zero transmission by 2027 (NSP 2023–27).",
+        "Maintain <1 case per 10,000 prevalence sub-nationally, with zero child leprosy and zero Grade-2 disability (G2D) in new cases.",
+        "Eliminate stigma and discrimination against persons affected by leprosy."
+      ],
+      "strategies": [
+        "Mandatory notification of leprosy (including private sector) to eliminate blind spots in official surveillance.",
+        "Active detection via Leprosy Case Detection Campaigns (LCDC), focused surveys, and Nikusth 2.0 digital portal.",
+        "Single-dose rifampicin post-exposure prophylaxis (SDR-PEP) for household and social contacts of index cases.",
+        "Disability prevention & medical rehabilitation (DPMR), reconstructive surgery, and Sparsh awareness drives."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Mar 2026",
+          "text": "Parliament review confirmed 31 of 36 States/UTs and 630 of 759 districts (83%) achieved <1/10,000 elimination benchmark."
+        },
+        {
+          "date": "May 2025",
+          "text": "India declared leprosy a notifiable disease nationwide, bringing private-sector reporting into NLEP from 2025–26."
+        },
+        {
+          "date": "2025–26",
+          "text": "NSP 2023–27 prioritizes tribal/marginalized equity (ST share of new cases rose to ~20% vs 8.6% population share)."
+        }
+      ]
     },
     {
       "id": "prog-np-ncd",
@@ -1955,7 +2105,32 @@
       "examNote": "Formerly NPCDCS; expanded scope now includes NAFLD/MASLD, CKD, COPD/asthma, and mental health convergence under AAMs.",
       "sourceAgency": "MoHFW · PIB Factsheet",
       "sourceUrl": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150834&reg=24&lang=15",
-      "citation": "PIB Factsheet (19 Dec 2026). Affordable and Accessible Healthcare for All: NP-NCD."
+      "citation": "PIB Factsheet (19 Dec 2026). Affordable and Accessible Healthcare for All: NP-NCD.",
+      "objectives": [
+        "Prevent and control major NCDs (hypertension, diabetes, oral/breast/cervical cancers, COPD, CKD, stroke, MASLD) through early detection.",
+        "Provide standardized longitudinal care to 75 million individuals with hypertension and diabetes ('75/25' Initiative).",
+        "Promote primordial prevention—healthy diet, reduced oil/salt/sugar, physical activity, and tobacco avoidance."
+      ],
+      "strategies": [
+        "Population-based screening of adults ≥30 years by ASHAs/ANMs/CHOs via CBAC checklist at Ayushman Arogya Mandirs.",
+        "Digital tracking on the National NCD Portal linked with eSanjeevani teleconsultations and free essential NCD drugs.",
+        "Tiered infrastructure: 770 District NCD Clinics, 6,410 CHC NCD Clinics, 524 Day Care Cancer Centres, 19 SCIs & 20 TCCCs.",
+        "Behaviour-change campaigns: Eat Right India, Fit India, Yoga wellness sessions, and PM's 10% daily edible oil reduction call."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Dec 2026",
+          "text": "Cumulative screenings reached 41.5 Cr (hypertension), 35.3 Cr (oral cancer), and 16.5 Cr (breast cancer) — PIB Factsheet."
+        },
+        {
+          "date": "Mar 2026",
+          "text": "8.73 Cr women screened for cervical cancer (93,062 diagnosed); 7 Cr diagnosed with hypertension under NP-NCD."
+        },
+        {
+          "date": "Mar 2025",
+          "text": "75/25 Initiative achieved 89.7% of its 75M target (42.01M HTN + 25.27M DM on treatment)."
+        }
+      ]
     },
     {
       "id": "prog-nmhp-telemanas",
@@ -1995,7 +2170,32 @@
       "examNote": "Classic recent exam MCQ: Tele-MANAS short code is 14416 (full number 1800-891-4416); launched 10 Oct 2022; mobile app 10 Oct 2024.",
       "sourceAgency": "MoHFW · NIMHANS · PIB",
       "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243766",
-      "citation": "PIB / MoHFW (23 Mar 2026). Tele-MANAS Expands Nationwide. Release ID: 2243766."
+      "citation": "PIB / MoHFW (23 Mar 2026). Tele-MANAS Expands Nationwide. Release ID: 2243766.",
+      "objectives": [
+        "Ensure universal availability and accessibility of minimum mental healthcare, particularly for vulnerable and rural populations.",
+        "Close the mental health treatment gap via digital tele-counselling, district integration, and anti-stigma outreach.",
+        "Support India's National Suicide Prevention Strategy aligned with the Mental Healthcare Act, 2017."
+      ],
+      "strategies": [
+        "Hub-and-spoke Tele-MANAS network (Tier-1 trained counsellors linked to Tier-2 psychiatrists/psychologists & local DMHP).",
+        "24×7 toll-free multilingual access (14416 / 1800-891-4416) across 20 languages plus dedicated Tele-MANAS mobile app.",
+        "Community mental health integration inside District Hospitals and Ayushman Arogya Mandirs via DMHP.",
+        "Training general physicians, CHOs, and frontline workers in early recognition and referral."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Oct 2026",
+          "text": "World Mental Health Day 2026 campaign spotlighted Tele-MANAS expansion and destigmatized youth access."
+        },
+        {
+          "date": "Mar 2026",
+          "text": "53 operational Tele-MANAS cells across all 36 States/UTs; 34.34+ lakh calls handled in 20 languages."
+        },
+        {
+          "date": "Feb 2026",
+          "text": "Call volume crossed 32.84 lakh since launch, accelerating through the Oct 2024 mobile app integration."
+        }
+      ]
     },
     {
       "id": "prog-rmncahn",
@@ -2035,7 +2235,32 @@
       "examNote": "Memorize RBSK's 4Ds (Defects, Deficiencies, Diseases, Development delays), PMSMA date (9th of month), and JSSK entitlements (zero-expense delivery & sick infant care).",
       "sourceAgency": "MoHFW · IIPS · RGI",
       "sourceUrl": "https://www.nfhsiips.in/nfhsuser/release-details.php",
-      "citation": "IIPS NFHS-6 (May 2026) & RGI SRS Statistical Report 2024."
+      "citation": "IIPS NFHS-6 (May 2026) & RGI SRS Statistical Report 2024.",
+      "objectives": [
+        "Reduce MMR below 70 per 100,000 live births (SDG 3.1), NMR ≤12, and U5MR ≤25 per 1,000 live births (SDG 3.2) by 2030.",
+        "Ensure respectful, zero-denial maternal, newborn, and sick-child care across all public facilities.",
+        "Improve adolescent health, nutrition, menstrual hygiene, and voluntary spacing/contraceptive choice."
+      ],
+      "strategies": [
+        "Safe motherhood continuum: JSY, JSSK (zero-expense entitlements), PMSMA/e-PMSMA (9th of month), SUMAN, LaQshya, and PMMVY 2.0.",
+        "Newborn & child survival: HBNC/HBYC home visits, SNCUs, NSSK, Kangaroo Mother Care, SAANS, IDCF, and RBSK (4Ds screening 0–18 yrs).",
+        "Adolescent platforms: RKSK (AFHCs, peer educators, WIFS, Menstrual Hygiene Scheme) and National Midwifery Programme.",
+        "Family planning basket expansion: Mission Parivar Vikas, Antara (injectable MPA), and Chhaya (non-steroidal pill)."
+      ],
+      "recentUpdates": [
+        {
+          "date": "May 2026",
+          "text": "NFHS-6 reported institutional births at 90.6%, skilled attendance 91.3%, 1st-trimester ANC 76.2%, and CPR 69.1%."
+        },
+        {
+          "date": "May 2026",
+          "text": "SRS 2024: IMR fell to 24, NMR 18, U5MR 28; SRS 2022–24 MMR edged from 88 to 87 per 100,000 LB."
+        },
+        {
+          "date": "Mar 2026",
+          "text": "UN-IGME 2025 report recognized India's 79% U5MR decline (vs 61% global) and 70% NMR decline (1990–2024)."
+        }
+      ]
     },
     {
       "id": "prog-amb-poshan",
@@ -2075,7 +2300,32 @@
       "examNote": "Know AMB IFA tablet colours: Pink (5–9 yrs), Blue (10–19 yrs), Red (WRA, pregnant & lactating), plus Syrup for 6–59 months.",
       "sourceAgency": "MoHFW · MoWCD · PIB",
       "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2244953&reg=3&lang=1",
-      "citation": "PIB / MoHFW (25 Mar 2026) & Mission Saksham Anganwadi and POSHAN 2.0."
+      "citation": "PIB / MoHFW (25 Mar 2026) & Mission Saksham Anganwadi and POSHAN 2.0.",
+      "objectives": [
+        "Reduce anaemia prevalence by 3 percentage points per year across six life-cycle beneficiary groups.",
+        "Accelerate reductions in child stunting, wasting, underweight, and low birth weight via convergent nutrition delivery.",
+        "Promote optimal IYCF (early initiation within 1 hour, exclusive breastfeeding 6 mo, appropriate complementary feeding)."
+      ],
+      "strategies": [
+        "AMB 6×6×6 Strategy: 6 beneficiary groups, 6 interventions (prophylactic IFA, deworming, intensified BCC, digital testing, fortified food, non-nutritional causes), 6 institutional mechanisms.",
+        "Color-coded IFA supplements + biannual National Deworming Days (10 Feb & 10 Aug) for ages 1–19.",
+        "Mission Saksham Anganwadi & POSHAN 2.0 integrating ICDS, POSHAN Abhiyaan, and ECCE via real-time Poshan Tracker.",
+        "Facility/community care via MAA, Lactation Management Centres, and Nutrition Rehabilitation Centres (NRCs) for SAM."
+      ],
+      "recentUpdates": [
+        {
+          "date": "May 2026",
+          "text": "NFHS-6 confirmed U5 stunting fell 35.5% → 29.3% and severe wasting 7.7% → 5.2%, though overall wasting stayed 19.0%."
+        },
+        {
+          "date": "May 2026",
+          "text": "IFA 100+ days during pregnancy climbed from 44.1% (NFHS-5) to 54.9% (NFHS-6); 180+ days rose to 37.8%."
+        },
+        {
+          "date": "Mar 2026",
+          "text": "MoHFW reinforced convergent tribal nutrition via AMB, MAA, KMC, and Lactation Management Centres."
+        }
+      ]
     },
     {
       "id": "prog-npcbvi",
@@ -2110,7 +2360,31 @@
       "examNote": "WHO SAFE strategy: Surgery (trichiasis), Antibiotics (azithromycin), Facial cleanliness, Environmental improvement (WASH).",
       "sourceAgency": "NPCBVI · WHO · MoHFW",
       "sourceUrl": "https://www.business-standard.com/india-news/india-reaffirms-global-health-commitment-at-78th-world-health-assembly-125052101021_1.html",
-      "citation": "WHO Trachoma Validation (8 Oct 2024) & WHA78 India Statement (2025)."
+      "citation": "WHO Trachoma Validation (8 Oct 2024) & WHA78 India Statement (2025).",
+      "objectives": [
+        "Reduce overall prevalence of blindness to 0.25% and tackle avoidable visual impairment nationwide.",
+        "Sustain WHO-validated elimination of trachoma as a public health problem.",
+        "Broaden ophthalmic care beyond cataract to diabetic retinopathy, glaucoma, corneal blindness, and refractive errors."
+      ],
+      "strategies": [
+        "WHO SAFE strategy for trachoma: Surgery, Antibiotics (azithromycin), Facial cleanliness, Environmental improvement (WASH).",
+        "High-volume IOL cataract surgeries, school eye screening with free spectacles (linked with RBSK), and eye banking.",
+        "Vision Centres integrated at PHCs/AAMs backed by district mobile units and tertiary eye institutes."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Sep 2026",
+          "text": "WHO global tally reaffirmed India among 33 countries eliminating trachoma as a public health problem."
+        },
+        {
+          "date": "May 2025",
+          "text": "India highlighted its trachoma-free certification at the 78th World Health Assembly."
+        },
+        {
+          "date": "Oct 2024",
+          "text": "WHO officially validated trachoma elimination (prevalence fell from 4% in 2005 to 0.008%)."
+        }
+      ]
     },
     {
       "id": "prog-ntcp-pmndp",
@@ -2149,7 +2423,221 @@
       "examNote": "GATS-2 overall tobacco prevalence in India: 28.6% (down from 34.6% in GATS-1, 17.3% relative drop). Quitline: 1800-11-2356.",
       "sourceAgency": "MoHFW · PIB Factsheet",
       "sourceUrl": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150834&reg=24&lang=15",
-      "citation": "PIB Factsheet (19 Dec 2026). Affordable and Accessible Healthcare for All: NTCP & PMNDP."
+      "citation": "PIB Factsheet (19 Dec 2026). Affordable and Accessible Healthcare for All: NTCP & PMNDP.",
+      "objectives": [
+        "Achieve 30% relative reduction in current tobacco use (SDG/NCD target) and protect youth from nicotine initiation.",
+        "Enforce COTPA 2003 and the Electronic Cigarettes Ban Act 2019 while scaling cessation support.",
+        "Eliminate financial hardship from end-stage renal disease via free district-hospital dialysis (PMNDP)."
+      ],
+      "strategies": [
+        "NTCP: 85% graphic health warnings, smoke-free public places, school/college Tobacco-Free Educational Institutions (ToFEI), and National Quitline (1800-11-2356).",
+        "PMNDP: Free haemodialysis and peritoneal dialysis under PPP/in-house models across district hospitals with national portal tracking.",
+        "Inter-sectoral enforcement with Education, Finance (tobacco taxation), and Police."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Dec 2026",
+          "text": "PIB Factsheet noted Tobacco Free Youth Campaign (launched 2023) is now active in its third edition nationwide."
+        },
+        {
+          "date": "Jun 2026",
+          "text": "PMNDP provided free dialysis to 32.44 lakh patients across 1,856 operational centres."
+        },
+        {
+          "date": "2025–26",
+          "text": "Continued integration of tobacco cessation counselling at Ayushman Arogya Mandirs and District NCD clinics."
+        }
+      ]
+    },
+    {
+      "id": "prog-abdm-esanjeevani",
+      "acronym": "ABDM · eSanjeevani",
+      "name": "Ayushman Bharat Digital Mission & Telemedicine",
+      "pillar": "Universal Health & Systems",
+      "tone": "teal",
+      "launched": "ABDM 2021 · eSanjeevani 2019",
+      "target": "Interoperable Digital Health",
+      "keyStat": "97.6 Cr+ ABHA IDs · 49 Cr+ teleconsults",
+      "helpline": "abdm.gov.in · esanjeevani.mohfw.gov.in",
+      "summary": "India's digital public health backbone uniting citizen-controlled ABHA health IDs, verified facility/provider registries, linked electronic records, and the world's largest primary-care telemedicine service.",
+      "objectives": [
+        "Build an open, interoperable, consent-based digital health ecosystem linking citizens, providers, labs, and insurers.",
+        "Bridge rural-urban specialist shortages through free remote doctor-to-doctor and patient-to-doctor teleconsultations.",
+        "Enable portable longitudinal health records, faster claim adjudication, and evidence-based policymaking."
+      ],
+      "strategies": [
+        "Four core registries: ABHA (digital health ID), Health Facility Registry (HFR), Healthcare Professionals Registry (HPR), and Unified Health Interface (UHI).",
+        "Hub-and-spoke eSanjeevani integrating CHOs at Ayushman Arogya Mandirs with specialists at District Hospitals/Medical Colleges.",
+        "Consent Manager framework ensuring patient privacy and encrypted record sharing."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Sep 2026",
+          "text": "97.61 Cr+ ABHA IDs operational with 119.95 Cr+ linked health records, 5.78L+ facilities & 11L+ professionals (PIB PRID 2313393)."
+        },
+        {
+          "date": "Aug 2026",
+          "text": "eSanjeevani crossed 49 crore cumulative teleconsultations nationwide (nearing 50+ Cr by Dec 2026)."
+        },
+        {
+          "date": "2026",
+          "text": "Deepened integration with U-WIN immunization records, PM-JAY claims, and National NCD Portal."
+        }
+      ],
+      "components": [
+        "ABHA IDs (near-equal gender uptake: 49.74% women, 50.26% men as of Sep 2026).",
+        "eSanjeevani OPD (citizen) & eSanjeevani-AAM (provider-assisted specialist consults).",
+        "Scan & Share OPD registration reducing hospital waiting queues."
+      ],
+      "metrics": [
+        {
+          "label": "ABHA IDs operational (Sep 2026)",
+          "value": "97.61 Crore+"
+        },
+        {
+          "label": "Linked health records (Sep 2026)",
+          "value": "119.95 Crore+"
+        },
+        {
+          "label": "eSanjeevani consultations (Aug 2026)",
+          "value": "49 Crore+"
+        },
+        {
+          "label": "Verified facilities / pros",
+          "value": "5.78L+ / 11L+"
+        }
+      ],
+      "examNote": "Classic digital health question: ABDM (launched Sep 2021, ₹1,600 Cr 5-year outlay) building blocks = ABHA, HFR, HPR, UHI; eSanjeevani = world's largest free primary-care telemedicine network.",
+      "sourceAgency": "NHA · MoHFW · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2313393",
+      "citation": "PIB / MoHFW (22 Sep 2026). Progressing Towards Universal Health Coverage: ABDM. Release ID: 2313393."
+    },
+    {
+      "id": "prog-nscaem",
+      "acronym": "NSCAEM",
+      "name": "National Sickle Cell Anaemia Elimination Mission",
+      "pillar": "RMNCAH+N & Nutrition",
+      "tone": "sage",
+      "launched": "1 Jul 2023 (Shahdol, MP)",
+      "target": "Elimination by 2047",
+      "keyStat": "6.07 Cr screened · 2.15L SCD cases",
+      "helpline": "sickle.nhm.gov.in (17 focus states)",
+      "summary": "Joint MoHFW & Ministry of Tribal Affairs mission targeting elimination of sickle cell disease as a public health problem in India by 2047 via universal screening, genetic counselling, and comprehensive care.",
+      "objectives": [
+        "Eliminate Sickle Cell Disease (SCD) as a public health problem in India before 2047.",
+        "Screen 7 crore individuals aged 0–40 years across 17 endemic states to enable early detection and genetic counselling.",
+        "Provide affordable, accessible, quality lifelong care (hydroxyurea, vaccines, pain crisis care) for all SCD patients."
+      ],
+      "strategies": [
+        "Point-of-care solubility & lateral-flow screening integrated with Ayushman Arogya Mandirs and tribal outreach camps.",
+        "Color-coded Sickle Cell Status Cards facilitating pre-marital/genetic counselling to reduce affected births.",
+        "Convergence between MoHFW, Ministry of Tribal Affairs, and CSIR (supporting indigenous CRISPR gene therapy R&D)."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Jul 2025",
+          "text": "Surpassed 6.07 Cr screenings across 17 states (~87% of 7 Cr 3-year target); 2.15L SCD patients & 16.7L carriers identified."
+        },
+        {
+          "date": "Jun 2025",
+          "text": "2.6 Cr+ genetic status cards distributed; 5 states (OD, CG, MP, MH, GJ) represent ~95% of confirmed cases."
+        },
+        {
+          "date": "2025–26",
+          "text": "Active push to close screening-to-treatment gaps and expand CSIR-backed gene therapy research."
+        }
+      ],
+      "components": [
+        "Target population: 0–40 years across 278 districts in 17 high-prevalence states.",
+        "Free hydroxyurea, folic acid, pneumococcal/influenza vaccines & crisis management.",
+        "World Sickle Cell Awareness Day observed annually on 19 June."
+      ],
+      "metrics": [
+        {
+          "label": "People screened (Jul 2025)",
+          "value": "6.07 Crore (87% target)"
+        },
+        {
+          "label": "Confirmed SCD / Trait carriers",
+          "value": "2.15L / 16.7L"
+        },
+        {
+          "label": "Status cards issued",
+          "value": "2.6 Crore+"
+        },
+        {
+          "label": "Elimination target",
+          "value": "2047"
+        }
+      ],
+      "examNote": "Memorize launch (1 Jul 2023, Shahdol, MP), target year (2047), age group (0–40 yrs), 7 Cr initial target, and World Sickle Cell Day (19 June).",
+      "sourceAgency": "MoHFW · MoTA · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=154668&ModuleId=3&reg=3&lang=2",
+      "citation": "PIB / MoHFW (17 Jun 2025 & Jul 2025). National Sickle Cell Anaemia Elimination Mission."
+    },
+    {
+      "id": "prog-npcchh",
+      "acronym": "NPCCHH",
+      "name": "National Programme on Climate Change & Human Health",
+      "pillar": "Universal Health & Systems",
+      "tone": "ochre",
+      "launched": "2019 (NCDC nodal)",
+      "target": "Climate-Resilient Health Systems",
+      "keyStat": "IHIP Daily HRI · 'Cool First, Transport Second'",
+      "helpline": "npcchh.mohfw.gov.in · IHIP",
+      "summary": "Coordinates India's health-sector adaptation to extreme heat, air pollution, floods, and climate-sensitive diseases—anchoring Heat-Health Action Plans, facility resilience, and real-time IHIP surveillance.",
+      "objectives": [
+        "Build awareness and capacity across communities, health workers, and policymakers on climate-sensitive health risks.",
+        "Strengthen daily surveillance and rapid emergency response for heat-related illnesses (HRI) and air-pollution morbidity.",
+        "Transform public health facilities into climate-resilient, low-carbon, green hospitals."
+      ],
+      "strategies": [
+        "Daily P-form heatstroke/HRI case & death surveillance on the Integrated Health Information Platform (IHIP) from PHC level upward.",
+        "IMD GIS-based colour-coded early warning alerts triggering State & District Heat-Health Action Plans (HHAPs).",
+        "Dedicated Heatstroke Management Units & ambulances applying 'cool first, transport second' active cooling protocols.",
+        "Green/cool roofs, solarization, window shading, rainwater harvesting, and assured ORS/IV fluid/ice-pack stocks."
+      ],
+      "recentUpdates": [
+        {
+          "date": "Oct 2026",
+          "text": "National heat-adaptation reviews noted expanded digitized HRI surveillance & formalized heatstroke management units."
+        },
+        {
+          "date": "Oct 2025",
+          "text": "AIIHPH–NCDC–NPCCHH strategic workshop focused on occupational safety & climate-resilient worker health."
+        },
+        {
+          "date": "2025–26",
+          "text": "PIP FY 2025–26 guidelines reinforced emergency active-cooling procurement across heat-prone PHCs & ambulances."
+        }
+      ],
+      "components": [
+        "Core focus: Acute respiratory illness (air pollution), Heat-Related Illnesses, Vector-Borne & Water-Borne diseases.",
+        "Standardized 'Investigation of Suspected Heat-Related Illness Death' audit by Medical Officer / Epidemiologist.",
+        "Cross-ministry coordination with IMD, NDMA, MoEFCC, and State Health Departments."
+      ],
+      "metrics": [
+        {
+          "label": "Surveillance portal",
+          "value": "IHIP (Daily P-form)"
+        },
+        {
+          "label": "Emergency cooling doctrine",
+          "value": "Cool first, transport second"
+        },
+        {
+          "label": "Nodal agency",
+          "value": "NCDC, MoHFW"
+        },
+        {
+          "label": "PIP Cycle",
+          "value": "FY 2024–26 guidelines"
+        }
+      ],
+      "examNote": "Key environmental & disaster health topic: IHIP daily HRI reporting (started Mar 2024), 'cool first, transport second' heatstroke rule, and cool-roof/solarized climate-resilient hospitals.",
+      "sourceAgency": "NCDC · MoHFW · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2026709",
+      "citation": "MoHFW / PIB. National Programme on Climate Change and Human Health (NPCCHH) & Heatwave Preparedness Reviews (2024–2026)."
     }
   ]
 }

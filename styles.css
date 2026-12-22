@@ -2402,6 +2402,105 @@ button {
   }
 }
 
+.prog-card__latest {
+  font-size: 0.77rem;
+  line-height: 1.44;
+  color: var(--ink-primary);
+  background: var(--accent-teal-soft);
+  border-radius: var(--radius-xs);
+  padding: 0.42rem 0.6rem;
+}
+
+.prog-card__latest strong {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-teal-ink);
+  margin-right: 0.35rem;
+}
+
+.drawer-tabs {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+  margin: 0 0 1.2rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.drawer-tab {
+  padding: 0.32rem 0.72rem;
+  border-radius: 99px;
+  border: 1px solid var(--rule-hairline);
+  background: var(--bg-page);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: all var(--t-fast);
+}
+
+.drawer-tab:hover {
+  border-color: var(--ink-secondary);
+  color: var(--ink-primary);
+}
+
+.drawer-tab.is-active {
+  background: var(--accent-teal);
+  border-color: var(--accent-teal);
+  color: #fff;
+}
+
+[data-theme="dark"] .drawer-tab.is-active {
+  color: hsl(208, 28%, 10%);
+}
+
+.prog-numbered {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+
+.prog-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.prog-timeline li {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 0.65rem;
+  align-items: start;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.prog-timeline li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.prog-timeline__date {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent-teal-ink);
+  background: var(--accent-teal-soft);
+  border-radius: var(--radius-xs);
+  padding: 0.18rem 0.4rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */

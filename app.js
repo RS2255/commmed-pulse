@@ -912,6 +912,7 @@
     }
     grid.innerHTML = list.map(p => {
       const toneCls = p.tone === 'terra' ? 'prog-acronym--terra' : p.tone === 'ochre' ? 'prog-acronym--ochre' : p.tone === 'sage' ? 'prog-acronym--sage' : '';
+      const latest = (p.recentUpdates && p.recentUpdates[0]) || null;
       return `
         <article class="prog-card">
           <div class="prog-card__top">
@@ -923,17 +924,18 @@
           </h3>
           <p class="prog-card__target">Target: ${esc(p.target)}</p>
           <p class="prog-card__summary">${esc(p.summary)}</p>
+          ${latest ? `<div class="prog-card__latest"><strong>${esc(latest.date)}</strong>${esc(latest.text)}</div>` : ''}
           <div class="prog-card__stat">${esc(p.keyStat)}</div>
           <div class="prog-card__foot">
             <span title="Portal or Helpline">${esc(p.helpline)}</span>
-            <button type="button" class="btn btn--sm btn--primary" data-open-prog="${esc(p.id)}">Details</button>
+            <button type="button" class="btn btn--sm btn--primary" data-open-prog="${esc(p.id)}">Objectives &amp; Updates</button>
           </div>
         </article>
       `;
     }).join('');
   }
 
-  function openProgrammeReader(id) {
+  function openProgrammeReader(id, activeTab = 'all') {
     const p = PROGRAMMES_DATA.find(x => x.id === id);
     if (!p) return;
     closeAllOverlays();
@@ -944,6 +946,10 @@
 
     const url = safeUrl(p.sourceUrl);
     const toneCls = p.tone === 'terra' ? 'prog-acronym--terra' : p.tone === 'ochre' ? 'prog-acronym--ochre' : p.tone === 'sage' ? 'prog-acronym--sage' : '';
+    const showObj = activeTab === 'all' || activeTab === 'objectives';
+    const showStr = activeTab === 'all' || activeTab === 'strategies';
+    const showUpd = activeTab === 'all' || activeTab === 'updates';
+
     const content = document.getElementById('reader-content');
     content.innerHTML = `
       <span class="prog-acronym ${toneCls}">${esc(p.acronym)} · ${esc(p.pillar)}</span>
@@ -953,16 +959,34 @@
         <span>Target: ${esc(p.target)}</span>
         <span>${esc(p.helpline)}</span>
       </div>
-      <div class="reader-prose">
-        <p>${esc(p.summary)}</p>
+      <div class="drawer-tabs" role="tablist" aria-label="Programme sections">
+        <button type="button" role="tab" class="drawer-tab ${activeTab === 'all' ? 'is-active' : ''}" data-prog-tab="all">Full Brief</button>
+        <button type="button" role="tab" class="drawer-tab ${activeTab === 'objectives' ? 'is-active' : ''}" data-prog-tab="objectives">Objectives</button>
+        <button type="button" role="tab" class="drawer-tab ${activeTab === 'strategies' ? 'is-active' : ''}" data-prog-tab="strategies">Strategies</button>
+        <button type="button" role="tab" class="drawer-tab ${activeTab === 'updates' ? 'is-active' : ''}" data-prog-tab="updates">Recent Updates</button>
       </div>
-      ${p.components && p.components.length ? `
+      ${activeTab === 'all' ? `<div class="reader-prose"><p>${esc(p.summary)}</p></div>` : ''}
+      ${showObj && p.objectives && p.objectives.length ? `
         <div class="reader-box">
-          <h4>Core Components &amp; 2025–2026 Updates</h4>
-          <ul>${p.components.map(c => `<li>${esc(c)}</li>`).join('')}</ul>
+          <h4>Programme Objectives</h4>
+          <ul>${p.objectives.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
         </div>
       ` : ''}
-      ${p.metrics && p.metrics.length ? `
+      ${showStr && p.strategies && p.strategies.length ? `
+        <div class="reader-box">
+          <h4>Core Strategies &amp; Delivery</h4>
+          <ol class="prog-numbered">${p.strategies.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+        </div>
+      ` : ''}
+      ${showUpd && p.recentUpdates && p.recentUpdates.length ? `
+        <div class="reader-box">
+          <h4>Recent Updates (2024–2026)</h4>
+          <ul class="prog-timeline">
+            ${p.recentUpdates.map(u => `<li><span class="prog-timeline__date">${esc(u.date)}</span><span>${esc(u.text)}</span></li>`).join('')}
+          </ul>
+        </div>
+      ` : ''}
+      ${activeTab === 'all' && p.metrics && p.metrics.length ? `
         <div class="reader-box">
           <h4>Verified Latest Figures</h4>
           <table class="reader-table">
@@ -986,6 +1010,10 @@
         </div>
       </div>
     `;
+
+    content.querySelectorAll('[data-prog-tab]').forEach(btn => {
+      btn.addEventListener('click', () => openProgrammeReader(id, btn.dataset.progTab));
+    });
 
     content.scrollTop = 0;
     document.getElementById('backdrop').classList.add('is-open');

@@ -6,7 +6,7 @@ An editorial, zero-dependency website tracking **recent updates in Community Med
 - **Lead Briefing & Updates Feed** — Filterable by scope (`India` / `Global`), topic category, sort order, and live search (`/` shortcut).
 - **Active Outbreak Watch** — Verified WHO Disease Outbreak News (`Nov–Dec 2026`) covering Telangana Nipah (`2026-DON634`), DRC Bundibugyo Ebola, China MERS-CoV, African Region Yellow fever, Germany mpox clade Ia, global arboviral surge, US H5N1, and Syria cVDPV1.
 - **High-Impact Journal Digest** — 10 PubMed-verified 2025–2026 studies from *NEJM*, *The Lancet*, *JAMA*, *Nature Medicine*, *BMJ Global Health*, and *BMC Public Health* with exact PMIDs, DOIs, and Vancouver citations.
-- **National Health Programmes of India** — 12 flagship programmes (AB PM-JAY & AAM, NTEP, UIP, NCVBDC, NACP-V → VI, NLEP, NP-NCD, NMHP/Tele-MANAS, RMNCAH+N, AMB/POSHAN 2.0, NPCBVI, NTCP/PMNDP) with 2025–2026 figures, helplines, and exam pointers.
+- **National Health Programmes of India** — 15 flagship programmes (AB PM-JAY & AAM, NTEP, UIP, NCVBDC, NACP-V → VI, NLEP, NP-NCD, NMHP/Tele-MANAS, RMNCAH+N, AMB/POSHAN 2.0, NPCBVI, NTCP/PMNDP, ABDM/eSanjeevani, NSCAEM, NPCCHH) with dedicated **Objectives**, **Strategies**, and dated **2024–2026 Recent Updates** tabs.
 - **Slide-Over Article Reader** — Structured takeaways, verified figures table, high-yield exam/policy notes, one-click citation copy, and primary source links.
 - **Interactive Data Explorer (SVG Charts)** — NFHS-5 vs NFHS-6, SRS Vital Rates (2014–2024), HPV State Coverage (Nov 2026), and India vs Global TB progress.
 - **Guidelines Timeline & High-Yield Quiz** — Chronological milestones (`2024–2027`) and 10 source-cited MCQs.
