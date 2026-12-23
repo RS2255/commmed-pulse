@@ -1039,6 +1039,8 @@
           <ul>${p.objectives.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
         </div>
       ` : ''}
+      ${showStr && p.framework ? p.framework.map(section => `<div class="reader-box amb-list"><h4>${esc(section.title)}</h4><ol class="prog-numbered">${section.items.map(item=>`<li>${esc(item)}</li>`).join("")}</ol></div>`).join("") : ""}
+      ${showStr && p.ambTables ? p.ambTables.map(t => `<div class="reader-box amb-table" style="overflow-x:auto"><h4>${esc(t.title)}</h4><table class="reader-table" style="table-layout:fixed;width:100%;overflow-wrap:anywhere"><thead><tr>${t.headers.map(h=>`<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(row=>`<tr>${row.map(cell=>`<td>${esc(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`).join("") : ""}
       ${showStr && p.strategies && p.strategies.length ? `
         <div class="reader-box">
           <h4>Core Strategies &amp; Delivery</h4>
@@ -1526,6 +1528,7 @@
     renderQuiz();
     updateSavedCount();
     initScrollSpy();
+    if(location.hash==="#amb") openProgrammeReader("prog-amb-poshan");
   }
 
   boot();

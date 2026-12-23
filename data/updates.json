@@ -2264,66 +2264,185 @@
     },
     {
       "id": "prog-amb-poshan",
-      "acronym": "AMB · POSHAN 2.0",
-      "name": "Anaemia Mukt Bharat & Mission Saksham Anganwadi",
+      "acronym": "AMB · 7×7×7",
+      "name": "Anaemia Mukt Bharat Abhiyaan · 7×7×7 & POSHAN 2.0",
       "pillar": "RMNCAH+N & Nutrition",
       "tone": "sage",
-      "launched": "2018 (POSHAN 2.0: 2021)",
-      "target": "3 pp/yr anaemia drop · Stunting ↓",
-      "keyStat": "6×6×6 Strategy · Stunting 29.3% (NFHS-6)",
-      "helpline": "Poshan Tracker · 10 Feb / 10 Aug NDD",
-      "summary": "Convergent nutrition architecture tackling undernutrition, anaemia, and infant feeding through Iron-Folic Acid prophylaxis, biannual deworming, food fortification, and upgraded Anganwadi services.",
+      "launched": "2018 · Revised 29 June 2026",
+      "target": "Prevent, detect and treat anaemia across seven groups",
+      "keyStat": "7 groups × 7 interventions × 7 institutional mechanisms",
+      "helpline": "AMB Abhiyaan Portal",
+      "summary": "The 2026 guidelines replace the earlier 6×6×6 strategy. The programme now explicitly includes low-birth-weight infants aged 0–6 months. T4 adds tracking so that teams can follow up after testing, treatment and referral.",
       "components": [
-        "AMB 6×6×6 strategy: 6 beneficiary groups (6–59 mo, 5–9 yrs, 10–19 yrs, WRA 15–49, pregnant, lactating), 6 interventions, 6 institutional mechanisms.",
-        "Color-coded IFA prophylaxis + National Deworming Day (10 Feb & 10 Aug, albendazole for ages 1–19).",
-        "Mission Saksham Anganwadi & POSHAN 2.0 integrates ICDS supplementary nutrition, POSHAN Abhiyaan, and ECCE with Poshan Tracker monitoring.",
-        "MAA (early/exclusive breastfeeding), Nutrition Rehabilitation Centres (NRCs) for SAM, and fortified rice supply."
+        "Children aged 6–59 months",
+        "Children aged 5–9 years",
+        "Adolescents aged 10–19 years",
+        "Pregnant women",
+        "Lactating mothers",
+        "Women of reproductive age aged 20–49 years",
+        "Infants aged 0–6 months who had low birth weight (LBW)",
+        "Provide preventive iron and folic acid (IFA) supplements.",
+        "Test for anaemia by measuring haemoglobin.",
+        "Treat diagnosed anaemia according to severity and cause.",
+        "Combine deworming and delayed cord clamping under one intervention.",
+        "Use Jan Bhagidari (community participation) to challenge the belief that anaemia is normal and encourage regular IFA use.",
+        "Identify and address causes unrelated to nutrition.",
+        "Promote diverse diets with locally available iron-rich foods through Eat Right.",
+        "Coordination within the health ministry",
+        "National Centre of Excellence and Advanced Research on Anemia",
+        "National AMB Abhiyaan Unit",
+        "Reliable procurement, supplies and distribution",
+        "Joint implementation with other ministries",
+        "Anemia Mukt Bharat Abhiyaan Portal",
+        "Digital monitoring of testing, treatment, counselling and follow-up (T4)"
       ],
       "metrics": [
         {
-          "label": "U5 Stunting (NFHS-6 vs 5)",
-          "value": "29.3% (vs 35.5%)"
+          "label": "Operational guidelines",
+          "value": "29 June 2026"
         },
         {
-          "label": "U5 Severe Wasting (NFHS-6 vs 5)",
-          "value": "5.2% (vs 7.7%)"
+          "label": "Reproductive-age group",
+          "value": "20–49 years"
         },
         {
-          "label": "IFA 100+ days (NFHS-6 vs 5)",
-          "value": "54.9% (vs 44.1%)"
-        },
-        {
-          "label": "National Deworming Days",
-          "value": "10 Feb & 10 Aug"
+          "label": "Low-birth-weight infants",
+          "value": "0–6 months"
         }
       ],
-      "examNote": "Know AMB IFA tablet colours: Pink (5–9 yrs), Blue (10–19 yrs), Red (WRA, pregnant & lactating), plus Syrup for 6–59 months.",
-      "sourceAgency": "MoHFW · MoWCD · PIB",
-      "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2244953&reg=3&lang=1",
-      "citation": "PIB / MoHFW (25 Mar 2026) & Mission Saksham Anganwadi and POSHAN 2.0.",
+      "examNote": "T4 = Test, Treat, Talk, Track. Testing and treatment count separately. Deworming and delayed cord clamping count together. The youngest group includes only low-birth-weight infants.",
+      "sourceAgency": "MoHFW · PIB",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297512&lang=1&reg=1",
+      "citation": "Ministry of Health and Family Welfare. Anemia Mukt Bharat Abhiyaan implementation. Parliamentary reply, 11 August 2026. PIB 2297512.",
       "objectives": [
-        "Reduce anaemia prevalence by 3 percentage points per year across six life-cycle beneficiary groups.",
-        "Accelerate reductions in child stunting, wasting, underweight, and low birth weight via convergent nutrition delivery.",
-        "Promote optimal IYCF (early initiation within 1 hour, exclusive breastfeeding 6 mo, appropriate complementary feeding)."
+        "Reach all seven groups with haemoglobin testing and prevention services.",
+        "Distinguish nutritional from other causes and tailor care to the diagnosis.",
+        "Follow beneficiaries through treatment, referral and reassessment."
       ],
       "strategies": [
-        "AMB 6×6×6 Strategy: 6 beneficiary groups, 6 interventions (prophylactic IFA, deworming, intensified BCC, digital testing, fortified food, non-nutritional causes), 6 institutional mechanisms.",
-        "Color-coded IFA supplements + biannual National Deworming Days (10 Feb & 10 Aug) for ages 1–19.",
-        "Mission Saksham Anganwadi & POSHAN 2.0 integrating ICDS, POSHAN Abhiyaan, and ECCE via real-time Poshan Tracker.",
-        "Facility/community care via MAA, Lactation Management Centres, and Nutrition Rehabilitation Centres (NRCs) for SAM."
+        "7×7×7 with T4 — Test, Treat, Talk, Track.",
+        "Test haemoglobin using digital invasive haemoglobinometers. Treat according to the severity and cause of anaemia.",
+        "Talk with families about prevention and adherence. Track referrals and follow-up digitally.",
+        "Related programme: Saksham Anganwadi and POSHAN 2.0 supports supplementary nutrition and early childhood care. It is separate from the seven AMB interventions."
       ],
       "recentUpdates": [
         {
-          "date": "May 2026",
-          "text": "NFHS-6 confirmed U5 stunting fell 35.5% → 29.3% and severe wasting 7.7% → 5.2%, though overall wasting stayed 19.0%."
+          "date": "11 Aug 2026",
+          "text": "The ministry detailed all 21 elements of the framework and explained how tracking extends the earlier T3 approach."
         },
         {
-          "date": "May 2026",
-          "text": "IFA 100+ days during pregnancy climbed from 44.1% (NFHS-5) to 54.9% (NFHS-6); 180+ days rose to 37.8%."
+          "date": "29 Jun 2026",
+          "text": "The revised operational guidelines were released at the 16th Central Council of Health and Family Welfare meeting."
+        }
+      ],
+      "framework": [
+        {
+          "title": "7 beneficiary groups",
+          "items": [
+            "Children aged 6–59 months",
+            "Children aged 5–9 years",
+            "Adolescents aged 10–19 years",
+            "Pregnant women",
+            "Lactating mothers",
+            "Women of reproductive age (20–49 years)",
+            "Infants aged 0–6 months who had low birth weight (LBW)"
+          ]
         },
         {
-          "date": "Mar 2026",
-          "text": "MoHFW reinforced convergent tribal nutrition via AMB, MAA, KMC, and Lactation Management Centres."
+          "title": "7 interventions",
+          "items": [
+            "Provide preventive iron and folic acid (IFA) supplements.",
+            "Test for anaemia by measuring haemoglobin.",
+            "Treat diagnosed anaemia according to severity and cause.",
+            "Deworming and delayed cord clamping (counted as one intervention).",
+            "Use Jan Bhagidari (community participation) to challenge the belief that anaemia is normal and encourage regular IFA use.",
+            "Identify and address causes unrelated to nutrition.",
+            "Promote diverse diets with locally available iron-rich foods through Eat Right."
+          ]
+        },
+        {
+          "title": "7 institutional mechanisms",
+          "items": [
+            "Coordination within the health ministry",
+            "National Centre of Excellence and Advanced Research on Anemia",
+            "National AMB Abhiyaan Unit",
+            "Reliable procurement, supplies and distribution",
+            "Joint implementation with other ministries",
+            "Anemia Mukt Bharat Abhiyaan Portal",
+            "Digital monitoring of testing, treatment, counselling and follow-up (T4)"
+          ]
+        }
+      ],
+      "ambTables": [
+        {
+          "title": "T4 in practice",
+          "headers": [
+            "Step",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Test",
+              "Measure haemoglobin to identify anaemia."
+            ],
+            [
+              "Treat",
+              "Choose care according to severity and cause."
+            ],
+            [
+              "Talk",
+              "Discuss prevention and help families follow treatment."
+            ],
+            [
+              "Track",
+              "Record treatment, referrals and follow-up digitally."
+            ]
+          ]
+        },
+        {
+          "title": "What changed in 2026?",
+          "headers": [
+            "Feature",
+            "Earlier AMB",
+            "Revised AMB"
+          ],
+          "rows": [
+            [
+              "Framework",
+              "6×6×6",
+              "7×7×7"
+            ],
+            [
+              "Beneficiary groups",
+              "6",
+              "7"
+            ],
+            [
+              "Interventions",
+              "6",
+              "7"
+            ],
+            [
+              "Institutional mechanisms",
+              "6",
+              "7"
+            ],
+            [
+              "Approach",
+              "T3",
+              "T4 adds tracking"
+            ],
+            [
+              "Low-birth-weight infants aged 0–6 months",
+              "No separate group",
+              "Separate group"
+            ],
+            [
+              "Testing and treatment",
+              "One intervention",
+              "Two interventions"
+            ]
+          ]
         }
       ]
     },
