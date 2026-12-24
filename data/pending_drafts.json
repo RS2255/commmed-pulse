@@ -1,4 +1,175 @@
 {
-  "lastChecked": null,
-  "drafts": []
+  "lastChecked": "2026-12-22",
+  "drafts": [
+    {
+      "id": "draft-who-2026-don638",
+      "sourceAgency": "WHO DON",
+      "scope": "Global",
+      "category": "Global Health",
+      "date": "2026-12-20",
+      "title": "Middle East respiratory syndrome (MERS) - China",
+      "summary": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi, Xinjiang, China. All three cases were over 50 years of age and had underlying medical co",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+      "status": "draft"
+    },
+    {
+      "id": "draft-who-2026-don633",
+      "sourceAgency": "WHO DON",
+      "scope": "Global",
+      "category": "Global Health",
+      "date": "2026-12-18",
+      "title": "Mpox clade Ia-Germany",
+      "summary": "On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ranged from 18 to 27 October. Viral genomes from the five ca",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "status": "draft"
+    },
+    {
+      "id": "draft-who-2026-don637",
+      "sourceAgency": "WHO DON",
+      "scope": "Global",
+      "category": "Global Health",
+      "date": "2026-12-18",
+      "title": "Yellow fever - WHO African Region",
+      "summary": "Yellow fever transmission continues in the WHO African Region with recent or ongoing outbreaks affecting Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. Based on the latest available country reports, 164 confirmed cases, including at least 43 deaths, had been recorded since 1 January 2026 across 10 countries: Burkina Faso, Cameroon, the Central African R",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+      "status": "draft"
+    },
+    {
+      "id": "draft-who-2026-don635",
+      "sourceAgency": "WHO DON",
+      "scope": "Global",
+      "category": "Global Health",
+      "date": "2026-12-15",
+      "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+      "summary": "In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally. Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and A(H9N2), mpox, Sudan virus disease, measles an",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+      "status": "draft"
+    },
+    {
+      "id": "draft-who-2026-don632",
+      "sourceAgency": "WHO DON",
+      "scope": "Global",
+      "category": "Global Health",
+      "date": "2026-12-04",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "summary": "Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to rise in areas experiencing the outbreak. As of 2 December 2026,",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "status": "draft"
+    },
+    {
+      "id": "draft-who-2026-don631",
+      "sourceAgency": "WHO DON",
+      "scope": "Global",
+      "category": "Global Health",
+      "date": "2026-12-03",
+      "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+      "summary": "Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously unaffected areas. The expanded distribution of ",
+      "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+      "status": "draft"
+    },
+    {
+      "id": "draft-hi-42982077",
+      "sourceAgency": "PubMed · Lancet",
+      "scope": "Global",
+      "category": "Journal Digest",
+      "date": "2026-12-22",
+      "publishedLabel": "Dec 2027",
+      "doi": "10.1016/S0140-6736(26)01382-6",
+      "title": "Retinoblastoma",
+      "summary": "High-impact journal article (Lancet, Dec 2027). Review full abstract before adding to journals[] in data/updates.json.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42982077/",
+      "status": "draft"
+    },
+    {
+      "id": "draft-hi-43148583",
+      "sourceAgency": "PubMed · Lancet Glob Health",
+      "scope": "Global",
+      "category": "Journal Digest",
+      "date": "2026-12-22",
+      "publishedLabel": "Nov 2027",
+      "doi": "10.1016/j.langlo.2026.104132",
+      "title": "Effectiveness of the RTS,S/AS01E malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study",
+      "summary": "High-impact journal article (Lancet Glob Health, Nov 2027). Review full abstract before adding to journals[] in data/updates.json.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43148583/",
+      "status": "draft"
+    },
+    {
+      "id": "draft-hi-43143094",
+      "sourceAgency": "PubMed · Lancet Glob Health",
+      "scope": "Global",
+      "category": "Journal Digest",
+      "date": "2026-12-22",
+      "publishedLabel": "Nov 2027",
+      "doi": "10.1016/j.langlo.2026.104131",
+      "title": "Safety of the RTS,S/AS01E malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study",
+      "summary": "High-impact journal article (Lancet Glob Health, Nov 2027). Review full abstract before adding to journals[] in data/updates.json.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143094/",
+      "status": "draft"
+    },
+    {
+      "id": "draft-hi-43148585",
+      "sourceAgency": "PubMed · Lancet Glob Health",
+      "scope": "Global",
+      "category": "Journal Digest",
+      "date": "2026-12-22",
+      "publishedLabel": "Nov 2027",
+      "doi": "10.1016/j.langlo.2026.104118",
+      "title": "Compounding risks: conflict, forced displacement, and infectious diseases",
+      "summary": "High-impact journal article (Lancet Glob Health, Nov 2027). Review full abstract before adding to journals[] in data/updates.json.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43148585/",
+      "status": "draft"
+    },
+    {
+      "id": "draft-hi-43198578",
+      "sourceAgency": "PubMed · Lancet Glob Health",
+      "scope": "Global",
+      "category": "Journal Digest",
+      "date": "2026-12-22",
+      "publishedLabel": "Nov 2027",
+      "doi": "10.1016/j.langlo.2026.104116",
+      "title": "Association of neighbourhood greenspace and greyspace with adiposity in south Asian adults: a cross-sectional geospatial analysis",
+      "summary": "High-impact journal article (Lancet Glob Health, Nov 2027). Review full abstract before adding to journals[] in data/updates.json.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43198578/",
+      "status": "draft"
+    },
+    {
+      "id": "draft-hi-43154165",
+      "sourceAgency": "PubMed · Lancet Glob Health",
+      "scope": "Global",
+      "category": "Journal Digest",
+      "date": "2026-12-22",
+      "publishedLabel": "Oct 2027",
+      "doi": "10.1016/j.langlo.2026.104075",
+      "title": "Burden of disease, injuries, and risk factors in Indonesia and its provinces: a systematic analysis of the Global Burden of Disease Study 2023",
+      "summary": "High-impact journal article (Lancet Glob Health, Oct 2027). Review full abstract before adding to journals[] in data/updates.json.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43154165/",
+      "status": "draft"
+    },
+    {
+      "id": "draft-hi-43225118",
+      "sourceAgency": "PubMed · Lancet Reg Health Southeast Asia",
+      "scope": "Global",
+      "category": "Journal Digest",
+      "date": "2026-12-22",
+      "publishedLabel": "Jan 2027",
+      "doi": "10.1016/j.lansea.2026.100889",
+      "title": "Cancer genomics and precision oncology in South-East Asia: access, inequities, and implementation challenges",
+      "summary": "High-impact journal article (Lancet Reg Health Southeast Asia, Jan 2027). Review full abstract before adding to journals[] in data/updates.json.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43225118/",
+      "status": "draft"
+    },
+    {
+      "id": "draft-hi-43219634",
+      "sourceAgency": "PubMed · Lancet Reg Health Southeast Asia",
+      "scope": "Global",
+      "category": "Journal Digest",
+      "date": "2026-12-22",
+      "publishedLabel": "Jan 2027",
+      "doi": "10.1016/j.lansea.2026.100899",
+      "title": "Clinical profile of uncommon histological subtypes of breast cancer in India: findings from hospital-based cancer registries, 2020-2024",
+      "summary": "High-impact journal article (Lancet Reg Health Southeast Asia, Jan 2027). Review full abstract before adding to journals[] in data/updates.json.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219634/",
+      "status": "draft"
+    }
+  ]
 }
